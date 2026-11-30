@@ -1,5 +1,13 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Class 6 Hindi",
+  robots: {
+    index: false,
+    follow: false
+  }
+};
+
 export default function Hindi() {
   return (
     <main className="min-h-screen bg-gray-50 p-8">
@@ -22,7 +30,6 @@ export default function Hindi() {
           </p>
         </Link>
 
-
         <Link
           href="#"
           className="bg-white rounded-3xl shadow-lg p-8 hover:shadow-2xl transition"
@@ -34,7 +41,6 @@ export default function Hindi() {
             Video Class & Revision
           </p>
         </Link>
-
 
         <Link
           href="#"
