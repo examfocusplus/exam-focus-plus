@@ -1,5 +1,13 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Class 7 Maths",
+  robots: {
+    index: false,
+    follow: false
+  }
+};
+
 export default function Maths() {
   return (
     <main className="min-h-screen bg-gray-50 p-8">
