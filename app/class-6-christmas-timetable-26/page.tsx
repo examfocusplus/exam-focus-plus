@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Class 6 Christmas Exam Time Table 2026 | Kerala - Exam Focus Plus",
@@ -43,6 +44,17 @@ const exams = [
 
 const pdfUrl =
   "/pdf/christmas-exam-timetable/class-6-christmas-timetable-26.pdf";
+
+const classes = [
+  { name: "Class 5", href: "/class-5", description: "Christmas exam timetable, portions and previous year question papers." },
+  { name: "Class 6", href: "/class-6", description: "Study resources and examination updates for Class 6 students." },
+  { name: "Class 7", href: "/class-7", description: "Find exam schedules, study portions and question papers." },
+  { name: "Class 8", href: "/class-8", description: "Explore useful learning materials for Class 8 examinations." },
+  { name: "Class 9", href: "/class-9", description: "Access exam resources and preparation materials for Class 9." },
+  { name: "Class 10 (SSLC)", href: "/sslc", description: "Find SSLC examination resources, portions and question papers." },
+  { name: "Plus One", href: "/plus-one", description: "Explore Higher Secondary First Year study materials." },
+  { name: "Plus Two", href: "/plus-two", description: "Access Higher Secondary Second Year exam resources." },
+];
 
 export default function Class6ChristmasTimetablePage() {
   return (
@@ -164,13 +176,121 @@ export default function Class6ChristmasTimetablePage() {
           </p>
         </div>
 
-        <div className="mt-8 text-center">
+        <div className="mt-8 grid gap-5 sm:grid-cols-2">
+          <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
+            <div className="mb-3 text-2xl">📚</div>
+            <h2 className="text-lg font-bold text-gray-900">
+              Class 6 Christmas Exam Portions 2026
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-gray-600">
+              Check the Class 6 Christmas exam portions and use the
+              subject-wise study resources to organise your preparation.
+              Refer to the portions while revising each subject.
+            </p>
+            <Link
+              href="/class-6-portions-26"
+              className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700"
+            >
+              View Class 6 Portions
+            </Link>
+          </div>
+
+          <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
+            <div className="mb-3 text-2xl">📝</div>
+            <h2 className="text-lg font-bold text-gray-900">
+              Class 6 Previous Year Question Papers
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-gray-600">
+              Practise with previous year Christmas exam question papers
+              to understand different question patterns and improve
+              your preparation before the examination.
+            </p>
+            <Link
+              href="/class-6-previous-year-questions-26"
+              className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700"
+            >
+              View Question Papers
+            </Link>
+          </div>
+        </div>
+
+        <div className="mt-8 rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
+          <h2 className="text-xl font-bold text-gray-900">
+            Class 6 Christmas Exam Video Classes
+          </h2>
+          <p className="mt-2 text-sm leading-6 text-gray-600">
+            Watch the available Exam Focus Plus video lessons to revise
+            important topics and prepare for the Class 6 Christmas
+            examination. Visit our YouTube channel for subject-wise
+            learning videos and exam discussions.
+          </p>
           <a
+            href="https://youtube.com/@examfocusplus-hg7hb"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-flex items-center justify-center rounded-lg bg-red-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
+          >
+            Watch Class 6 Video Classes
+          </a>
+        </div>
+
+        <div className="mt-8 rounded-xl border border-red-100 bg-white p-5 text-center shadow-sm">
+          <h2 className="text-xl font-bold text-gray-900">
+            Subscribe to Exam Focus Plus
+          </h2>
+          <p className="mx-auto mt-2 max-w-3xl text-sm leading-6 text-gray-600">
+            Exam Focus Plus provides learning resources, examination
+            updates, question paper discussions and preparation support
+            for Kerala school students. Subscribe to our YouTube channel
+            to follow new educational videos and exam-related updates.
+          </p>
+          <a
+            href="https://youtube.com/@examfocusplus-hg7hb"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-flex items-center justify-center rounded-lg bg-red-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
+          >
+            Subscribe on YouTube
+          </a>
+        </div>
+
+        <div className="mt-10">
+          <h2 className="mb-2 text-xl font-bold text-gray-900 sm:text-2xl">
+            Explore Resources for Other Classes
+          </h2>
+          <p className="mb-5 text-sm leading-6 text-gray-600">
+            Find Christmas exam timetables, portions and previous year
+            question papers for other Kerala school classes on Exam Focus Plus.
+          </p>
+
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+            {classes.map((item) => (
+              <Link
+                key={item.name}
+                href={item.href}
+                className="rounded-xl border border-gray-200 bg-white p-4 shadow-sm transition hover:border-blue-400 hover:shadow-md"
+              >
+                <h3 className="font-bold text-blue-700">
+                  {item.name}
+                </h3>
+                <p className="mt-2 text-xs leading-5 text-gray-600">
+                  {item.description}
+                </p>
+                <span className="mt-3 inline-block text-sm font-semibold text-blue-600">
+                  Explore Resources →
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-8 text-center">
+          <Link
             href="/class-6"
             className="inline-flex items-center rounded-lg bg-gray-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-gray-900"
           >
             ← Back to Class 6
-          </a>
+          </Link>
         </div>
 
       </div>
