@@ -50,14 +50,15 @@ export default function Navbar() {
   return (
     <>
       <header className="sticky top-0 z-50 border-b border-gray-200 bg-white shadow-sm dark:border-gray-700 dark:bg-gray-950">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
+        <div className="relative mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
 
           <button
             onClick={() => {
-              setMenuOpen(true);
+              setMenuOpen(!menuOpen);
               setSearchOpen(false);
             }}
-            aria-label="Open menu"
+            aria-label="Toggle menu"
+            aria-expanded={menuOpen}
             className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800"
           >
             <span className="h-0.5 w-6 rounded bg-gray-800 dark:bg-white"></span>
@@ -67,6 +68,7 @@ export default function Navbar() {
 
           <Link
             href="/"
+            onClick={closeAll}
             className="text-xl font-extrabold tracking-tight text-blue-700 dark:text-blue-400 sm:text-2xl"
           >
             EXAM FOCUS PLUS
@@ -95,6 +97,52 @@ export default function Navbar() {
 
           </div>
         </div>
+
+        {menuOpen && (
+          <>
+            <button
+              aria-label="Close menu"
+              onClick={() => setMenuOpen(false)}
+              className="fixed inset-0 z-40 cursor-default bg-black/10"
+            />
+
+            <div className="absolute left-4 top-full z-50 mt-2 w-[280px] max-w-[calc(100vw-32px)] overflow-hidden rounded-xl border border-gray-200 bg-white shadow-xl dark:border-gray-700 dark:bg-gray-900">
+
+              <div className="border-b border-gray-100 px-4 py-3 dark:border-gray-700">
+                <p className="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                  Explore Exam Focus Plus
+                </p>
+              </div>
+
+              <nav className="max-h-[70vh] overflow-y-auto py-1">
+                {menuItems.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={closeAll}
+                    className="flex items-center justify-between border-b border-gray-100 px-4 py-3 text-sm font-semibold text-gray-800 transition hover:bg-blue-50 hover:text-blue-700 last:border-b-0 dark:border-gray-800 dark:text-gray-200 dark:hover:bg-gray-800 dark:hover:text-blue-400"
+                  >
+                    <span>{item.title}</span>
+                    <span className="text-lg text-gray-400">›</span>
+                  </Link>
+                ))}
+              </nav>
+
+              <div className="border-t border-gray-200 bg-gray-50 px-4 py-3 dark:border-gray-700 dark:bg-gray-950">
+                <a
+                  href="https://youtube.com/@examfocusplus-hg7hb?si=wOG98Ov7QOCJw6Yg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-sm font-semibold text-red-600 hover:text-red-700 dark:text-red-400"
+                >
+                  <span>▶️</span>
+                  Visit Our YouTube Channel
+                </a>
+              </div>
+
+            </div>
+          </>
+        )}
 
         {searchOpen && (
           <div className="border-t border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-950">
@@ -145,72 +193,6 @@ export default function Navbar() {
           </div>
         )}
       </header>
-
-      {menuOpen && (
-        <div className="fixed inset-0 z-[100] overflow-y-auto bg-black text-white">
-
-          <div className="mx-auto flex min-h-full max-w-5xl flex-col px-6 py-6 sm:px-10">
-
-            <div className="flex items-center justify-between border-b border-gray-800 pb-5">
-
-              <Link
-                href="/"
-                onClick={closeAll}
-                className="text-lg font-extrabold tracking-wide text-white"
-              >
-                EXAM FOCUS PLUS
-              </Link>
-
-              <button
-                onClick={() => setMenuOpen(false)}
-                aria-label="Close menu"
-                className="flex h-11 w-11 items-center justify-center rounded-full border border-gray-700 text-3xl text-white hover:bg-gray-800"
-              >
-                ×
-              </button>
-
-            </div>
-
-            <div className="py-6">
-              <a
-                href="https://youtube.com/@examfocusplus-hg7hb?si=wOG98Ov7QOCJw6Yg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 rounded-lg border border-gray-700 px-4 py-3 text-sm font-semibold hover:bg-gray-900"
-              >
-                <span className="text-xl text-red-500">▶️</span>
-                YouTube
-              </a>
-            </div>
-
-            <nav className="flex-1">
-              <div className="divide-y divide-gray-800">
-                {menuItems.map((item, index) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    onClick={closeAll}
-                    className="flex items-center justify-between py-4 text-lg font-semibold text-gray-100 transition hover:pl-2 hover:text-blue-400 sm:text-xl"
-                  >
-                    <span className="flex items-center gap-4">
-                      <span className="w-7 text-sm text-gray-500">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
-                      {item.title}
-                    </span>
-                    <span className="text-gray-500">›</span>
-                  </Link>
-                ))}
-              </div>
-            </nav>
-
-            <div className="mt-10 border-t border-gray-800 py-6 text-center text-xs text-gray-500">
-              © 2026 Exam Focus Plus. All Rights Reserved.
-            </div>
-
-          </div>
-        </div>
-      )}
     </>
   );
 }
