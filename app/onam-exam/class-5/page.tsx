@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Class 5 Onam Exam Time Table 2026 Kerala | Exam Focus Plus",
   description:
-    "Check the Kerala Class 5 Onam Exam Time Table 2026 with subject-wise examination dates, days and session details. View or download the timetable PDF and explore useful Class 5 exam resources at Exam Focus Plus.",
+    "Check the Kerala Class 5 Onam Exam Time Table 2026 with subject-wise examination dates, days and session details. View or download the timetable PDF and explore Class 5 portions, previous year question papers and other exam resources at Exam Focus Plus.",
   keywords: [
     "Class 5 Onam Exam Time Table 2026",
     "Kerala Class 5 Onam Exam 2026",
@@ -11,9 +11,9 @@ export const metadata: Metadata = {
     "Class 5 Onam Exam Time Table PDF",
     "Class 5 Onam Exam Question Paper",
     "Kerala School Onam Exam 2026",
-    "Class 5 Exam Time Table 2026",
     "Class 5 Portions",
     "Class 5 Previous Year Question Papers",
+    "Kerala School Exam Resources",
     "Exam Focus Plus"
   ],
   alternates: {
@@ -103,12 +103,35 @@ const relatedResources = [
   },
 ];
 
+const otherClasses = [
+  {
+    title: "Class 6 Onam Exam",
+    href: "/onam-exam/class-6",
+  },
+  {
+    title: "Class 7 Onam Exam",
+    href: "/onam-exam/class-7",
+  },
+  {
+    title: "Class 8 Onam Exam",
+    href: "/onam-exam/class-8",
+  },
+  {
+    title: "Class 9 Onam Exam",
+    href: "/onam-exam/class-9",
+  },
+  {
+    title: "Class 10 Onam Exam",
+    href: "/onam-exam/class-10",
+  },
+];
+
 export default function Class5OnamTimetablePage() {
   return (
     <main className="min-h-screen bg-gray-50 px-3 py-8 sm:px-6 sm:py-10 lg:px-8">
       <div className="mx-auto max-w-6xl">
 
-        {/* Page Heading and Description */}
+        {/* Heading and Introduction */}
 
         <div className="mb-8 rounded-2xl bg-gradient-to-r from-blue-700 to-indigo-700 px-4 py-7 text-center text-white shadow-md sm:px-8 sm:py-8">
           <p className="mb-3 text-sm font-semibold tracking-wider text-blue-100">
@@ -156,15 +179,12 @@ export default function Class5OnamTimetablePage() {
                 <th className="w-[28%] px-2 py-3 text-xs font-semibold sm:w-[25%] sm:px-5 sm:py-4 sm:text-sm">
                   Date
                 </th>
-
                 <th className="w-[25%] px-2 py-3 text-xs font-semibold sm:w-[25%] sm:px-5 sm:py-4 sm:text-sm">
                   Day
                 </th>
-
                 <th className="w-[29%] px-2 py-3 text-xs font-semibold sm:w-[30%] sm:px-5 sm:py-4 sm:text-sm">
                   Subject
                 </th>
-
                 <th className="w-[18%] px-2 py-3 text-xs font-semibold sm:w-[20%] sm:px-5 sm:py-4 sm:text-sm">
                   Session
                 </th>
@@ -182,15 +202,12 @@ export default function Class5OnamTimetablePage() {
                   <td className="break-words px-2 py-4 text-xs text-gray-700 sm:px-5 sm:text-sm">
                     {exam.date}
                   </td>
-
                   <td className="break-words px-2 py-4 text-xs text-gray-700 sm:px-5 sm:text-sm">
                     {exam.day}
                   </td>
-
                   <td className="break-words px-2 py-4 text-xs font-semibold text-gray-900 sm:px-5 sm:text-sm">
                     {exam.subject}
                   </td>
-
                   <td className="px-2 py-4 sm:px-5">
                     <span className="inline-block rounded-full bg-orange-100 px-2 py-1 text-xs font-bold text-orange-700 sm:px-3">
                       {exam.session}
@@ -202,7 +219,7 @@ export default function Class5OnamTimetablePage() {
           </table>
         </div>
 
-        {/* PDF Download Section */}
+        {/* PDF Download */}
 
         <div className="mb-8 rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
           <h2 className="text-lg font-bold text-gray-900">
@@ -237,7 +254,7 @@ export default function Class5OnamTimetablePage() {
           </div>
         </div>
 
-        {/* YouTube Channel Introduction */}
+        {/* YouTube Channel */}
 
         <section className="mb-8 rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
           <h2 className="text-lg font-bold text-gray-900">
@@ -274,13 +291,13 @@ export default function Class5OnamTimetablePage() {
             </h2>
 
             <p className="mt-2 text-sm leading-7 text-gray-600">
-              Along with the Onam examination timetable, students
-              can explore other Class 5 academic resources available
-              on Exam Focus Plus. Visit the following pages to
-              check the Christmas examination schedule, subject-wise
-              portions and previous year question papers. These
-              resources can help students organise their studies
-              and get familiar with different examination materials.
+              Students preparing for school examinations can
+              explore other Class 5 resources available on
+              Exam Focus Plus. These pages provide information
+              about the Christmas examination schedule, subject-wise
+              portions and previous year question papers. They can
+              be used alongside the examination timetable to
+              organise study time and practise different subjects.
             </p>
           </div>
 
@@ -302,6 +319,32 @@ export default function Class5OnamTimetablePage() {
                 <span className="mt-4 inline-block text-sm font-semibold text-blue-700">
                   Explore Resource →
                 </span>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        {/* Other Classes */}
+
+        <section className="mb-8 rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
+          <h2 className="text-xl font-bold text-gray-900 sm:text-2xl">
+            Onam Exam Time Table – Other Classes
+          </h2>
+
+          <p className="mt-2 text-sm leading-7 text-gray-600">
+            Looking for the Onam examination timetable for other
+            classes? Select your class below to visit the
+            corresponding Onam Exam page on Exam Focus Plus.
+          </p>
+
+          <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+            {otherClasses.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="rounded-lg border border-gray-200 bg-gray-50 px-3 py-4 text-center text-sm font-bold text-gray-800 transition hover:border-blue-400 hover:bg-blue-50 hover:text-blue-700"
+              >
+                {item.title}
               </a>
             ))}
           </div>
