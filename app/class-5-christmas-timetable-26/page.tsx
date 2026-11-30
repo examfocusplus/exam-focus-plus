@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "Check Kerala Class 5 Christmas Exam Time Table 2026. Get the examination schedule, Christmas exam portions, previous year question papers and video classes.",
   keywords: [
     "Class 5 Christmas Exam Time Table 2026",
+    "class 5 christmas exam time table 2026",
     "Class 5 Christmas Exam Portions 2026",
     "Class 5 Christmas Exam Question Papers",
     "Class 5 Christmas Exam Question Paper 2025",
