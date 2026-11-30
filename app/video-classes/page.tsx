@@ -77,9 +77,17 @@ const videoGroups = [
   }
 ];
 
+function getYouTubeId(url: string) {
+  const match = url.match(
+    /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/
+  );
+
+  return match ? match[1] : "";
+}
+
 export default function VideoClassesPage() {
   return (
-    <main className="min-h-screen bg-gray-50 px-3 py-8 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-gray-50 px-3 py-8 dark:bg-gray-950 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
 
         <header className="mb-10 rounded-2xl bg-gradient-to-r from-blue-700 to-indigo-800 px-5 py-10 text-center text-white shadow-lg sm:px-10">
@@ -100,54 +108,82 @@ export default function VideoClassesPage() {
           {videoGroups.map((group, index) => (
             <section
               key={group.title}
-              className="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm sm:p-7"
+              className="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-900 sm:p-7"
             >
-              <div className="mb-5 border-b border-gray-200 pb-5">
-                <p className="mb-2 text-xs font-bold uppercase tracking-wider text-blue-600">
+              <div className="mb-5 border-b border-gray-200 pb-5 dark:border-gray-700">
+                <p className="mb-2 text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
                   Video Lessons {index + 1}
                 </p>
-                <h2 className="text-xl font-extrabold leading-snug text-gray-900 sm:text-2xl">
+                <h2 className="text-xl font-extrabold leading-snug text-gray-900 dark:text-white sm:text-2xl">
                   {group.title}
                 </h2>
-                <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base">
+                <p className="mt-3 text-sm leading-7 text-gray-600 dark:text-gray-300 sm:text-base">
                   {group.description}
                 </p>
               </div>
 
-              <h3 className="mb-4 flex items-center gap-2 text-lg font-bold text-gray-800">
+              <h3 className="mb-4 flex items-center gap-2 text-lg font-bold text-gray-800 dark:text-white">
                 <span>▶️</span> Subject-wise Video Discussions
               </h3>
 
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {group.videos.map((video) => (
-                  <a
-                    key={video.subject}
-                    href={video.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex items-center justify-between rounded-xl border border-gray-200 bg-gray-50 p-4 transition hover:border-blue-400 hover:bg-blue-50"
-                  >
-                    <div>
-                      <p className="text-xs font-medium text-gray-500">
-                        Answer Key Discussion 2025
-                      </p>
-                      <h4 className="mt-1 font-bold text-gray-900">
-                        {video.subject}
-                      </h4>
-                    </div>
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-100 text-lg text-red-600 transition group-hover:bg-red-600 group-hover:text-white">
-                      ▶️
-                    </span>
-                  </a>
-                ))}
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {group.videos.map((video) => {
+                  const videoId = getYouTubeId(video.href);
+
+                  return (
+                    <a
+                      key={video.subject}
+                      href={video.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={"Watch " + video.subject + " video"}
+                      className="group overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
+                    >
+                      <div className="relative aspect-video overflow-hidden bg-gray-100 dark:bg-gray-700">
+                        {videoId ? (
+                          <img
+                            src={"https://img.youtube.com/vi/" + videoId + "/hqdefault.jpg"}
+                            alt={video.subject + " Christmas Exam answer key discussion video thumbnail"}
+                            loading="lazy"
+                            className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                          />
+                        ) : (
+                          <div className="flex h-full items-center justify-center text-4xl">
+                            ▶️
+                          </div>
+                        )}
+
+                        <div className="absolute inset-0 flex items-center justify-center bg-black/10 transition group-hover:bg-black/30">
+                          <span className="flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-2xl text-white shadow-lg transition group-hover:scale-110">
+                            ▶️
+                          </span>
+                        </div>
+                      </div>
+
+                      <div className="flex items-center justify-between gap-3 p-4">
+                        <div>
+                          <p className="text-xs font-medium text-gray-500 dark:text-gray-400">
+                            Answer Key Discussion 2025
+                          </p>
+                          <h4 className="mt-1 font-bold text-gray-900 dark:text-white">
+                            {video.subject}
+                          </h4>
+                        </div>
+                        <span className="shrink-0 text-sm font-bold text-red-600 dark:text-red-400">
+                          Watch ↗️
+                        </span>
+                      </div>
+                    </a>
+                  );
+                })}
               </div>
 
-              <p className="mt-5 text-sm leading-7 text-gray-600">
+              <p className="mt-5 text-sm leading-7 text-gray-600 dark:text-gray-300">
                 {group.afterDescription}
               </p>
 
-              <div className="mt-6 rounded-xl bg-blue-50 p-4 sm:p-5">
-                <h3 className="mb-4 text-base font-bold text-blue-900">
+              <div className="mt-6 rounded-xl bg-blue-50 p-4 dark:bg-blue-950/30 sm:p-5">
+                <h3 className="mb-4 text-base font-bold text-blue-900 dark:text-blue-200">
                   ✏️ Related Study Materials
                 </h3>
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -155,7 +191,7 @@ export default function VideoClassesPage() {
                     <Link
                       key={item.title}
                       href={item.href}
-                      className="rounded-lg border border-blue-100 bg-white px-4 py-3 text-sm font-semibold text-blue-700 transition hover:border-blue-400 hover:bg-blue-100"
+                      className="rounded-lg border border-blue-100 bg-white px-4 py-3 text-sm font-semibold text-blue-700 transition hover:border-blue-400 hover:bg-blue-100 dark:border-gray-700 dark:bg-gray-900 dark:text-blue-300 dark:hover:bg-gray-800"
                     >
                       📝 {item.title} →
                     </Link>
@@ -166,11 +202,11 @@ export default function VideoClassesPage() {
           ))}
         </div>
 
-        <section className="mt-10 rounded-2xl bg-indigo-50 p-6 text-center">
-          <h2 className="text-xl font-bold text-gray-900">
+        <section className="mt-10 rounded-2xl bg-indigo-50 p-6 text-center dark:bg-indigo-950/40">
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white">
             More Learning Resources
           </h2>
-          <p className="mx-auto mt-2 max-w-2xl text-sm leading-7 text-gray-600">
+          <p className="mx-auto mt-2 max-w-2xl text-sm leading-7 text-gray-600 dark:text-gray-300">
             Explore Exam Focus Plus for exam timetables, syllabus portions,
             previous year question papers and more study resources.
           </p>
@@ -184,7 +220,7 @@ export default function VideoClassesPage() {
           </a>
         </section>
 
-        <footer className="mt-10 border-t border-gray-200 pt-6 text-center text-sm text-gray-500">
+        <footer className="mt-10 border-t border-gray-200 pt-6 text-center text-sm text-gray-500 dark:border-gray-700 dark:text-gray-400">
           <p>© 2026 Exam Focus Plus. All Rights Reserved.</p>
         </footer>
 
