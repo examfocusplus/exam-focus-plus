@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Class 6 Christmas Exam Portions 2026 | Exam Focus Plus",
   description:
-    "Check Class 6 Christmas Exam Portions 2026. Get useful exam preparation information, Christmas exam timetable and previous year question papers through Exam Focus Plus.",
+    "Check Class 6 Christmas Exam Portions 2026, timetable, previous year question papers and subject-wise video classes at Exam Focus Plus.",
   keywords: [
     "Class 6 Christmas Exam Portions 2026",
     "Class 6 Christmas Exam Time Table 2026",
@@ -22,52 +22,68 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Class 6 Christmas Exam Portions 2026",
     description:
-      "Class 6 Christmas exam portions and preparation information for Kerala syllabus students.",
+      "Class 6 Christmas exam portions, preparation resources and video classes for Kerala syllabus students.",
     url: "https://examfocusplus.in/class-6-portions-26",
     type: "website",
   },
 };
 
+const videos = [
+  { subject: "Malayalam 1", href: "https://youtu.be/8-JnPX6NB6c" },
+  { subject: "Malayalam 2", href: "https://youtu.be/uhztqJ6MWTU" },
+  { subject: "Hindi", href: "https://youtu.be/leYkAEU1a8k" },
+  { subject: "Maths", href: "https://youtu.be/Y32VrYBLcdo" },
+  { subject: "Science", href: "https://youtu.be/wKj81c0puww" },
+];
+
+function getYouTubeId(url: string) {
+  const match = url.match(
+    /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/
+  );
+
+  return match ? match[1] : "";
+}
+
 const classes = [
   {
     name: "Class 5",
     href: "/class-5",
-    description: "Find Christmas exam timetables, portions and question papers.",
+    description: "Timetable, portions and question papers.",
   },
   {
     name: "Class 6",
     href: "/class-6",
-    description: "Explore examination resources and study materials for Class 6.",
+    description: "Class 6 examination resources.",
   },
   {
     name: "Class 7",
     href: "/class-7",
-    description: "Access exam schedules, study portions and previous papers.",
+    description: "Study materials and exam resources.",
   },
   {
     name: "Class 8",
     href: "/class-8",
-    description: "Find useful learning materials for Class 8 examinations.",
+    description: "Timetable, portions and question papers.",
   },
   {
     name: "Class 9",
     href: "/class-9",
-    description: "Explore examination resources and preparation materials.",
+    description: "Examination preparation materials.",
   },
   {
     name: "Class 10 (SSLC)",
     href: "/sslc",
-    description: "Access SSLC exam resources, portions and question papers.",
+    description: "SSLC study resources and exam updates.",
   },
   {
     name: "Plus One",
     href: "/plus-one",
-    description: "Find Higher Secondary First Year study materials.",
+    description: "Higher Secondary First Year resources.",
   },
   {
     name: "Plus Two",
     href: "/plus-two",
-    description: "Explore Higher Secondary Second Year exam resources.",
+    description: "Higher Secondary Second Year resources.",
   },
 ];
 
@@ -86,126 +102,146 @@ export default function Class6PortionsPage() {
           </h1>
 
           <p className="mt-4 text-sm leading-7 text-blue-50 sm:text-base">
-            Prepare for the Class 6 Christmas Examination 2026 with a clear
-            study plan and regular revision. Students should review the
-            chapters covered in their classes, practise important questions,
-            and revise each subject carefully before the examination.
-            Focus on understanding concepts rather than memorising answers.
-            Regular practice and proper time management can help students
-            prepare confidently for their exams.
+            Prepare for the Class 6 Christmas Examination 2026 with
+            proper revision and regular practice. Review your
+            classroom lessons, understand important concepts and
+            practise questions from different subjects. Use the
+            study resources and video discussions available on
+            Exam Focus Plus to support your preparation.
           </p>
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-          <div className="mb-3 text-2xl">📖</div>
-
           <h2 className="text-xl font-bold text-slate-800">
             Class 6 Christmas Exam Preparation
           </h2>
 
           <p className="mt-3 text-sm leading-7 text-slate-600">
-            Make a daily study timetable and give enough time to every
-            subject. Read your textbooks, revise classroom notes, and
-            practise questions regularly. Students can also use previous
-            question papers to understand the examination pattern and
-            improve their preparation. Complete your revision before
-            the examination and pay attention to topics that need
-            additional practice.
+            Follow a daily study schedule and revise every subject.
+            Read your textbooks, practise questions and use previous
+            year papers to prepare for the examination.
           </p>
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-          <div className="mb-3 text-2xl">📅</div>
+          <div className="mb-2 text-2xl">📅</div>
 
           <h2 className="text-xl font-bold text-slate-800">
             Class 6 Christmas Exam Time Table 2026
           </h2>
 
-          <p className="mt-3 text-sm leading-7 text-slate-600">
-            Check the Class 6 Christmas Exam Time Table 2026 to know
-            the examination dates, days and afternoon sessions for
-            each subject. Students can refer to the complete schedule
-            to organise their study time, plan revision and prepare
-            for the upcoming examinations.
+          <p className="mt-2 text-sm leading-7 text-slate-600">
+            Check the examination dates and afternoon sessions
+            to plan your revision before each subject.
           </p>
 
           <Link
             href="/class-6-christmas-timetable-26"
-            className="mt-5 inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
+            className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
           >
             View Class 6 Time Table
           </Link>
         </section>
 
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-          <div className="mb-3 text-2xl">📝</div>
+          <div className="mb-2 text-2xl">📝</div>
 
           <h2 className="text-xl font-bold text-slate-800">
             Class 6 Previous Year Question Papers
           </h2>
 
-          <p className="mt-3 text-sm leading-7 text-slate-600">
-            Practise with Class 6 previous year Christmas exam question
-            papers to become familiar with different types of questions.
-            Solving previous papers can help students improve their
-            answering skills, understand question patterns and manage
-            examination time effectively. Use these papers along with
-            textbook revision for better preparation.
+          <p className="mt-2 text-sm leading-7 text-slate-600">
+            Practise previous year Christmas exam papers to
+            understand question patterns and improve your
+            answering skills.
           </p>
 
           <Link
             href="/class-6-previous-year-questions-26"
-            className="mt-5 inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
+            className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
           >
             View Class 6 Question Papers
           </Link>
         </section>
 
-        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-          <div className="mb-3 text-2xl">🎥</div>
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <div className="mb-2 text-2xl">🎥</div>
 
           <h2 className="text-xl font-bold text-slate-800">
-            Class 6 Christmas Exam Video Classes
+            Class 6 Christmas Exam Answer Key Discussion 2025
           </h2>
 
-          <p className="mt-3 text-sm leading-7 text-slate-600">
-            Watch educational videos and exam preparation discussions
-            on the Exam Focus Plus YouTube channel. Students can use
-            video lessons as an additional learning resource while
-            revising textbook chapters and practising important
-            questions for the Class 6 Christmas examination.
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Watch subject-wise answer key discussions for the
+            Class 6 Christmas Examination 2025.
           </p>
 
-          <a
-            href="https://youtube.com/@examfocusplus-hg7hb"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex items-center justify-center rounded-lg bg-red-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
-          >
-            Watch Video Classes
-          </a>
+          <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            {videos.map((video) => {
+              const videoId = getYouTubeId(video.href);
+
+              return (
+                <a
+                  key={video.subject}
+                  href={video.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={"Watch Class 6 " + video.subject + " video"}
+                  className="group overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm transition hover:border-blue-400 hover:shadow-md"
+                >
+                  <div className="relative aspect-video overflow-hidden bg-slate-100">
+                    <img
+                      src={
+                        "https://img.youtube.com/vi/" +
+                        videoId +
+                        "/hqdefault.jpg"
+                      }
+                      alt={
+                        "Class 6 " +
+                        video.subject +
+                        " Christmas exam answer key discussion"
+                      }
+                      loading="lazy"
+                      className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                    />
+
+                    <div className="absolute inset-0 flex items-center justify-center bg-black/10 group-hover:bg-black/30">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-600 text-sm text-white shadow-md">
+                        ▶️
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center justify-between gap-1 p-2 sm:p-3">
+                    <h3 className="text-xs font-bold text-slate-800 sm:text-sm">
+                      {video.subject}
+                    </h3>
+
+                    <span className="text-xs font-semibold text-red-600">
+                      Watch ↗️
+                    </span>
+                  </div>
+                </a>
+              );
+            })}
+          </div>
         </section>
 
-        <section className="rounded-2xl border border-red-100 bg-white p-6 text-center shadow-sm">
-          <div className="mb-3 text-3xl">▶️</div>
-
+        <section className="rounded-2xl border border-red-100 bg-white p-5 text-center shadow-sm sm:p-6">
           <h2 className="text-xl font-bold text-slate-800">
             Subscribe to Exam Focus Plus
           </h2>
 
-          <p className="mt-3 text-sm leading-7 text-slate-600">
-            Exam Focus Plus provides educational videos, examination
-            updates, question paper discussions and study resources
-            for Kerala school students. Subscribe to our YouTube
-            channel to follow new learning videos and exam-related
-            content for different classes.
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Get educational videos, answer key discussions and
+            examination updates through our YouTube channel.
           </p>
 
           <a
-            href="https://youtube.com/@examfocusplus-hg7hb"
+            href="https://www.youtube.com/@examfocusplus-hg7hb"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-5 inline-flex items-center justify-center rounded-lg bg-red-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
+            className="mt-4 inline-flex items-center justify-center rounded-lg bg-red-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
           >
             Subscribe on YouTube
           </a>
@@ -216,11 +252,8 @@ export default function Class6PortionsPage() {
             Explore Resources for Other Classes
           </h2>
 
-          <p className="mt-3 text-sm leading-7 text-slate-600">
-            Exam Focus Plus provides examination resources and study
-            materials for different classes. Explore the class pages
-            below to find relevant timetables, portions and previous
-            year question papers.
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Browse examination resources for other classes.
           </p>
 
           <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -228,7 +261,7 @@ export default function Class6PortionsPage() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-400 hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-slate-50 p-3 transition hover:border-blue-400 hover:bg-blue-50 sm:p-4"
               >
                 <h3 className="font-bold text-blue-700">
                   {item.name}
@@ -238,7 +271,7 @@ export default function Class6PortionsPage() {
                   {item.description}
                 </p>
 
-                <span className="mt-3 inline-block text-sm font-semibold text-blue-600">
+                <span className="mt-2 inline-block text-xs font-semibold text-blue-600">
                   Explore →
                 </span>
               </Link>
