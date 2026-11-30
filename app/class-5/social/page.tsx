@@ -1,5 +1,13 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Class 5 Social Science",
+  robots: {
+    index: false,
+    follow: false
+  }
+};
+
 export default function Social() {
   return (
     <main className="min-h-screen bg-gray-50 p-8">
@@ -22,7 +30,6 @@ export default function Social() {
           </p>
         </Link>
 
-
         <Link
           href="#"
           className="bg-white rounded-3xl shadow-lg p-8 hover:shadow-2xl transition"
@@ -34,7 +41,6 @@ export default function Social() {
             Video Class & Revision
           </p>
         </Link>
-
 
         <Link
           href="#"
