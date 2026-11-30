@@ -62,9 +62,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
-        {/* Google AdSense Auto Ads Script */}
         <Script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1853280728697349"
@@ -72,7 +71,6 @@ export default function RootLayout({
           strategy="afterInteractive"
         />
 
-        {/* Google Analytics Script (GA4) */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-Z46FW0QVXX"
           strategy="afterInteractive"
@@ -89,7 +87,7 @@ export default function RootLayout({
       </head>
 
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={${geistSans.variable} ${geistMono.variable} antialiased}
       >
         <script
           type="application/ld+json"
