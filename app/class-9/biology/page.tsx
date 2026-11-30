@@ -1,3 +1,11 @@
+export const metadata = {
+  title: "Class 9 Biology",
+  robots: {
+    index: false,
+    follow: false
+  }
+};
+
 export default function Biology() {
   const chapters = [
     "Chapter 1",
