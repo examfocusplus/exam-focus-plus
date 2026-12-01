@@ -116,7 +116,7 @@ export default function PlusOnePortionsPage() {
           </p>
 
           <a
-            href="https://youtu.be/xwoKo-HSYBY?si=3t7i-HRlEDKX_hWD"
+            href="https://youtu.be/M0cfo4IIOhc"
             target="_blank"
             rel="noopener noreferrer"
             className="group block"
