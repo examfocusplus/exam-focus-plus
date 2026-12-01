@@ -9,6 +9,8 @@ export const metadata: Metadata = {
   keywords: [
     "SSLC Christmas Exam 2026",
     "SSLC Christmas Exam Time Table 2026",
+    "sslc christmas exam question paper 2026",
+    "sslc christmas exam question paper 2025",
     "Kerala SSLC Time Table 2026",
     "SSLC Exam Dates 2026",
     "Class 10 Christmas Exam 2026",
@@ -63,15 +65,6 @@ const resources = [
     button: "View Question Papers",
     status: "Question Paper PDFs",
   },
-  {
-    title: "SSLC Onam Exam Resources",
-    description:
-      "Explore SSLC Onam examination study resources in one place. Visit the Class 10 Onam Exam section to access the available examination materials and preparation resources.",
-    icon: "🌿",
-    href: "/onam-exam/class-10",
-    button: "View Onam Exam Resources",
-    status: "Onam Exam",
-  },
 ];
 
 const otherClasses = [
@@ -86,86 +79,81 @@ const otherClasses = [
 
 export default function SSLCPage() {
   return (
-    <main className="min-h-screen bg-gray-50 px-4 py-8 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-gray-50 px-3 py-4 sm:px-5 sm:py-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
 
-        <section className="relative mb-10 overflow-hidden rounded-3xl bg-gradient-to-br from-green-800 via-green-700 to-emerald-900 px-5 py-12 text-center text-white shadow-lg sm:px-10 sm:py-16">
-          <div className="absolute -right-10 -top-12 text-8xl opacity-10 sm:text-9xl">
+        {/* Hero Section */}
+        <section className="relative mb-6 overflow-hidden rounded-2xl bg-gradient-to-br from-green-800 via-green-700 to-emerald-900 px-4 py-7 text-center text-white shadow-md sm:px-8 sm:py-9">
+          <div className="absolute -right-5 -top-7 text-7xl opacity-10 sm:text-8xl">
             🎄
           </div>
 
           <div className="relative">
-            <p className="mb-3 text-sm font-bold tracking-[0.2em] text-green-200">
+            <p className="mb-1 text-xs font-bold tracking-[0.18em] text-green-200">
               EXAM FOCUS PLUS
             </p>
 
-            <div className="mb-4 text-5xl sm:text-6xl">
-              🎄
-            </div>
+            <div className="mb-2 text-4xl sm:text-5xl">🎄</div>
 
-            <h1 className="text-3xl font-extrabold sm:text-5xl">
+            <h1 className="text-2xl font-extrabold sm:text-4xl">
               SSLC Christmas Exam 2026
             </h1>
 
-            <p className="mx-auto mt-4 max-w-3xl text-sm leading-7 text-green-100 sm:text-base">
+            <p className="mx-auto mt-3 max-w-3xl text-sm leading-6 text-green-100">
               Welcome to the SSLC study resources section of Exam Focus
-              Plus. This page brings together useful examination
-              information and learning materials for Kerala Class 10
-              students. Find the Christmas Exam 2026 timetable,
-              subject-wise portions and previous year question papers.
-              Students can check their examination schedule, identify
-              the chapters to revise and practise with available
-              question papers. The resources are arranged in separate
-              sections for easy access. You can also visit the SSLC
-              Onam Exam section to explore its available study
-              materials. Use these resources to organise your
-              preparation and keep track of examination updates.
+              Plus. Kerala Class 10 students can find the Christmas Exam
+              2026 timetable, subject-wise portions and previous year
+              question papers here. Check the examination schedule,
+              identify the chapters to study and practise using available
+              question papers. These resources can help you plan your
+              revision, manage your study time and prepare for each
+              subject. You can also visit our SSLC Onam Exam section for
+              additional examination materials.
             </p>
 
-            <div className="mt-7 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-5 py-2 text-sm font-semibold text-white backdrop-blur-sm">
+            <div className="mt-4 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold text-white">
               Class 10 Study Resources
             </div>
           </div>
         </section>
 
-        <section className="mb-10">
-          <div className="mb-6 text-center">
-            <h2 className="text-2xl font-bold text-gray-900 sm:text-3xl">
+        {/* Christmas Resources */}
+        <section className="mb-6">
+          <div className="mb-4 text-center">
+            <h2 className="text-xl font-bold text-gray-900 sm:text-2xl">
               SSLC Christmas Exam Resources
             </h2>
-
-            <p className="mt-2 text-sm text-gray-600 sm:text-base">
-              Access the timetable, subject-wise portions and question
-              papers to support your examination preparation.
+            <p className="mt-1 text-sm text-gray-600">
+              Timetable, portions and question papers for your exam preparation.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {resources.slice(0, 3).map((item) => (
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {resources.map((item) => (
               <div
                 key={item.title}
-                className="flex h-full flex-col rounded-2xl border border-green-200 bg-green-50 p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md"
+                className="flex h-full flex-col rounded-xl border border-green-200 bg-green-50 p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
               >
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-green-100">
-                  <span className="text-3xl">{item.icon}</span>
+                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-green-100">
+                  <span className="text-2xl">{item.icon}</span>
                 </div>
 
-                <h3 className="text-xl font-bold text-gray-900">
+                <h3 className="text-lg font-bold text-gray-900">
                   {item.title}
                 </h3>
 
-                <p className="mt-3 flex-1 text-sm leading-7 text-gray-700">
+                <p className="mt-2 flex-1 text-sm leading-6 text-gray-700">
                   {item.description}
                 </p>
 
-                <div className="mt-5">
-                  <span className="mb-4 inline-flex rounded-full bg-white px-3 py-1 text-xs font-semibold text-green-800">
+                <div className="mt-3">
+                  <span className="mb-3 inline-flex rounded-full bg-white px-3 py-1 text-xs font-semibold text-green-800">
                     {item.status}
                   </span>
 
                   <Link
                     href={item.href}
-                    className="flex w-full items-center justify-center gap-2 rounded-xl bg-green-700 px-4 py-3 text-sm font-bold text-white transition hover:bg-green-800"
+                    className="flex w-full items-center justify-center gap-2 rounded-lg bg-green-700 px-3 py-2.5 text-sm font-bold text-white transition hover:bg-green-800"
                   >
                     {item.button}
                     <span aria-hidden="true">→</span>
@@ -176,98 +164,123 @@ export default function SSLCPage() {
           </div>
         </section>
 
-        <section className="mb-10 rounded-2xl border border-green-200 bg-green-50 p-6 shadow-sm sm:p-8">
-          <div className="grid gap-5 sm:grid-cols-[auto_1fr] sm:items-center">
-            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-green-100 text-4xl">
+        {/* Onam Exam Resources */}
+        <section className="mb-6 rounded-xl border border-green-200 bg-green-50 p-4 shadow-sm sm:p-5">
+          <div className="flex items-start gap-3">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-100 text-2xl">
               🌿
             </div>
 
-            <div>
-              <p className="mb-1 text-xs font-bold uppercase tracking-wider text-green-700">
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-bold uppercase tracking-wide text-green-700">
                 Additional Examination Resources
               </p>
 
-              <h2 className="text-xl font-bold text-gray-900 sm:text-2xl">
+              <h2 className="mt-1 text-lg font-bold text-gray-900">
                 SSLC Onam Exam
               </h2>
 
-              <p className="mt-2 text-sm leading-7 text-gray-700">
-                Looking for SSLC Onam examination materials? Visit the
-                separate Class 10 Onam Exam page to find the available
-                study resources and examination-related information.
+              <p className="mt-1 text-sm leading-6 text-gray-700">
+                Find the available Class 10 Onam examination study
+                materials and related resources on our separate SSLC
+                Onam Exam page.
               </p>
 
               <Link
                 href="/onam-exam/class-10"
-                className="mt-4 inline-flex items-center justify-center gap-2 rounded-lg bg-green-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-green-800"
+                className="mt-3 inline-flex items-center justify-center gap-2 rounded-lg bg-green-700 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-green-800"
               >
-                Explore SSLC Onam Exam
-                <span aria-hidden="true">→</span>
+                Explore SSLC Onam Exam →
               </Link>
             </div>
           </div>
         </section>
 
-        <section className="mb-10 rounded-2xl border border-green-100 bg-white p-6 shadow-sm sm:p-8">
-          <div className="mb-3 text-3xl">📖</div>
+        {/* Preparation Guide */}
+        <section className="mb-6 rounded-xl border border-green-100 bg-white p-4 shadow-sm sm:p-5">
+          <div className="flex items-center gap-2">
+            <span className="text-2xl">📖</span>
+            <h2 className="text-lg font-bold text-gray-900">
+              How to Prepare for SSLC Examinations
+            </h2>
+          </div>
 
-          <h2 className="text-xl font-bold text-gray-900">
-            Prepare Better for SSLC Examinations
-          </h2>
-
-          <p className="mt-3 text-sm leading-7 text-gray-600">
-            Start your preparation by checking the examination
-            timetable and reviewing the subject-wise portions. Complete
-            the chapters one by one and use previous year question
-            papers for practice. Regular revision and solving sample
-            questions can help you become familiar with different
-            question patterns.
+          <p className="mt-2 text-sm leading-6 text-gray-600">
+            Begin by checking the timetable and downloading the subject-wise
+            portions. Divide the available chapters into a daily study plan
+            and revise each subject regularly. After completing a chapter,
+            practise questions from previous year papers. This helps you
+            become familiar with question patterns, identify topics that
+            need more attention and improve your time management.
           </p>
+
+          <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
+            <div className="rounded-lg bg-green-50 p-3">
+              <p className="text-sm font-bold text-green-800">01. Check Portions</p>
+              <p className="mt-1 text-xs leading-5 text-gray-600">
+                Know which chapters are included in the examination.
+              </p>
+            </div>
+
+            <div className="rounded-lg bg-green-50 p-3">
+              <p className="text-sm font-bold text-green-800">02. Plan Revision</p>
+              <p className="mt-1 text-xs leading-5 text-gray-600">
+                Set aside time for every subject and revise regularly.
+              </p>
+            </div>
+
+            <div className="rounded-lg bg-green-50 p-3">
+              <p className="text-sm font-bold text-green-800">03. Practise Papers</p>
+              <p className="mt-1 text-xs leading-5 text-gray-600">
+                Solve previous papers to improve exam readiness.
+              </p>
+            </div>
+          </div>
         </section>
 
-        <section className="mb-10 rounded-2xl border border-red-200 bg-red-50 p-6 text-center shadow-sm sm:p-8">
-          <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-2xl font-bold text-white">
+        {/* YouTube Section */}
+        <section className="mb-6 rounded-xl border border-red-200 bg-red-50 p-4 text-center shadow-sm sm:p-5">
+          <div className="mx-auto mb-2 flex h-11 w-11 items-center justify-center rounded-full bg-red-600 text-xl font-bold text-white">
             ▶️
           </div>
 
-          <h2 className="text-xl font-bold text-gray-900">
+          <h2 className="text-lg font-bold text-gray-900">
             Learn with Exam Focus Plus
           </h2>
 
-          <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-gray-600">
-            Explore exam preparation videos, question paper
-            discussions, study tips and useful learning resources
-            through the Exam Focus Plus YouTube channel.
+          <p className="mx-auto mt-2 max-w-2xl text-sm leading-6 text-gray-600">
+            Watch exam preparation videos, question paper discussions,
+            study tips and useful learning resources on our YouTube channel.
           </p>
 
           <a
             href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-red-700"
+            className="mt-3 inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-red-700"
           >
             ▶️ Subscribe on YouTube
           </a>
         </section>
 
-        <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-bold text-gray-900">
+        {/* Other Classes */}
+        <section className="mb-4">
+          <h2 className="text-xl font-bold text-gray-900">
             Other Classes
           </h2>
 
-          <p className="mb-5 text-sm leading-7 text-gray-600">
-            Exam Focus Plus also provides examination resources for
-            other Kerala school classes. Visit the relevant class page
-            to explore available timetables, portions, question papers
-            and other study materials for your examination preparation.
+          <p className="mb-3 mt-1 text-sm leading-6 text-gray-600">
+            Explore examination timetables, portions, question papers
+            and other study materials available for different Kerala
+            school classes.
           </p>
 
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4">
             {otherClasses.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
-                className="rounded-lg border border-green-200 bg-green-100 px-4 py-3 text-center text-sm font-bold text-green-900 shadow-sm transition hover:bg-green-200"
+                className="rounded-lg border border-green-200 bg-green-100 px-3 py-2.5 text-center text-sm font-bold text-green-900 shadow-sm transition hover:bg-green-200"
               >
                 {item.name}
               </Link>
