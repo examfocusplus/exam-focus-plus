@@ -140,7 +140,7 @@ export default function PlusTwoPage() {
           </p>
         </section>
 
-        <section className="rounded-lg border border-red-900 bg-white p-3">
+        <section className="mb-4 rounded-lg border border-red-900 bg-white p-3">
           <h2 className="text-base font-bold text-gray-900">
             Exam Focus Plus YouTube Channel
           </h2>
@@ -159,6 +159,36 @@ export default function PlusTwoPage() {
           >
             ▶️ Visit YouTube Channel
           </a>
+        </section>
+
+        <section className="mb-4 rounded-lg border border-sky-200 bg-white p-3">
+          <h2 className="text-base font-bold text-gray-900">
+            More Higher Secondary Exam Resources
+          </h2>
+
+          <p className="mt-1 text-sm leading-5 text-gray-600">
+            Explore our Plus One study resources and examination updates.
+            Students preparing for improvement examinations can also find
+            the dedicated Plus One Improvement Exam page here.
+          </p>
+
+          <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+            <a
+              href="/plus-one"
+              className="rounded-lg border border-sky-200 bg-sky-100 p-3 text-center text-sm font-semibold text-sky-950 shadow-sm hover:bg-sky-200"
+            >
+              <span className="mb-1 block text-xl">📘</span>
+              Plus One Main Page →
+            </a>
+
+            <a
+              href="/plus-one-improvement-26"
+              className="rounded-lg border border-sky-200 bg-sky-100 p-3 text-center text-sm font-semibold text-sky-950 shadow-sm hover:bg-sky-200"
+            >
+              <span className="mb-1 block text-xl">📝</span>
+              Plus One Improvement Exam →
+            </a>
+          </div>
         </section>
 
       </div>
