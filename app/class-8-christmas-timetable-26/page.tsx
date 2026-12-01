@@ -40,6 +40,16 @@ const exams = [
 const pdfPath =
   "/pdf/christmas-exam-timetable/class-8-christmas-exam-timetable-26.pdf";
 
+const otherClasses = [
+  { name: "Class 5", href: "/class-5" },
+  { name: "Class 6", href: "/class-6" },
+  { name: "Class 7", href: "/class-7" },
+  { name: "Class 9", href: "/class-9" },
+  { name: "SSLC", href: "/sslc" },
+  { name: "Plus One", href: "/plus-one" },
+  { name: "Plus Two", href: "/plus-two" },
+];
+
 export default function Class8ChristmasTimetablePage() {
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-8 sm:px-6">
@@ -77,7 +87,7 @@ export default function Class8ChristmasTimetablePage() {
             Check the examination date, day and session for each subject.
           </p>
 
-          <div className="hidden overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm sm:block">
+          <div className="hidden overflow-hidden rounded-xl border border-blue-200 bg-white shadow-sm sm:block">
             <table className="w-full text-left">
               <thead className="bg-blue-50 text-sm text-slate-700">
                 <tr>
@@ -91,7 +101,7 @@ export default function Class8ChristmasTimetablePage() {
                 {exams.map((exam) => (
                   <tr
                     key={exam.date + exam.subject}
-                    className="border-t border-slate-100"
+                    className="border-t border-blue-100"
                   >
                     <td className="px-5 py-4 text-sm font-semibold text-slate-800">
                       {exam.date}
@@ -104,7 +114,7 @@ export default function Class8ChristmasTimetablePage() {
                       {exam.subject}
                     </td>
                     <td className="px-5 py-4 text-center">
-                      <span className="inline-block rounded-full bg-orange-100 px-4 py-1.5 text-xs font-bold text-orange-700">
+                      <span className="inline-block rounded-full bg-blue-100 px-4 py-1.5 text-xs font-bold text-blue-800">
                         {exam.session}
                       </span>
                     </td>
@@ -118,7 +128,7 @@ export default function Class8ChristmasTimetablePage() {
             {exams.map((exam) => (
               <article
                 key={exam.date + exam.subject}
-                className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm"
+                className="rounded-xl border border-blue-200 bg-white p-4 shadow-sm"
               >
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex min-w-0 items-center gap-3">
@@ -133,12 +143,12 @@ export default function Class8ChristmasTimetablePage() {
                     </div>
                   </div>
 
-                  <span className="shrink-0 rounded-full bg-orange-100 px-3 py-1.5 text-xs font-bold text-orange-700">
+                  <span className="shrink-0 rounded-full bg-blue-100 px-3 py-1.5 text-xs font-bold text-blue-800">
                     {exam.session}
                   </span>
                 </div>
 
-                <div className="mt-3 border-t border-slate-100 pt-3 text-sm font-semibold text-slate-600">
+                <div className="mt-3 border-t border-blue-100 pt-3 text-sm font-semibold text-slate-600">
                   📅 {exam.date}
                 </div>
               </article>
@@ -158,14 +168,14 @@ export default function Class8ChristmasTimetablePage() {
           </p>
         </section>
 
-        <section className="mt-6 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+        <section className="mt-6 rounded-xl border border-blue-200 bg-blue-50 p-5">
           <div className="flex items-center gap-3">
             <span className="text-3xl">📄</span>
             <div>
-              <h2 className="font-bold text-slate-800">
+              <h2 className="font-bold text-blue-950">
                 Class 8 Christmas Exam Time Table PDF
               </h2>
-              <p className="mt-1 text-sm text-slate-500">
+              <p className="mt-1 text-sm text-blue-800">
                 View or download the complete examination schedule.
               </p>
             </div>
@@ -184,7 +194,7 @@ export default function Class8ChristmasTimetablePage() {
             <a
               href={pdfPath}
               download
-              className="rounded-lg border border-blue-700 px-3 py-3 text-center text-sm font-semibold text-blue-700 hover:bg-blue-50"
+              className="rounded-lg border border-blue-700 bg-white px-3 py-3 text-center text-sm font-semibold text-blue-700 hover:bg-blue-100"
             >
               ⬇️ Download
             </a>
@@ -194,65 +204,77 @@ export default function Class8ChristmasTimetablePage() {
         <section className="mt-6 grid gap-3 sm:grid-cols-2">
           <a
             href="/class-8-portions-26"
-            className="rounded-xl border border-purple-200 bg-purple-50 p-5 transition hover:shadow-md"
+            className="rounded-xl border border-blue-200 bg-blue-50 p-5 transition hover:bg-blue-100"
           >
             <div className="text-2xl">📚</div>
-            <h2 className="mt-2 font-bold text-purple-950">
+            <h2 className="mt-2 font-bold text-blue-950">
               Class 8 Portions
             </h2>
-            <p className="mt-1 text-sm text-purple-800">
-              Check subject-wise Christmas exam portions and study resources.
+            <p className="mt-1 text-sm text-blue-800">
+              Check the Christmas examination portions and subject-wise study materials.
             </p>
-            <span className="mt-3 inline-block text-sm font-bold text-purple-700">
+            <span className="mt-3 inline-block text-sm font-bold text-blue-700">
               View Portions →
             </span>
           </a>
 
           <a
             href="/class-8-previous-year-questions-26"
-            className="rounded-xl border border-green-200 bg-green-50 p-5 transition hover:shadow-md"
+            className="rounded-xl border border-blue-200 bg-blue-50 p-5 transition hover:bg-blue-100"
           >
             <div className="text-2xl">📝</div>
-            <h2 className="mt-2 font-bold text-green-950">
+            <h2 className="mt-2 font-bold text-blue-950">
               Class 8 Question Papers
             </h2>
-            <p className="mt-1 text-sm text-green-800">
+            <p className="mt-1 text-sm text-blue-800">
               Practise with previous year question papers for exam preparation.
             </p>
-            <span className="mt-3 inline-block text-sm font-bold text-green-700">
+            <span className="mt-3 inline-block text-sm font-bold text-blue-700">
               View Question Papers →
             </span>
           </a>
         </section>
 
-        <section className="mt-6 rounded-xl border border-red-200 bg-gradient-to-r from-red-50 to-orange-50 p-5">
-          <div className="flex items-center gap-3">
-            <span className="text-3xl">▶️</span>
-            <div>
-              <h2 className="font-bold text-slate-800">
-                Exam Focus Plus YouTube Channel
-              </h2>
-              <p className="mt-1 text-sm leading-6 text-slate-600">
-                Visit our YouTube channel for educational videos, exam
-                updates and useful learning resources for students.
-              </p>
-            </div>
-          </div>
-
+        <section className="mt-6 rounded-xl border border-blue-200 bg-blue-50 p-5">
+          <h2 className="text-lg font-bold text-blue-950">
+            Exam Focus Plus YouTube Channel
+          </h2>
+          <p className="mt-2 text-sm leading-6 text-blue-900">
+            Visit the Exam Focus Plus YouTube channel for educational
+            videos, exam updates and useful learning resources.
+          </p>
           <a
             href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-block rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white hover:bg-red-700"
+            className="mt-4 inline-block rounded-lg bg-blue-700 px-5 py-3 text-sm font-bold text-white hover:bg-blue-800"
           >
             ▶️ Visit YouTube Channel
           </a>
         </section>
 
+        <section className="mt-8">
+          <h2 className="mb-4 text-lg font-bold text-slate-800">
+            Other Classes
+          </h2>
+
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {otherClasses.map((item) => (
+              <a
+                key={item.name}
+                href={item.href}
+                className="rounded-lg border border-blue-200 bg-white px-4 py-3 text-center text-sm font-bold text-blue-800 shadow-sm transition hover:bg-blue-700 hover:text-white"
+              >
+                {item.name}
+              </a>
+            ))}
+          </div>
+        </section>
+
         <div className="mt-8 text-center">
           <a
             href="/class-8"
-            className="inline-block rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100"
+            className="inline-block rounded-lg border border-blue-200 bg-white px-5 py-3 text-sm font-semibold text-blue-800 hover:bg-blue-50"
           >
             ← Back to Class 8
           </a>
