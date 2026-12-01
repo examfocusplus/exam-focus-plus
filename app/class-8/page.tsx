@@ -58,21 +58,33 @@ const sections = [
   },
 ];
 
+const otherClasses = [
+  { name: "Class 5", href: "/class-5" },
+  { name: "Class 6", href: "/class-6" },
+  { name: "Class 7", href: "/class-7" },
+  { name: "Class 9", href: "/class-9" },
+  { name: "SSLC", href: "/sslc" },
+  { name: "Plus One", href: "/plus-one" },
+  { name: "Plus Two", href: "/plus-two" },
+];
+
 export default function Class8Page() {
   return (
-    <main className="min-h-screen bg-gray-50 px-4 py-10 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-6xl">
+    <main className="min-h-screen bg-slate-50 px-4 py-8 sm:px-6">
+      <div className="mx-auto max-w-5xl">
 
-        <div className="mb-10 text-center">
-          <p className="mb-3 font-semibold text-blue-600">
+        <section className="mb-8 rounded-2xl border border-blue-200 bg-gradient-to-r from-indigo-950 to-blue-800 p-6 text-white shadow-lg sm:p-9">
+          <div className="mb-3 text-3xl">🎓</div>
+
+          <p className="mb-2 text-sm font-bold tracking-wide text-blue-200">
             EXAM FOCUS PLUS
           </p>
 
-          <h1 className="text-3xl font-bold text-gray-900 sm:text-4xl">
-            Class 8 Christmas Exam 2026
+          <h1 className="text-2xl font-bold leading-tight sm:text-3xl">
+            CLASS 8 CHRISTMAS EXAM 2026
           </h1>
 
-          <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-gray-600">
+          <p className="mt-4 text-sm leading-7 text-blue-100 sm:text-base">
             Welcome to the Class 8 Christmas Exam section of Exam Focus
             Plus. This page helps Kerala Class 8 students and parents
             access useful examination resources in one place. Students
@@ -88,40 +100,94 @@ export default function Class8Page() {
             computers. Exam Focus Plus aims to make Kerala school
             examination resources simple and easy to access.
           </p>
-        </div>
+        </section>
 
-        <h2 className="mb-6 text-2xl font-bold text-gray-900">
-          Class 8 Christmas Exam Resources
-        </h2>
+        <section>
+          <div className="mb-5">
+            <h2 className="text-xl font-bold text-slate-800 sm:text-2xl">
+              📘 Class 8 Christmas Exam Resources
+            </h2>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {sections.map((section) => (
-            <div
-              key={section.title}
-              className="flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
-            >
-              <div className="mb-4 text-4xl">
-                {section.icon}
-              </div>
+            <p className="mt-2 text-sm leading-6 text-slate-600">
+              Access the timetable, subject-wise portions and previous
+              year question papers for your examination preparation.
+            </p>
+          </div>
 
-              <h3 className="text-xl font-bold text-gray-900">
-                {section.title}
-              </h3>
-
-              <p className="mt-3 flex-grow leading-7 text-gray-600">
-                {section.description}
-              </p>
-
-              <a
-                href={section.href}
-                className="mt-5 inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {sections.map((section) => (
+              <article
+                key={section.title}
+                className="flex flex-col rounded-xl border border-blue-200 bg-blue-50 p-5 shadow-sm transition hover:shadow-md"
               >
-                {section.button}
-                <span className="ml-2">→</span>
-              </a>
+                <div className="mb-4 text-3xl">
+                  {section.icon}
+                </div>
+
+                <h3 className="text-lg font-bold text-blue-950">
+                  {section.title}
+                </h3>
+
+                <p className="mt-3 flex-grow text-sm leading-7 text-blue-900">
+                  {section.description}
+                </p>
+
+                <a
+                  href={section.href}
+                  className="mt-5 inline-flex items-center justify-center rounded-lg bg-blue-700 px-4 py-3 text-sm font-semibold text-white transition hover:bg-blue-800"
+                >
+                  {section.button}
+                  <span className="ml-2">→</span>
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-6 rounded-xl border border-red-200 bg-red-50 p-5">
+          <div className="flex items-center gap-3">
+            <span className="text-3xl">▶️</span>
+
+            <div>
+              <h2 className="font-bold text-red-950">
+                Exam Focus Plus YouTube Channel
+              </h2>
+
+              <p className="mt-1 text-sm leading-6 text-red-800">
+                Subscribe to Exam Focus Plus for educational videos,
+                exam updates, question paper discussions and useful
+                learning resources for school students.
+              </p>
             </div>
-          ))}
-        </div>
+          </div>
+
+          <a
+            href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-block rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-red-700"
+          >
+            ▶️ Subscribe to YouTube Channel
+          </a>
+        </section>
+
+        <section className="mt-8">
+          <h2 className="mb-4 text-lg font-bold text-slate-800">
+            Other Classes
+          </h2>
+
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {otherClasses.map((item) => (
+              <a
+                key={item.name}
+                href={item.href}
+                className="rounded-lg border border-blue-700 bg-blue-700 px-4 py-3 text-center text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
+              >
+                {item.name}
+              </a>
+            ))}
+          </div>
+        </section>
 
       </div>
     </main>
