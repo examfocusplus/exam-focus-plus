@@ -225,7 +225,7 @@ export default function Class8TimeTable() {
 
           <div className="mt-5 flex flex-wrap gap-3">
             <a
-              href="/pdf/class-8-onam-timetable.pdf"
+              href="/pdf/class-8-onam-timetable(2).pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"

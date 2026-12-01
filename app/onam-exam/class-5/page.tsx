@@ -80,7 +80,7 @@ const exams = [
   },
 ];
 
-const pdfUrl = "/pdf/class-5-onam-timetable.pdf";
+const pdfUrl = "/pdf/class-5-onam-timetable-26.pdf";
 
 const relatedResources = [
   {

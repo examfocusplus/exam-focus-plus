@@ -228,7 +228,7 @@ export default function Class6OnamExam() {
             </a>
 
             <a
-              href="/pdf/class-6-onam-timetable.pdf"
+              href="/pdf/class-6-onam-timetable-26.pdf"
               download
               className="rounded-lg border border-blue-700 px-5 py-2.5 text-sm font-semibold text-blue-700 transition hover:bg-blue-50"
             >

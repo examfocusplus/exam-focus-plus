@@ -7,6 +7,8 @@ export const metadata: Metadata = {
     "Check the Kerala Class 9 Onam Exam Time Table 2026. Download the PDF schedule and find useful study materials, subject-wise portions and previous year question papers for exam preparation.",
   keywords: [
     "Class 9 Onam Exam Time Table 2026",
+    "class 9 onam exam question paper 2026",
+    "class 9 onam exam answer key 2026",
     "Kerala Class 9 Exam Timetable",
     "Class 9 Onam Exam PDF",
     "Class 9 Portions",
@@ -229,7 +231,7 @@ export default function Class9TimeTable() {
 
           <div className="flex flex-wrap gap-3">
             <a
-              href="/pdf/class-9-onam-timetable.pdf"
+              href="/pdf/class-9-onam-timetable(2).pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg bg-blue-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-800"
