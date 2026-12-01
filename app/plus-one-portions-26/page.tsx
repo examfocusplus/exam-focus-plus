@@ -6,7 +6,6 @@ const subjects = [
   { name: "Chemistry", file: "chemistry-11.pdf" },
   { name: "Biology", file: "biology-11.pdf" },
   { name: "Computer Science", file: "computer-science-11.pdf" },
-  { name: "English", file: "english-11.pdf" },
 ];
 
 export const metadata = {
