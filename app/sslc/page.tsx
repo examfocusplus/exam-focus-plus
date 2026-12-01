@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     "SSLC Question Papers PDF",
     "Kerala Class 10 Study Materials",
     "SSLC Exam Preparation 2026",
+    "SSLC Onam Exam",
     "Exam Focus Plus",
   ],
   alternates: {
@@ -36,38 +37,51 @@ export const metadata: Metadata = {
 
 const resources = [
   {
-    title: "Christmas Exam Time Table",
+    title: "Christmas Exam Time Table 2026",
     description:
-      "Check the Kerala SSLC Christmas Exam 2026 subject-wise timetable with examination dates and FN/AN sessions. View or download the complete timetable PDF.",
+      "Check the Kerala SSLC Christmas Exam 2026 subject-wise timetable with examination dates and FN/AN sessions. View the complete schedule and download the timetable PDF to plan your revision.",
     icon: "📅",
-    color: "bg-blue-50",
-    iconColor: "text-blue-600",
     href: "/sslc-christmas-timetable-26",
     button: "View Time Table",
     status: "Time Table Available",
   },
   {
-    title: "Christmas Exam Portions",
+    title: "Christmas Exam Portions 2026",
     description:
-      "Find SSLC Class 10 subject-wise Christmas exam portions PDFs. Access the available study materials and prepare for your examinations.",
+      "Find SSLC Class 10 subject-wise Christmas exam portions and available PDF study materials. Use the portions to identify the chapters included in the examination and organise your subject-wise preparation.",
     icon: "📚",
-    color: "bg-green-50",
-    iconColor: "text-green-600",
     href: "/sslc-portions-26",
     button: "View Portions",
-    status: "PDF Resources",
+    status: "Study Materials",
   },
   {
     title: "Previous Year Question Papers",
     description:
-      "Practise with SSLC previous year question papers to understand question patterns and improve your examination preparation.",
+      "Practise with SSLC previous year Christmas examination question papers. Reviewing earlier papers helps students understand question patterns, practise important topics and improve their exam preparation.",
     icon: "📝",
-    color: "bg-purple-50",
-    iconColor: "text-purple-600",
     href: "/sslc-previous-year-questions-26",
     button: "View Question Papers",
-    status: "PDF Resources",
+    status: "Question Paper PDFs",
   },
+  {
+    title: "SSLC Onam Exam Resources",
+    description:
+      "Explore SSLC Onam examination study resources in one place. Visit the Class 10 Onam Exam section to access the available examination materials and preparation resources.",
+    icon: "🌿",
+    href: "/onam-exam/class-10",
+    button: "View Onam Exam Resources",
+    status: "Onam Exam",
+  },
+];
+
+const otherClasses = [
+  { name: "Class 5", href: "/class-5" },
+  { name: "Class 6", href: "/class-6" },
+  { name: "Class 7", href: "/class-7" },
+  { name: "Class 8", href: "/class-8" },
+  { name: "Class 9", href: "/class-9" },
+  { name: "Plus One", href: "/plus-one" },
+  { name: "Plus Two", href: "/plus-two" },
 ];
 
 export default function SSLCPage() {
@@ -93,10 +107,19 @@ export default function SSLCPage() {
               SSLC Christmas Exam 2026
             </h1>
 
-            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-green-100 sm:text-base">
-              Your study companion for Kerala SSLC Christmas
-              Examination 2026. Find exam portions, timetable
-              updates and question papers in one place.
+            <p className="mx-auto mt-4 max-w-3xl text-sm leading-7 text-green-100 sm:text-base">
+              Welcome to the SSLC study resources section of Exam Focus
+              Plus. This page brings together useful examination
+              information and learning materials for Kerala Class 10
+              students. Find the Christmas Exam 2026 timetable,
+              subject-wise portions and previous year question papers.
+              Students can check their examination schedule, identify
+              the chapters to revise and practise with available
+              question papers. The resources are arranged in separate
+              sections for easy access. You can also visit the SSLC
+              Onam Exam section to explore its available study
+              materials. Use these resources to organise your
+              preparation and keep track of examination updates.
             </p>
 
             <div className="mt-7 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-5 py-2 text-sm font-semibold text-white backdrop-blur-sm">
@@ -112,22 +135,18 @@ export default function SSLCPage() {
             </h2>
 
             <p className="mt-2 text-sm text-gray-600 sm:text-base">
-              Access useful study materials for your examination preparation.
+              Access the timetable, subject-wise portions and question
+              papers to support your examination preparation.
             </p>
           </div>
 
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {resources.map((item) => (
+            {resources.slice(0, 3).map((item) => (
               <div
                 key={item.title}
-                className="flex h-full flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md"
+                className="flex h-full flex-col rounded-2xl border border-green-200 bg-green-50 p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md"
               >
-                <div
-                  className={
-                    "mb-5 flex h-14 w-14 items-center justify-center rounded-2xl " +
-                    item.color
-                  }
-                >
+                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-green-100">
                   <span className="text-3xl">{item.icon}</span>
                 </div>
 
@@ -135,12 +154,12 @@ export default function SSLCPage() {
                   {item.title}
                 </h3>
 
-                <p className="mt-3 flex-1 text-sm leading-7 text-gray-600">
+                <p className="mt-3 flex-1 text-sm leading-7 text-gray-700">
                   {item.description}
                 </p>
 
                 <div className="mt-5">
-                  <span className="mb-4 inline-flex rounded-full bg-gray-100 px-3 py-1 text-xs font-semibold text-gray-600">
+                  <span className="mb-4 inline-flex rounded-full bg-white px-3 py-1 text-xs font-semibold text-green-800">
                     {item.status}
                   </span>
 
@@ -157,27 +176,103 @@ export default function SSLCPage() {
           </div>
         </section>
 
-        <section className="rounded-2xl border border-green-100 bg-white p-6 text-center shadow-sm sm:p-8">
+        <section className="mb-10 rounded-2xl border border-green-200 bg-green-50 p-6 shadow-sm sm:p-8">
+          <div className="grid gap-5 sm:grid-cols-[auto_1fr] sm:items-center">
+            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-green-100 text-4xl">
+              🌿
+            </div>
+
+            <div>
+              <p className="mb-1 text-xs font-bold uppercase tracking-wider text-green-700">
+                Additional Examination Resources
+              </p>
+
+              <h2 className="text-xl font-bold text-gray-900 sm:text-2xl">
+                SSLC Onam Exam
+              </h2>
+
+              <p className="mt-2 text-sm leading-7 text-gray-700">
+                Looking for SSLC Onam examination materials? Visit the
+                separate Class 10 Onam Exam page to find the available
+                study resources and examination-related information.
+              </p>
+
+              <Link
+                href="/onam-exam/class-10"
+                className="mt-4 inline-flex items-center justify-center gap-2 rounded-lg bg-green-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-green-800"
+              >
+                Explore SSLC Onam Exam
+                <span aria-hidden="true">→</span>
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        <section className="mb-10 rounded-2xl border border-green-100 bg-white p-6 shadow-sm sm:p-8">
           <div className="mb-3 text-3xl">📖</div>
 
           <h2 className="text-xl font-bold text-gray-900">
-            Prepare Better with Exam Focus Plus
+            Prepare Better for SSLC Examinations
+          </h2>
+
+          <p className="mt-3 text-sm leading-7 text-gray-600">
+            Start your preparation by checking the examination
+            timetable and reviewing the subject-wise portions. Complete
+            the chapters one by one and use previous year question
+            papers for practice. Regular revision and solving sample
+            questions can help you become familiar with different
+            question patterns.
+          </p>
+        </section>
+
+        <section className="mb-10 rounded-2xl border border-red-200 bg-red-50 p-6 text-center shadow-sm sm:p-8">
+          <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-2xl font-bold text-white">
+            ▶️
+          </div>
+
+          <h2 className="text-xl font-bold text-gray-900">
+            Learn with Exam Focus Plus
           </h2>
 
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-gray-600">
-            Explore subject-wise study materials and examination
-            resources for Kerala students. We will update this page
-            as more SSLC Christmas examination resources become available.
+            Explore exam preparation videos, question paper
+            discussions, study tips and useful learning resources
+            through the Exam Focus Plus YouTube channel.
           </p>
 
           <a
-            href="https://www.youtube.com/@examfocusplus-hg7hb"
+            href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-red-700"
           >
-            ▶️ Visit Our YouTube Channel
+            ▶️ Subscribe on YouTube
           </a>
+        </section>
+
+        <section className="mb-8">
+          <h2 className="mb-3 text-2xl font-bold text-gray-900">
+            Other Classes
+          </h2>
+
+          <p className="mb-5 text-sm leading-7 text-gray-600">
+            Exam Focus Plus also provides examination resources for
+            other Kerala school classes. Visit the relevant class page
+            to explore available timetables, portions, question papers
+            and other study materials for your examination preparation.
+          </p>
+
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+            {otherClasses.map((item) => (
+              <Link
+                key={item.name}
+                href={item.href}
+                className="rounded-lg border border-green-200 bg-green-100 px-4 py-3 text-center text-sm font-bold text-green-900 shadow-sm transition hover:bg-green-200"
+              >
+                {item.name}
+              </Link>
+            ))}
+          </div>
         </section>
 
       </div>
