@@ -1,28 +1,4 @@
-[4:44 PM, 12/1/2026] +91 85479 97469: import type { Metadata } from "next";
-import ContactForm from "./ContactForm";
-
-export const metadata: Metadata = {
-  title: "Contact Us | Exam Focus Plus",
-  description:
-    "Contact Exam Focus Plus for questions, suggestions, PDF issues, corrections and educational support.",
-  alternates: {
-    canonical: "https://examfocusplus.in/contact",
-  },
-  openGraph: {
-    title: "Contact Us | Exam Focus Plus",
-    description:
-      "Get in touch with Exam Focus Plus for questions, suggestions and support.",
-    url: "https://examfocusplus.in/contact",
-    siteName: "Exam Focus Plus",
-    type: "website",
-  },
-};
-
-export default function ContactPage() {
-  return (
-    <main className="min-h-screen bg-gray-50 px-3 py-5 sm:px-4 sm:py-7">
-      <div className="mx-a…
-[4:47 PM, 12/1/2026] +91 85479 97469: "use client";
+"use client";
 
 import { useState } from "react";
 
@@ -54,9 +30,7 @@ export default function ContactForm() {
         setStatus("Your message has been sent successfully. Thank you!");
         form.reset();
       } else {
-        setStatus(
-          result.message || "Unable to send your message. Please try again."
-        );
+        setStatus(result.message || "Unable to send your message. Please try again.");
       }
     } catch {
       setStatus("Something went wrong. Please try again later.");
@@ -147,16 +121,13 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={loading}
-          className="w-full rounded-lg bg-blue-700 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-800 disabled:cursor-not-allowed disabled:opacity-60"
+          className="w-full rounded-lg bg-blue-700 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-800 disabled:opacity-60"
         >
           {loading ? "Sending..." : "Send Message →"}
         </button>
 
         {status && (
-          <p
-            role="status"
-            className="rounded-lg bg-blue-50 p-3 text-sm text-blue-900"
-          >
+          <p role="status" className="rounded-lg bg-blue-50 p-3 text-sm text-blue-900">
             {status}
           </p>
         )}
