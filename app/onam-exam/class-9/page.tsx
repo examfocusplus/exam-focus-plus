@@ -231,7 +231,7 @@ export default function Class9TimeTable() {
 
           <div className="flex flex-wrap gap-3">
             <a
-              href="/pdf/class-9-onam-timetable(2).pdf"
+              href="/pdf/class-9-onam-timetable-26.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg bg-blue-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-800"
@@ -240,7 +240,7 @@ export default function Class9TimeTable() {
             </a>
 
             <a
-              href="/pdf/class-9-onam-timetable.pdf"
+              href="/pdf/class-9-onam-timetable-26.pdf"
               download
               className="inline-flex items-center justify-center rounded-lg border border-blue-700 px-5 py-3 text-sm font-semibold text-blue-700 transition hover:bg-blue-50"
             >

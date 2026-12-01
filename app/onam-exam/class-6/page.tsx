@@ -219,7 +219,7 @@ export default function Class6OnamExam() {
 
           <div className="mt-5 flex flex-wrap gap-3">
             <a
-              href="/pdf/class-6-onam-timetable.pdf"
+              href="/pdf/class-6-onam-timetable-26.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"

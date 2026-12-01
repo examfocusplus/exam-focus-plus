@@ -238,7 +238,7 @@ export default function Class10TimeTable() {
             </a>
 
             <a
-              href="/pdf/class-10-onam-timetable.pdf"
+              href="/pdf/sslc-onam-timetable.pdf"
               download
               className="inline-flex items-center justify-center rounded-lg border border-blue-700 px-5 py-3 text-sm font-semibold text-blue-700 transition hover:bg-blue-50"
             >
