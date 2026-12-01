@@ -178,7 +178,7 @@ export default function PlusTwoPage() {
               className="rounded-lg border border-sky-200 bg-sky-100 p-3 text-center text-sm font-semibold text-sky-950 shadow-sm hover:bg-sky-200"
             >
               <span className="mb-1 block text-xl">📘</span>
-              Plus One Main Page →
+              Plus One Resources →
             </a>
 
             <a
