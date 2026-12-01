@@ -1,4 +1,11 @@
 import type { Metadata } from "next";
+import {
+  BookOpen,
+  FileText,
+  Eye,
+  Download,
+  GraduationCap,
+} from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Class 9 Christmas Exam Portions 2026 PDF | Kerala",
@@ -12,9 +19,18 @@ export const metadata: Metadata = {
     "Class 9 Subject Wise Portions",
     "Class 9 Christmas Exam Question Paper 2026",
     "Class 9 Christmas Exam 2026 PDF",
+    "Exam Focus Plus",
   ],
   alternates: {
     canonical: "https://examfocusplus.in/class-9-portions-26",
+  },
+  openGraph: {
+    title: "Class 9 Christmas Exam Portions 2026",
+    description:
+      "Download Kerala Class 9 Christmas Exam 2026 subject-wise portions PDFs.",
+    url: "https://examfocusplus.in/class-9-portions-26",
+    siteName: "Exam Focus Plus",
+    type: "website",
   },
 };
 
@@ -30,104 +46,230 @@ const subjects = [
   { name: "History", file: "history-9.pdf", icon: "🏛️" },
 ];
 
+const otherClasses = [
+  { name: "Class 5", href: "/class-5" },
+  { name: "Class 6", href: "/class-6" },
+  { name: "Class 7", href: "/class-7" },
+  { name: "Class 8", href: "/class-8" },
+  { name: "SSLC", href: "/sslc" },
+  { name: "Plus One", href: "/plus-one" },
+  { name: "Plus Two", href: "/plus-two" },
+];
+
 export default function Class9PortionsPage() {
   return (
-    <main className="min-h-screen bg-slate-50 px-4 py-8">
-      <div className="mx-auto max-w-5xl">
+    <main className="mx-auto max-w-5xl px-3 py-6 sm:px-6 sm:py-10">
+      <section className="mb-6 rounded-2xl bg-gradient-to-br from-indigo-950 to-blue-800 p-5 text-white shadow-md sm:p-7">
+        <div className="mb-3 text-3xl">📚</div>
 
-        <section className="mb-8 rounded-2xl bg-gradient-to-r from-indigo-950 to-blue-800 p-6 text-white shadow-lg sm:p-9">
-          <div className="mb-3 text-3xl">📚</div>
+        <h1 className="text-2xl font-bold leading-tight sm:text-3xl">
+          Class 9 Christmas Exam Portions 2026
+        </h1>
 
-          <h1 className="text-2xl font-bold leading-tight sm:text-3xl">
-            Class 9 Christmas Exam Portions 2026
-          </h1>
+        <p className="mt-4 text-sm leading-7 text-blue-100">
+          Prepare for the Kerala Class 9 Christmas Examination 2026 with
+          subject-wise portions and study materials. This page provides easy
+          access to PDF files for Malayalam, Hindi, English, Mathematics,
+          Biology, Chemistry, Physics, Geography and History. Students can
+          refer to the individual subject PDFs to identify the topics
+          included in the examination and organise their preparation.
+          These resources are arranged in one place to make studying easier
+          and more convenient. Each document can be opened online or
+          downloaded for offline reading and revision. Use the subject-wise
+          portions to plan your study schedule and revise the relevant
+          topics before the Christmas examination.
+        </p>
+      </section>
 
-          <p className="mt-4 text-sm leading-7 text-blue-100 sm:text-base">
-            Prepare for the Kerala Class 9 Christmas Examination 2026 with
-            subject-wise portions and study materials. This page provides easy
-            access to PDF files for Malayalam, Hindi, English, Mathematics,
-            Biology, Chemistry, Physics, Geography and History. Students can
-            refer to the individual subject PDFs to identify the topics
-            included in the examination and organise their preparation.
-            These resources are arranged in one place to make studying easier
-            and more convenient. Each document can be opened online or
-            downloaded for offline reading and revision. Use the subject-wise
-            portions to plan your study schedule and revise the relevant
-            topics before the Christmas examination.
-          </p>
-        </section>
-
-        <section>
-          <h2 className="mb-2 text-xl font-bold text-slate-800 sm:text-2xl">
+      <section className="mb-6">
+        <div className="mb-4">
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white sm:text-2xl">
             Class 9 Subject-wise Portions
           </h2>
+          <p className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">
+            Select your subject to view or download the Christmas Exam 2026
+            portions PDF. The subject-wise files help you identify the topics
+            to study and revise for each examination.
+          </p>
+        </div>
 
-          <p className="mb-5 text-sm text-slate-600">
-            Select your subject to view or download the Christmas Exam 2026 PDF.
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {subjects.map((subject) => {
+            const pdfPath = "/pdf/portions/" + subject.file;
+
+            return (
+              <article
+                key={subject.file}
+                className="rounded-xl border border-blue-100 bg-white p-5 shadow-sm transition hover:shadow-md dark:border-blue-900 dark:bg-gray-900"
+              >
+                <div className="mb-4 flex items-center gap-3">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-2xl dark:bg-blue-950">
+                    {subject.icon}
+                  </div>
+
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900 dark:text-white">
+                      {subject.name}
+                    </h3>
+                    <p className="text-xs text-gray-500 dark:text-gray-400">
+                      Class 9 | Christmas Exam 2026
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex gap-2">
+                  <a
+                    href={pdfPath}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex flex-1 items-center justify-center gap-2 rounded-lg bg-blue-700 px-3 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"
+                  >
+                    <Eye size={16} />
+                    View PDF
+                  </a>
+
+                  <a
+                    href={pdfPath}
+                    download
+                    className="flex flex-1 items-center justify-center gap-2 rounded-lg border border-blue-700 bg-white px-3 py-2.5 text-sm font-semibold text-blue-700 transition hover:bg-blue-50 dark:bg-gray-900 dark:text-blue-300 dark:hover:bg-blue-950"
+                  >
+                    <Download size={16} />
+                    Download
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="mb-6 rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-blue-900 dark:bg-blue-950/40">
+        <div className="mb-2 flex items-center gap-2">
+          <BookOpen size={20} className="text-blue-700 dark:text-blue-300" />
+          <h2 className="font-bold text-gray-900 dark:text-white">
+            Preparation Tips
+          </h2>
+        </div>
+
+        <p className="text-sm leading-6 text-gray-700 dark:text-gray-300">
+          Check the portions for every subject and divide the topics according
+          to your available study time. Revise important lessons, practise
+          textbook questions and use the portions PDF as a reference while
+          preparing for the Christmas examination.
+        </p>
+      </section>
+
+      <section className="mb-6 grid gap-3 sm:grid-cols-2">
+        <a
+          href="/class-9-christmas-timetable-26"
+          className="rounded-xl border border-blue-100 bg-white p-4 transition hover:shadow-md dark:border-blue-900 dark:bg-gray-900"
+        >
+          <div className="mb-2 flex items-center gap-2">
+            <GraduationCap size={21} className="text-blue-700 dark:text-blue-300" />
+            <h3 className="font-bold text-gray-900 dark:text-white">
+              Class 9 Exam Time Table
+            </h3>
+          </div>
+          <p className="text-sm leading-6 text-gray-600 dark:text-gray-300">
+            Check the subject-wise examination dates and FN, AN sessions.
+          </p>
+          <span className="mt-3 inline-block text-sm font-bold text-blue-700 dark:text-blue-300">
+            View Time Table →
+          </span>
+        </a>
+
+        <a
+          href="/class-9-previous-year-questions-26"
+          className="rounded-xl border border-blue-100 bg-white p-4 transition hover:shadow-md dark:border-blue-900 dark:bg-gray-900"
+        >
+          <div className="mb-2 flex items-center gap-2">
+            <FileText size={21} className="text-blue-700 dark:text-blue-300" />
+            <h3 className="font-bold text-gray-900 dark:text-white">
+              Class 9 Question Papers
+            </h3>
+          </div>
+          <p className="text-sm leading-6 text-gray-600 dark:text-gray-300">
+            Practise with previous year question papers for exam preparation.
+          </p>
+          <span className="mt-3 inline-block text-sm font-bold text-blue-700 dark:text-blue-300">
+            View Question Papers →
+          </span>
+        </a>
+      </section>
+
+      <section className="mb-6 rounded-2xl bg-red-50 p-5 dark:bg-red-950/30">
+        <div className="flex flex-col items-center gap-3 text-center">
+          <div className="flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-xl font-bold text-red-600 dark:bg-red-900">
+            ▶️
+          </div>
+
+          <h2 className="font-bold text-gray-900 dark:text-white">
+            Subscribe to Exam Focus Plus
+          </h2>
+
+          <p className="max-w-2xl text-sm leading-6 text-gray-700 dark:text-gray-300">
+            Follow our YouTube channel for educational videos, exam-related
+            updates and useful learning support for school students.
           </p>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {subjects.map((subject) => {
-              const pdfPath = "/pdf/portions/" + subject.file;
-
-              return (
-                <article
-                  key={subject.file}
-                  className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm"
-                >
-                  <div className="mb-4 flex items-center gap-3">
-                    <span className="text-3xl">{subject.icon}</span>
-
-                    <div>
-                      <h3 className="text-lg font-bold text-slate-800">
-                        {subject.name}
-                      </h3>
-                      <p className="text-xs text-slate-500">
-                        Class 9 | Christmas Exam 2026
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="flex gap-2">
-                    <a
-                      href={pdfPath}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex-1 rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-semibold text-white hover:bg-blue-800"
-                    >
-                      View PDF
-                    </a>
-
-                    <a
-                      href={pdfPath}
-                      download
-                      className="flex-1 rounded-lg border border-blue-700 px-3 py-2.5 text-center text-sm font-semibold text-blue-700 hover:bg-blue-50"
-                    >
-                      ⬇️ Download
-                    </a>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </section>
-
-        <div className="mt-8 rounded-xl bg-blue-50 p-4 text-sm leading-6 text-blue-900">
-          <strong>Note:</strong> Each subject PDF contains the respective
-          Class 9 Christmas exam portions. Make sure the correct PDF is
-          uploaded before opening or downloading it.
-        </div>
-
-        <div className="mt-8 text-center">
           <a
-            href="/class-9"
-            className="inline-block rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-100"
+            href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-red-700"
           >
-            ← Back to Class 9
+            <span className="text-lg">▶️</span>
+            Subscribe on YouTube
           </a>
         </div>
+      </section>
 
-      </div>
+      <section className="mb-6 rounded-2xl border border-blue-100 bg-white p-5 text-center shadow-sm dark:border-blue-900 dark:bg-gray-900">
+        <h2 className="font-bold text-gray-900 dark:text-white">
+          Class 9 Christmas Exam Study Materials
+        </h2>
+
+        <p className="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+          Explore more Class 9 learning resources on Exam Focus Plus. Access
+          the examination timetable, subject-wise portions and previous year
+          question papers in one place. These resources can help you organise
+          your revision and prepare for the Christmas examination. Visit the
+          Class 9 page to find the available study materials and updates.
+        </p>
+
+        <a
+          href="/class-9"
+          className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"
+        >
+          View Class 9 Resources
+        </a>
+      </section>
+
+      <section className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
+        <h2 className="text-center text-lg font-bold text-gray-900 dark:text-white">
+          Other Classes
+        </h2>
+
+        <p className="mx-auto mt-2 mb-4 max-w-3xl text-center text-sm leading-7 text-gray-600 dark:text-gray-300">
+          Exam Focus Plus provides useful study resources for students across
+          different school classes. Explore the available class pages to find
+          examination timetables, subject-wise portions and previous year
+          question papers. Choose your class below to access relevant learning
+          materials, exam updates and preparation support for your studies.
+        </p>
+
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+          {otherClasses.map((item) => (
+            <a
+              key={item.name}
+              href={item.href}
+              className="rounded-lg border border-blue-700 bg-blue-700 px-4 py-3 text-center text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
+            >
+              {item.name}
+            </a>
+          ))}
+        </div>
+      </section>
     </main>
   );
 }
