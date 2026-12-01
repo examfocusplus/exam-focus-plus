@@ -45,7 +45,7 @@ export default function Class8ChristmasTimetablePage() {
     <main className="min-h-screen bg-slate-50 px-4 py-8 sm:px-6">
       <div className="mx-auto max-w-5xl">
 
-        <section className="mb-8 rounded-2xl bg-gradient-to-r from-indigo-950 to-blue-800 p-6 text-white shadow-lg sm:p-9">
+        <section className="mb-8 rounded-2xl border border-blue-200 bg-gradient-to-r from-indigo-950 to-blue-800 p-6 text-white shadow-lg sm:p-9">
           <div className="mb-3 text-3xl">📅</div>
 
           <h1 className="text-2xl font-bold leading-tight sm:text-3xl">
@@ -77,7 +77,6 @@ export default function Class8ChristmasTimetablePage() {
             Check the examination date, day and session for each subject.
           </p>
 
-          {/* Desktop timetable */}
           <div className="hidden overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm sm:block">
             <table className="w-full text-left">
               <thead className="bg-blue-50 text-sm text-slate-700">
@@ -115,7 +114,6 @@ export default function Class8ChristmasTimetablePage() {
             </table>
           </div>
 
-          {/* Mobile timetable cards */}
           <div className="grid gap-3 sm:hidden">
             {exams.map((exam) => (
               <article
@@ -148,7 +146,7 @@ export default function Class8ChristmasTimetablePage() {
           </div>
         </section>
 
-        <section className="mt-8 rounded-xl bg-blue-50 p-5">
+        <section className="mt-8 rounded-xl border border-blue-200 bg-blue-50 p-5">
           <h2 className="text-lg font-bold text-blue-950">
             Class 8 Christmas Exam Preparation
           </h2>
@@ -191,6 +189,64 @@ export default function Class8ChristmasTimetablePage() {
               ⬇️ Download
             </a>
           </div>
+        </section>
+
+        <section className="mt-6 grid gap-3 sm:grid-cols-2">
+          <a
+            href="/class-8-portions-26"
+            className="rounded-xl border border-purple-200 bg-purple-50 p-5 transition hover:shadow-md"
+          >
+            <div className="text-2xl">📚</div>
+            <h2 className="mt-2 font-bold text-purple-950">
+              Class 8 Portions
+            </h2>
+            <p className="mt-1 text-sm text-purple-800">
+              Check subject-wise Christmas exam portions and study resources.
+            </p>
+            <span className="mt-3 inline-block text-sm font-bold text-purple-700">
+              View Portions →
+            </span>
+          </a>
+
+          <a
+            href="/class-8-previous-year-questions-26"
+            className="rounded-xl border border-green-200 bg-green-50 p-5 transition hover:shadow-md"
+          >
+            <div className="text-2xl">📝</div>
+            <h2 className="mt-2 font-bold text-green-950">
+              Class 8 Question Papers
+            </h2>
+            <p className="mt-1 text-sm text-green-800">
+              Practise with previous year question papers for exam preparation.
+            </p>
+            <span className="mt-3 inline-block text-sm font-bold text-green-700">
+              View Question Papers →
+            </span>
+          </a>
+        </section>
+
+        <section className="mt-6 rounded-xl border border-red-200 bg-gradient-to-r from-red-50 to-orange-50 p-5">
+          <div className="flex items-center gap-3">
+            <span className="text-3xl">▶️</span>
+            <div>
+              <h2 className="font-bold text-slate-800">
+                Exam Focus Plus YouTube Channel
+              </h2>
+              <p className="mt-1 text-sm leading-6 text-slate-600">
+                Visit our YouTube channel for educational videos, exam
+                updates and useful learning resources for students.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-block rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white hover:bg-red-700"
+          >
+            ▶️ Visit YouTube Channel
+          </a>
         </section>
 
         <div className="mt-8 text-center">
