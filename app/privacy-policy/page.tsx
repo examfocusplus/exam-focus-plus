@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy | Exam Focus Plus",
   description:
-    "Read the Privacy Policy of Exam Focus Plus to understand how we handle information, cookies, advertising, and third-party services.",
+    "Read the Privacy Policy of Exam Focus Plus to understand how we collect, use and protect visitor information, cookies and advertising data.",
   alternates: {
     canonical: "https://examfocusplus.in/privacy-policy",
   },
@@ -11,168 +11,196 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="min-h-screen bg-gray-50 px-4 py-10 sm:px-6">
-      <article className="mx-auto max-w-4xl rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:p-10">
-        <header className="mb-8 border-b border-gray-200 pb-6">
-          <p className="mb-2 text-sm font-bold uppercase tracking-wide text-blue-700">
-            Exam Focus Plus
-          </p>
+    <main className="mx-auto max-w-4xl px-4 py-5">
+      <h1 className="mb-2 text-2xl font-bold text-gray-900">
+        Privacy Policy
+      </h1>
 
-          <h1 className="text-3xl font-extrabold text-gray-900">
-            Privacy Policy
-          </h1>
+      <p className="mb-4 text-xs text-gray-500">
+        Last updated: December 1, 2026
+      </p>
 
-          <p className="mt-3 text-sm text-gray-500">
-            Last updated: October 17, 2026
-          </p>
-        </header>
+      <div className="rounded-lg border border-gray-200 bg-white p-4 text-sm leading-7 text-gray-700 shadow-sm">
+        <p>
+          At Exam Focus Plus (https://examfocusplus.in), we respect the
+          privacy of our visitors. This Privacy Policy explains what
+          information may be collected when you visit our website and how
+          that information is used. By using our website, you agree to the
+          practices described in this policy.
+        </p>
 
-        <div className="space-y-7 text-sm leading-7 text-gray-700 sm:text-base">
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              1. Introduction
-            </h2>
-            <p>
-              Welcome to Exam Focus Plus
-              (https://examfocusplus.in). We provide educational resources
-              for students, including study materials, question papers,
-              answer keys, notes, MCQs, and examination updates.
-              This Privacy Policy explains how information may be collected
-              and used when you visit our website.
-            </p>
-          </section>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Information We Collect
+        </h2>
+        <p>
+          When visitors use our website, certain non-personal information
+          may be collected automatically, including IP address, browser
+          type, device information, pages visited, date and time of visits
+          and general usage data. If you contact us through our contact
+          form, we may collect your name, email address, subject and
+          message. This information is used only to respond to enquiries,
+          provide support and improve our website.
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              2. Information We Collect
-            </h2>
-            <p>
-              We do not ask visitors to provide personal information merely
-              to browse our educational content. However, information may
-              be collected when you voluntarily contact us or use features
-              that request personal details.
-            </p>
-            <p className="mt-2">
-              Our hosting provider and other services may process technical
-              information, such as browser type, device information, IP
-              address, and website usage data, for security and operational
-              purposes.
-            </p>
-          </section>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Cookies and Web Beacons
+        </h2>
+        <p>
+          Exam Focus Plus uses cookies and similar technologies to improve
+          website functionality, understand visitor activity and support
+          advertising services. Cookies are small text files stored in
+          your browser. Third-party services may also use cookies, web
+          beacons and similar technologies to collect information about
+          visits and interactions. Visitors can manage or disable cookies
+          through their browser settings. Some website features may not
+          work properly if cookies are disabled.
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              3. Cookies and Similar Technologies
-            </h2>
-            <p>
-              Cookies are small files stored on your device by websites
-              or third-party services. They may be used to support website
-              functionality, understand website traffic, and deliver
-              advertising where applicable.
-            </p>
-            <p className="mt-2">
-              You can manage or disable cookies through your browser
-              settings. Some website features may not function as expected
-              if certain cookies are disabled.
-            </p>
-          </section>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Google AdSense and Third-Party Advertising
+        </h2>
+        <p>
+          We may use Google AdSense to display advertisements on our
+          website. Google and other third-party advertising vendors may
+          use cookies, including the DoubleClick advertising cookie
+          (historically known as the DART cookie, where applicable), to
+          serve advertisements based on a user's previous visits to this
+          website or other websites. These technologies may also use IP
+          addresses, web beacons and other identifiers to measure
+          advertising performance and provide relevant advertisements.
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              4. Google AdSense and Advertising
-            </h2>
-            <p>
-              Exam Focus Plus may use Google AdSense or other advertising
-              services to display advertisements. If advertising services
-              are enabled, Google and its partners may use cookies or
-              similar technologies to serve, measure, and personalise ads,
-              subject to applicable settings and consent requirements.
-            </p>
-            <p className="mt-2">
-              Visitors can learn about Google's advertising practices and
-              manage available advertising preferences through Google's
-              advertising settings and privacy resources.
-            </p>
-          </section>
+        <p className="mt-2">
+          Users can manage or opt out of personalized advertising by
+          visiting Google Ads Settings:
+          {" "}
+          <a
+            href="https://adssettings.google.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            https://adssettings.google.com/
+          </a>
+          . Users can also learn about additional choices for
+          interest-based advertising at:
+          {" "}
+          <a
+            href="https://www.aboutads.info/choices/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            About Ads
+          </a>
+          .
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              5. How We Use Information
-            </h2>
-            <p>Information may be used to:</p>
-            <ul className="mt-2 list-disc space-y-1 pl-6">
-              <li>Maintain and improve our website.</li>
-              <li>Understand website performance and usage.</li>
-              <li>Respond to messages and enquiries.</li>
-              <li>Protect the website against spam, abuse, and security threats.</li>
-              <li>Support advertising services where enabled.</li>
-            </ul>
-          </section>
+        <p className="mt-2">
+          For more information about how Google uses data when visitors
+          use websites that display Google services, please visit:
+          {" "}
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            How Google uses information from partner sites
+          </a>
+          .
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              6. Third-Party Links and Services
-            </h2>
-            <p>
-              Our website may contain links to external websites, educational
-              resources, video platforms, or downloadable files. These
-              third-party services have their own privacy policies and
-              practices. We are not responsible for the privacy practices
-              of external websites.
-            </p>
-          </section>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Google Analytics
+        </h2>
+        <p>
+          We may use Google Analytics to understand website traffic and
+          visitor interactions. Google Analytics may collect information
+          such as pages visited, device and browser details, approximate
+          location and usage activity. This information helps us analyse
+          website performance and improve our educational content.
+          Google's data practices are explained in its Privacy Policy.
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              7. Children's Privacy
-            </h2>
-            <p>
-              Our website provides educational resources that may be useful
-              to school students. We do not knowingly seek to collect
-              personal information from children unnecessarily. Parents
-              or guardians who have concerns about information submitted
-              through our website may contact us.
-            </p>
-          </section>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Third-Party Services and External Links
+        </h2>
+        <p>
+          Our website may use third-party services such as Google
+          AdSense, Google Analytics, YouTube and Web3Forms. These services
+          may process information according to their own privacy
+          policies. Our website may also contain links to external
+          websites. We are not responsible for the privacy practices or
+          content of third-party websites. Visitors are encouraged to
+          review their privacy policies before using those services.
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              8. Data Security
-            </h2>
-            <p>
-              We take reasonable steps to protect information processed
-              through our website. However, no method of transmission or
-              electronic storage can be guaranteed to be completely secure.
-            </p>
-          </section>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Data Protection Rights (GDPR and CCPA)
+        </h2>
+        <p>
+          Depending on your location and applicable privacy laws, you may
+          have rights to request access to personal information, correct
+          inaccurate information, request deletion of your information,
+          restrict or object to certain processing activities and
+          withdraw consent where applicable. California residents may
+          have additional rights under the California Consumer Privacy
+          Act (CCPA), as amended, including rights to know, delete and
+          correct certain personal information and opt out of certain
+          data sharing or targeted advertising. To exercise applicable
+          rights, please contact us using the email address below.
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              9. Changes to This Policy
-            </h2>
-            <p>
-              We may update this Privacy Policy when our website, services,
-              or legal requirements change. Any updated version will be
-              published on this page with a revised update date.
-            </p>
-          </section>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Children's Privacy
+        </h2>
+        <p>
+          Our website provides educational resources for students. We
+          do not knowingly request personal information from children
+          beyond what is necessary for a visitor to contact us. Parents
+          or guardians who believe that a child has submitted personal
+          information to us may contact us to request its deletion.
+        </p>
 
-          <section>
-            <h2 className="mb-2 text-xl font-bold text-gray-900">
-              10. Contact Us
-            </h2>
-            <p>
-              If you have questions about this Privacy Policy, please
-              contact the Exam Focus Plus website administrator through
-              the contact details provided on our website, if available.
-            </p>
-          </section>
-        </div>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Data Security
+        </h2>
+        <p>
+          We take reasonable steps to protect information submitted
+          through our website. However, no method of internet
+          transmission or electronic storage can be guaranteed to be
+          completely secure.
+        </p>
 
-        <footer className="mt-10 border-t border-gray-200 pt-5 text-center text-sm text-gray-500">
-          © {new Date().getFullYear()} Exam Focus Plus. All rights reserved.
-        </footer>
-      </article>
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Changes to This Privacy Policy
+        </h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect
+          changes in our website, services or applicable requirements.
+          Any updates will be published on this page with a revised
+          update date.
+        </p>
+
+        <h2 className="mb-1 mt-4 text-base font-bold text-gray-900">
+          Contact Us
+        </h2>
+        <p>
+          If you have questions or requests regarding this Privacy
+          Policy, please contact us:
+        </p>
+
+        <p className="mt-2">
+          <strong>Email:</strong>{" "}
+          <a
+            href="mailto:deside.destination.tk23@gmail.com"
+            className="font-semibold text-blue-700 hover:underline"
+          >
+            deside.destination.tk23@gmail.com
+          </a>
+        </p>
+      </div>
     </main>
   );
 }
