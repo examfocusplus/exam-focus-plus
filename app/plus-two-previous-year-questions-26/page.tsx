@@ -13,10 +13,10 @@ export const metadata: Metadata = {
 const subjects = [
   { name: "Physics", file: "physics_+2.pdf", icon: "⚛️" },
   { name: "Mathematics", file: "maths_+2.pdf", icon: "📐" },
-  { name: "Chemistry", file: "chemistry_+2", icon: "🧪" },
-  { name: "Biology", file: "biology_+2", icon: "🧬" },
-  { name: "English", file: "english_+2", icon: "📖" },
-  { name: "Hindi", file: "hindi_+2", icon: "📝" },
+  { name: "Chemistry", file: "chemistry_+2.pdf", icon: "🧪" },
+  { name: "Biology", file: "biology_+2.pdf", icon: "🧬" },
+  { name: "English", file: "english_+2.pdf", icon: "📖" },
+  { name: "Hindi", file: "hindi_+2.pdf", icon: "📝" },
 ];
 
 export default function PlusTwoPreviousYearQuestionsPage() {
