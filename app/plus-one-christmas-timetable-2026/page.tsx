@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Plus One Christmas Exam Time Table 2026 | Kerala | Exam Focus Plus",
@@ -17,52 +18,58 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/plus-one-christmas-timetable-2026",
   },
+  openGraph: {
+    title: "Plus One Christmas Exam Time Table 2026",
+    description:
+      "Check the subject-wise Kerala Plus One Christmas Exam 2026 schedule and afternoon session timings.",
+    url: "https://examfocusplus.in/plus-one-christmas-timetable-2026",
+    siteName: "Exam Focus Plus",
+    type: "website",
+  },
 };
 
 const timetable = [
-  { date: "08/12/2026", day: "Tuesday", subject: "Mathematics", time: "AN" },
-  { date: "09/12/2026", day: "Wednesday", subject: "English", time: "AN" },
-  { date: "10/12/2026", day: "Thursday", subject: "Physics", time: "AN" },
-  { date: "11/12/2026", day: "Friday", subject: "Computer Science (CS)", time: "AN" },
-  { date: "15/12/2026", day: "Tuesday", subject: "Chemistry", time: "AN" },
-  { date: "16/12/2026", day: "Wednesday", subject: "Biology", time: "AN" },
-  { date: "17/12/2026", day: "Thursday", subject: "Second Language", time: "AN" },
+  { date: "08/12/2026", day: "Tuesday", subject: "Mathematics", time: "AN", icon: "📐" },
+  { date: "09/12/2026", day: "Wednesday", subject: "English", time: "AN", icon: "📖" },
+  { date: "10/12/2026", day: "Thursday", subject: "Physics", time: "AN", icon: "⚛️" },
+  { date: "11/12/2026", day: "Friday", subject: "Computer Science (CS)", time: "AN", icon: "💻" },
+  { date: "15/12/2026", day: "Tuesday", subject: "Chemistry", time: "AN", icon: "🧪" },
+  { date: "16/12/2026", day: "Wednesday", subject: "Biology", time: "AN", icon: "🧬" },
+  { date: "17/12/2026", day: "Thursday", subject: "Second Language", time: "AN", icon: "📚" },
 ];
 
 export default function PlusOneChristmasTimetablePage() {
   return (
-    <main className="min-h-screen bg-gray-50 px-4 py-8 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-gray-50 px-3 py-5 sm:px-5 sm:py-6">
       <div className="mx-auto max-w-5xl">
 
-        <section className="mb-8">
-          <p className="mb-2 font-semibold tracking-wide text-blue-700">
+        <section className="mb-5">
+          <p className="mb-1 text-xs font-bold tracking-widest text-green-800">
             EXAM FOCUS PLUS
           </p>
 
-          <h1 className="text-2xl font-bold leading-tight text-gray-900 sm:text-3xl">
+          <h1 className="text-2xl font-extrabold leading-tight text-gray-900 sm:text-3xl">
             Plus One Christmas Exam Time Table 2026
           </h1>
 
-          <p className="mt-4 text-sm leading-7 text-gray-600 sm:text-base">
-            The Plus One Christmas Exam Time Table 2026 provides the
-            subject-wise examination dates for Kerala Higher Secondary
-            First Year students. Students can use this timetable to
-            check the examination schedule for Mathematics, English,
-            Physics, Computer Science, Chemistry, Biology and Second
-            Language. All the examinations listed below are scheduled
-            for the afternoon session (AN). The timetable is organised
-            date-wise to help students plan their revision and prepare
-            for each subject. Check the subject and examination date
-            carefully before planning your study schedule. Students
-            can also visit Exam Focus Plus for Plus One Christmas Exam
-            portions, weightage and previous year question papers.
+          <p className="mt-2 text-sm leading-6 text-gray-600">
+            The Kerala Plus One Christmas Exam Time Table 2026 provides
+            the subject-wise examination schedule for Higher Secondary
+            First Year students. Check the dates for Mathematics,
+            English, Physics, Computer Science, Chemistry, Biology and
+            Second Language. All listed examinations are scheduled
+            for the afternoon session (AN). Use the timetable to
+            organise your revision, plan subject-wise preparation and
+            keep track of upcoming examinations. Students can also
+            access portions, weightage and previous year question
+            papers through Exam Focus Plus.
           </p>
         </section>
 
-        <section className="mb-8 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
-          <div className="bg-gradient-to-r from-green-950 via-green-800 to-emerald-700 px-5 py-6 text-white sm:px-7">
-            <div className="text-4xl">🎄</div>
-            <h2 className="mt-3 text-xl font-bold sm:text-2xl">
+        <section className="mb-5 overflow-hidden rounded-2xl border border-green-200 bg-white shadow-sm">
+          <div className="bg-gradient-to-r from-green-950 via-green-800 to-emerald-700 px-4 py-5 text-white sm:px-6">
+            <div className="text-3xl">🎄</div>
+            <h2 className="mt-2 text-lg font-extrabold sm:text-xl">
               PLUS ONE CHRISTMAS EXAM 2026
             </h2>
             <p className="mt-1 text-sm text-green-100">
@@ -70,32 +77,30 @@ export default function PlusOneChristmasTimetablePage() {
             </p>
           </div>
 
-          <div className="p-4 sm:p-6">
-            <div className="overflow-x-auto">
-              <table className="w-full min-w-[550px] border-collapse text-left">
+          <div className="p-3 sm:p-4">
+
+            <div className="hidden overflow-hidden rounded-xl border border-gray-200 sm:block">
+              <table className="w-full border-collapse text-left">
                 <thead>
-                  <tr className="bg-blue-50 text-gray-800">
-                    <th className="border border-gray-200 px-4 py-3 text-sm font-bold">Date</th>
-                    <th className="border border-gray-200 px-4 py-3 text-sm font-bold">Day</th>
-                    <th className="border border-gray-200 px-4 py-3 text-sm font-bold">Subject</th>
-                    <th className="border border-gray-200 px-4 py-3 text-sm font-bold">Session</th>
+                  <tr className="bg-green-100 text-gray-800">
+                    <th className="px-3 py-3 text-sm font-bold">Date</th>
+                    <th className="px-3 py-3 text-sm font-bold">Day</th>
+                    <th className="px-3 py-3 text-sm font-bold">Subject</th>
+                    <th className="px-3 py-3 text-sm font-bold">Session</th>
                   </tr>
                 </thead>
-
                 <tbody>
                   {timetable.map((item) => (
-                    <tr key={item.date} className="hover:bg-gray-50">
-                      <td className="border border-gray-200 px-4 py-3 text-sm text-gray-700">
-                        {item.date}
-                      </td>
-                      <td className="border border-gray-200 px-4 py-3 text-sm text-gray-700">
-                        {item.day}
-                      </td>
-                      <td className="border border-gray-200 px-4 py-3 text-sm font-semibold text-gray-900">
+                    <tr key={item.date} className="border-t border-gray-200 hover:bg-green-50">
+                      <td className="px-3 py-3 text-sm text-gray-700">{item.date}</td>
+                      <td className="px-3 py-3 text-sm text-gray-700">{item.day}</td>
+                      <td className="px-3 py-3 text-sm font-semibold text-gray-900">
                         {item.subject}
                       </td>
-                      <td className="border border-gray-200 px-4 py-3 text-sm font-semibold text-blue-700">
-                        {item.time}
+                      <td className="px-3 py-3">
+                        <span className="rounded-md bg-green-100 px-3 py-1 text-xs font-bold text-green-800">
+                          {item.time}
+                        </span>
                       </td>
                     </tr>
                   ))}
@@ -103,41 +108,128 @@ export default function PlusOneChristmasTimetablePage() {
               </table>
             </div>
 
-            <div className="mt-5 rounded-lg bg-amber-50 p-4 text-sm leading-6 text-amber-800">
+            <div className="grid grid-cols-1 gap-2 sm:hidden">
+              {timetable.map((item) => (
+                <div
+                  key={item.date}
+                  className="flex items-center gap-3 rounded-xl border border-green-100 bg-green-50/60 p-3"
+                >
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-green-100 text-xl">
+                    {item.icon}
+                  </div>
+
+                  <div className="min-w-0 flex-1">
+                    <h3 className="text-sm font-bold text-gray-900">
+                      {item.subject}
+                    </h3>
+                    <p className="mt-0.5 text-xs text-gray-600">
+                      {item.date} · {item.day}
+                    </p>
+                  </div>
+
+                  <span className="shrink-0 rounded-md bg-green-700 px-2.5 py-1 text-xs font-bold text-white">
+                    {item.time}
+                  </span>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-3 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm leading-5 text-amber-900">
               <strong>Note:</strong> AN means Afternoon Session.
-              Please follow the examination instructions provided
-              by your school.
+              Follow the examination instructions and reporting time
+              provided by your school.
             </div>
           </div>
         </section>
 
-        <section className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
-          <h2 className="text-lg font-bold text-gray-900">
+        <section className="mb-5 rounded-xl border border-green-200 bg-green-50 p-4">
+          <h2 className="text-base font-bold text-green-950">
+            Plus One Christmas Exam Preparation Tips
+          </h2>
+          <p className="mt-1 text-sm leading-6 text-gray-700">
+            Check the timetable and prepare a revision plan for each
+            subject. Complete the prescribed portions, practise
+            previous year questions and revise important concepts.
+            Keep sufficient time for Mathematics problem-solving
+            and Science subject revision before each examination.
+          </p>
+        </section>
+
+        <section className="mb-5 rounded-xl border border-gray-200 bg-white p-4">
+          <h2 className="text-base font-bold text-gray-900">
             More Plus One Christmas Exam Resources
           </h2>
-
-          <p className="mt-2 text-sm leading-6 text-gray-600">
-            Explore subject-wise portions, weightage and previous
-            year question papers to prepare for the Plus One
-            Christmas examination.
+          <p className="mt-1 text-sm leading-6 text-gray-600">
+            Access the Plus One portions, subject-wise weightage and
+            previous year question papers to support your Christmas
+            examination preparation. These resources can help you
+            revise topics and practise different question patterns.
           </p>
 
-          <div className="mt-5 flex flex-wrap gap-3">
-            <a
+          <div className="mt-3 flex flex-wrap gap-2">
+            <Link
               href="/plus-one"
-              className="rounded-lg bg-blue-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-800"
+              className="rounded-lg bg-green-700 px-3 py-2 text-sm font-semibold text-white transition hover:bg-green-800"
             >
-              Plus One Exam Resources
-            </a>
+              Plus One Main Page
+            </Link>
 
-            <a
-              href="/plus-one-improvement-26"
-              className="rounded-lg border border-blue-200 px-4 py-2.5 text-sm font-semibold text-blue-700 hover:bg-blue-50"
+            <Link
+              href="/plus-one-portions-26"
+              className="rounded-lg border border-green-700 px-3 py-2 text-sm font-semibold text-green-800 transition hover:bg-green-50"
             >
-              Improvement Exam 2026
-            </a>
+              📚 Portions & Weightage
+            </Link>
+
+            <Link
+              href="/plus-one-previous-year-questions-26"
+              className="rounded-lg border border-green-700 px-3 py-2 text-sm font-semibold text-green-800 transition hover:bg-green-50"
+            >
+              📝 Question Papers
+            </Link>
+
+            <Link
+              href="/plus-one-improvement-26"
+              className="rounded-lg border border-green-700 px-3 py-2 text-sm font-semibold text-green-800 transition hover:bg-green-50"
+            >
+              Improvement Exam
+            </Link>
           </div>
         </section>
+
+        <section className="mb-5 rounded-xl border border-red-900 bg-white p-4 text-center">
+          <div className="text-2xl text-red-900">▶️</div>
+          <h2 className="mt-1 text-lg font-extrabold text-gray-900">
+            Exam Focus Plus YouTube Channel
+          </h2>
+          <p className="mt-1 text-sm leading-6 text-gray-600">
+            Watch educational videos, subject-wise classes and useful
+            examination preparation content on our YouTube channel.
+          </p>
+          <a
+            href="https://www.youtube.com/@examfocusplus-hg7hb"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 inline-flex rounded-lg bg-red-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-red-950"
+          >
+            ▶️ Visit YouTube Channel
+          </a>
+        </section>
+
+        <div className="flex justify-center gap-2 pb-2">
+          <Link
+            href="/plus-one"
+            className="rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100"
+          >
+            ← Back to Plus One
+          </Link>
+          <Link
+            href="/"
+            className="rounded-lg bg-green-700 px-4 py-2 text-sm font-semibold text-white hover:bg-green-800"
+          >
+            Home
+          </Link>
+        </div>
 
       </div>
     </main>
