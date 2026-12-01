@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Plus Two Christmas Exam 2026 Previous Year Question Papers PDF",
+  title: "Plus Two Christmas Exam Question Paper 2025 | Previous Year Question Papers PDF",
   description:
     "Download Kerala Plus Two previous year question papers for exam preparation. Access Physics and Mathematics question paper PDFs and practise important questions to prepare for the Plus Two examinations.",
   alternates: {
@@ -113,6 +113,34 @@ export default function PlusTwoPreviousYearQuestionsPage() {
           answers and revise the topics where you need improvement.
         </div>
 
+        <section className="mt-8 rounded-xl border border-slate-200 bg-white p-4">
+          <h2 className="text-lg font-bold text-slate-800">
+            More Higher Secondary Exam Resources
+          </h2>
+
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Explore our Plus One study materials and examination resources.
+            Students preparing for improvement examinations can also access
+            the dedicated Plus One Improvement Exam page.
+          </p>
+
+          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <a
+              href="/plus-one"
+              className="rounded-lg border border-slate-300 bg-white p-3 text-center text-sm font-semibold text-slate-700 shadow-sm hover:bg-slate-100"
+            >
+              📘 Plus One Resources →
+            </a>
+
+            <a
+              href="/plus-one-improvement-26"
+              className="rounded-lg border border-slate-300 bg-white p-3 text-center text-sm font-semibold text-slate-700 shadow-sm hover:bg-slate-100"
+            >
+              📝 Plus One Improvement Exam →
+            </a>
+          </div>
+        </section>
+
         <div className="mt-8 text-center">
           <a
             href="/plus-two"
@@ -121,6 +149,27 @@ export default function PlusTwoPreviousYearQuestionsPage() {
             ← Back to Plus Two
           </a>
         </div>
+
+        <section className="mt-8 rounded-xl border border-red-900 bg-white p-4">
+          <h2 className="text-lg font-bold text-slate-800">
+            Exam Focus Plus YouTube Channel
+          </h2>
+
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Watch educational videos, subject-wise classes and exam
+            preparation tips on our YouTube channel. Follow Exam Focus Plus
+            for more learning resources and examination updates.
+          </p>
+
+          <a
+            href="https://www.youtube.com/@examfocusplus-hg7hb"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 inline-block rounded-lg bg-red-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-red-950"
+          >
+            ▶️ Visit YouTube Channel
+          </a>
+        </section>
 
       </div>
     </main>
