@@ -6,7 +6,6 @@ import {
   FileText,
   Eye,
   Download,
-  Youtube,
   GraduationCap,
 } from "lucide-react";
 
@@ -292,7 +291,9 @@ export default function Class9ChristmasTimetablePage() {
 
       <section className="mb-6 rounded-2xl bg-red-50 p-5 dark:bg-red-950/30">
         <div className="flex flex-col items-center gap-3 text-center">
-          <Youtube size={30} className="text-red-600" />
+          <div className="flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-xl font-bold text-red-600 dark:bg-red-900">
+  ▶️
+</div>
 
           <h2 className="font-bold text-gray-900 dark:text-white">
             Subscribe to Exam Focus Plus
@@ -309,7 +310,7 @@ export default function Class9ChristmasTimetablePage() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-red-700"
           >
-            <Youtube size={18} />
+            <span className="text-lg">▶️</span>
             Subscribe on YouTube
           </a>
         </div>
