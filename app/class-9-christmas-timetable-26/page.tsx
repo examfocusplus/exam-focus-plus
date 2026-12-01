@@ -5,7 +5,9 @@ import {
   BookOpen,
   FileText,
   Eye,
-  Download
+  Download,
+  Youtube,
+  GraduationCap,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -26,14 +28,19 @@ export const metadata: Metadata = {
     "Class 9 Social Science Exam 2026",
     "Class 9 Maths Exam 2026",
     "Class 9 Christmas Exam PDF Download",
-    "Exam Focus Plus"
+    "Exam Focus Plus",
   ],
+  alternates: {
+    canonical: "https://examfocusplus.in/class-9-christmas-timetable-26",
+  },
   openGraph: {
     title: "Class 9 Christmas Exam Time Table 2026",
     description:
       "Check and download Kerala Class 9 Christmas Exam 2026 timetable with subject-wise dates and FN, AN timings.",
-    type: "website"
-  }
+    url: "https://examfocusplus.in/class-9-christmas-timetable-26",
+    siteName: "Exam Focus Plus",
+    type: "website",
+  },
 };
 
 const pdfPath =
@@ -49,31 +56,44 @@ const timetable = [
   { date: "15/12/2026", day: "Tuesday", subject: "Malayalam 2", session: "FN" },
   { date: "15/12/2026", day: "Tuesday", subject: "Biology", session: "AN" },
   { date: "16/12/2026", day: "Wednesday", subject: "Chemistry", session: "FN" },
-  { date: "17/12/2026", day: "Thursday", subject: "Arts", session: "FN" }
+  { date: "17/12/2026", day: "Thursday", subject: "Arts", session: "FN" },
+];
+
+const otherClasses = [
+  { name: "Class 5", href: "/class-5" },
+  { name: "Class 6", href: "/class-6" },
+  { name: "Class 7", href: "/class-7" },
+  { name: "Class 8", href: "/class-8" },
+  { name: "SSLC", href: "/sslc" },
+  { name: "Plus One", href: "/plus-one" },
+  { name: "Plus Two", href: "/plus-two" },
 ];
 
 export default function Class9ChristmasTimetablePage() {
   return (
     <main className="mx-auto max-w-5xl px-3 py-6 sm:px-6 sm:py-10">
-      <div className="mb-6 text-center">
-        <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700 dark:bg-blue-950 dark:text-blue-300">
+      <section className="mb-6 rounded-2xl bg-gradient-to-br from-indigo-950 to-blue-800 p-5 text-white shadow-md sm:p-7">
+        <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-blue-100">
           <CalendarDays size={17} />
           Kerala Class 9
         </div>
 
-        <h1 className="text-2xl font-bold leading-tight text-gray-900 dark:text-white sm:text-3xl">
+        <h1 className="text-2xl font-bold leading-tight sm:text-3xl">
           CLASS 9 CHRISTMAS EXAM TIME TABLE 2026
         </h1>
 
-        <p className="mx-auto mt-3 max-w-3xl text-sm leading-7 text-gray-600 dark:text-gray-300">
-          Check the Kerala Class 9 Christmas Exam Time Table 2026.
-          Find the complete subject-wise examination schedule with
-          exam dates, days and session timings. Download the
-          timetable PDF and plan your Christmas exam preparation.
+        <p className="mt-4 text-sm leading-7 text-blue-100">
+          Get the Kerala Class 9 Christmas Exam Time Table 2026 with the
+          complete subject-wise examination schedule. Students can check
+          examination dates, days and FN or AN sessions for all ten subjects.
+          The timetable is organised to help students understand their exam
+          schedule and prepare in advance. You can also view the timetable
+          online or download the PDF for easy access while planning your
+          Christmas examination preparation.
         </p>
-      </div>
+      </section>
 
-      <section className="mb-6 rounded-2xl border border-gray-200 bg-white p-3 shadow-sm dark:border-gray-700 dark:bg-gray-900 sm:p-5">
+      <section className="mb-6 rounded-2xl border border-blue-100 bg-white p-3 shadow-sm dark:border-blue-900 dark:bg-gray-900 sm:p-5">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-blue-600 dark:bg-blue-950 dark:text-blue-300">
@@ -90,14 +110,14 @@ export default function Class9ChristmasTimetablePage() {
             </div>
           </div>
 
-          <span className="rounded-full bg-green-50 px-3 py-1 text-xs font-semibold text-green-700 dark:bg-green-950 dark:text-green-300">
+          <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700 dark:bg-blue-950 dark:text-blue-300">
             10 Exams
           </span>
         </div>
 
-        <div className="hidden overflow-hidden rounded-xl border border-gray-200 dark:border-gray-700 sm:block">
+        <div className="hidden overflow-hidden rounded-xl border border-blue-100 dark:border-blue-900 sm:block">
           <table className="w-full text-left text-sm">
-            <thead className="bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-200">
+            <thead className="bg-blue-50 text-blue-900 dark:bg-blue-950 dark:text-blue-100">
               <tr>
                 <th className="px-4 py-3 font-semibold">Date</th>
                 <th className="px-4 py-3 font-semibold">Day</th>
@@ -110,7 +130,7 @@ export default function Class9ChristmasTimetablePage() {
               {timetable.map((item, index) => (
                 <tr
                   key={index}
-                  className="border-t border-gray-200 text-gray-700 dark:border-gray-700 dark:text-gray-200"
+                  className="border-t border-blue-100 text-gray-700 dark:border-blue-900 dark:text-gray-200"
                 >
                   <td className="px-4 py-3 font-medium">{item.date}</td>
                   <td className="px-4 py-3">{item.day}</td>
@@ -120,8 +140,8 @@ export default function Class9ChristmasTimetablePage() {
                       className={
                         "inline-flex min-w-12 justify-center rounded-full px-3 py-1 text-xs font-bold " +
                         (item.session === "FN"
-                          ? "bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300"
-                          : "bg-orange-50 text-orange-700 dark:bg-orange-950 dark:text-orange-300")
+                          ? "bg-blue-100 text-blue-700 dark:bg-blue-900 dark:text-blue-200"
+                          : "bg-orange-100 text-orange-700 dark:bg-orange-900 dark:text-orange-200")
                       }
                     >
                       {item.session}
@@ -137,7 +157,7 @@ export default function Class9ChristmasTimetablePage() {
           {timetable.map((item, index) => (
             <div
               key={index}
-              className="flex items-center justify-between gap-2 rounded-xl border border-gray-200 p-3 dark:border-gray-700"
+              className="flex items-center justify-between gap-2 rounded-xl border border-blue-100 p-3 dark:border-blue-900"
             >
               <div className="min-w-0">
                 <p className="text-xs text-gray-500 dark:text-gray-400">
@@ -152,8 +172,8 @@ export default function Class9ChristmasTimetablePage() {
                 className={
                   "shrink-0 rounded-full px-3 py-1 text-xs font-bold " +
                   (item.session === "FN"
-                    ? "bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300"
-                    : "bg-orange-50 text-orange-700 dark:bg-orange-950 dark:text-orange-300")
+                    ? "bg-blue-100 text-blue-700 dark:bg-blue-900 dark:text-blue-200"
+                    : "bg-orange-100 text-orange-700 dark:bg-orange-900 dark:text-orange-200")
                 }
               >
                 {item.session}
@@ -175,9 +195,9 @@ export default function Class9ChristmasTimetablePage() {
         </div>
       </section>
 
-      <section className="mb-6 rounded-2xl border border-gray-200 bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-900 sm:p-5">
-        <div className="mb-3 flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-red-50 text-red-600 dark:bg-red-950 dark:text-red-300">
+      <section className="mb-6 rounded-2xl border border-blue-100 bg-white p-4 shadow-sm dark:border-blue-900 dark:bg-gray-900 sm:p-5">
+        <div className="mb-4 flex items-center gap-3">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-blue-600 dark:bg-blue-950 dark:text-blue-300">
             <FileText size={22} />
           </div>
 
@@ -186,7 +206,7 @@ export default function Class9ChristmasTimetablePage() {
               Class 9 Christmas Exam Time Table PDF
             </h2>
             <p className="text-xs text-gray-500 dark:text-gray-400">
-              Download the complete examination schedule
+              View or download the complete examination schedule
             </p>
           </div>
         </div>
@@ -196,7 +216,7 @@ export default function Class9ChristmasTimetablePage() {
             href={pdfPath}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 rounded-lg bg-blue-600 px-3 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
+            className="flex items-center justify-center gap-2 rounded-lg bg-blue-700 px-3 py-3 text-sm font-semibold text-white transition hover:bg-blue-800"
           >
             <Eye size={17} />
             View PDF
@@ -205,7 +225,7 @@ export default function Class9ChristmasTimetablePage() {
           <a
             href={pdfPath}
             download
-            className="flex items-center justify-center gap-2 rounded-lg bg-green-600 px-3 py-3 text-sm font-semibold text-white transition hover:bg-green-700"
+            className="flex items-center justify-center gap-2 rounded-lg bg-blue-700 px-3 py-3 text-sm font-semibold text-white transition hover:bg-blue-800"
           >
             <Download size={17} />
             Download PDF
@@ -214,52 +234,112 @@ export default function Class9ChristmasTimetablePage() {
       </section>
 
       <section className="mb-6 grid gap-3 sm:grid-cols-2">
-        <div className="rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-blue-900 dark:bg-blue-950/40">
           <div className="mb-2 flex items-center gap-2">
-            <Clock size={19} className="text-blue-600 dark:text-blue-400" />
+            <Clock size={19} className="text-blue-700 dark:text-blue-300" />
             <h3 className="font-semibold text-gray-900 dark:text-white">
               Exam Sessions
             </h3>
           </div>
 
-          <p className="text-sm leading-6 text-gray-600 dark:text-gray-300">
-            FN means Forenoon and AN means Afternoon. Check the
-            session mentioned against each subject.
+          <p className="text-sm leading-6 text-gray-700 dark:text-gray-300">
+            FN means Forenoon and AN means Afternoon. Check the session
+            mentioned against each subject and plan your exam-day schedule
+            accordingly.
           </p>
         </div>
 
-        <div className="rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-blue-900 dark:bg-blue-950/40">
           <div className="mb-2 flex items-center gap-2">
-            <BookOpen size={19} className="text-green-600 dark:text-green-400" />
+            <BookOpen size={19} className="text-blue-700 dark:text-blue-300" />
             <h3 className="font-semibold text-gray-900 dark:text-white">
               Exam Preparation
             </h3>
           </div>
 
-          <p className="text-sm leading-6 text-gray-600 dark:text-gray-300">
-            Use the timetable to organise your study plan and
-            prepare for each subject before the examination.
+          <p className="text-sm leading-6 text-gray-700 dark:text-gray-300">
+            Follow the examination dates and organise your revision subject
+            by subject. Give extra time to difficult topics and practise
+            previous question papers before each examination.
           </p>
         </div>
       </section>
 
-      <div className="rounded-xl bg-gray-50 p-5 text-center dark:bg-gray-800">
+      <section className="mb-6 rounded-2xl border border-blue-100 bg-white p-5 text-center shadow-sm dark:border-blue-900 dark:bg-gray-900">
+        <div className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300">
+          <GraduationCap size={24} />
+        </div>
+
         <h2 className="font-bold text-gray-900 dark:text-white">
-          Class 9 Christmas Exam Study Materials
+          More Class 9 Christmas Exam Resources
         </h2>
 
-        <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">
-          Visit Exam Focus Plus for more study materials and
-          examination updates.
+        <p className="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
+          Explore the Class 9 study resources available on Exam Focus Plus to
+          support your Christmas examination preparation. Find useful learning
+          materials, subject-wise study support and previous year question
+          papers. Visit the Class 9 resource page to access the available
+          materials and check for updates added for students.
         </p>
 
         <a
           href="/class-9"
-          className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700"
+          className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"
         >
           View Class 9 Resources
         </a>
-      </div>
+      </section>
+
+      <section className="mb-6 rounded-2xl bg-red-50 p-5 dark:bg-red-950/30">
+        <div className="flex flex-col items-center gap-3 text-center">
+          <Youtube size={30} className="text-red-600" />
+
+          <h2 className="font-bold text-gray-900 dark:text-white">
+            Subscribe to Exam Focus Plus
+          </h2>
+
+          <p className="max-w-2xl text-sm leading-6 text-gray-700 dark:text-gray-300">
+            Follow our YouTube channel for educational videos, exam-related
+            updates and useful learning support for school students.
+          </p>
+
+          <a
+            href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-red-700"
+          >
+            <Youtube size={18} />
+            Subscribe on YouTube
+          </a>
+        </div>
+      </section>
+
+      <section className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
+        <h2 className="text-center text-lg font-bold text-gray-900 dark:text-white">
+          Other Classes
+        </h2>
+
+        <p className="mx-auto mt-2 mb-4 max-w-3xl text-center text-sm leading-7 text-gray-600 dark:text-gray-300">
+          Exam Focus Plus provides study resources for students across
+          different school classes. Explore the available class pages to find
+          examination timetables, subject-wise portions and previous year
+          question papers. Choose your class below to access the relevant
+          learning materials and exam preparation resources.
+        </p>
+
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+          {otherClasses.map((item) => (
+            <a
+              key={item.name}
+              href={item.href}
+              className="rounded-lg border border-blue-700 bg-blue-700 px-4 py-3 text-center text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
+            >
+              {item.name}
+            </a>
+          ))}
+        </div>
+      </section>
     </main>
   );
 }
