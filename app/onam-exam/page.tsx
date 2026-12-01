@@ -35,7 +35,7 @@ export default function OnamExamPage() {
     { name: "Class 7", link: "/onam-exam/class-7", icon: "📙" },
     { name: "Class 8", link: "/onam-exam/class-8", icon: "📕" },
     { name: "Class 9", link: "/onam-exam/class-9", icon: "📚" },
-    { name: "Class 10", link: "/sslc-onam-exam-time-table-2026", icon: "🎓" },
+    { name: "Class 10", link: "/onam-exam/class-10", icon: "🎓" },
   ];
 
   const relatedResources = [
