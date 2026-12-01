@@ -15,6 +15,62 @@ const menuItems = [
   { title: "Plus Two", href: "/plus-two" },
 ];
 
+const searchItems = [
+  { title: "Home", href: "/", keywords: "homepage exam focus plus" },
+  { title: "Latest Updates", href: "/latest-updates", keywords: "latest news updates notifications" },
+
+  { title: "Class 5 Main Page", href: "/class-5", keywords: "class 5 fifth standard" },
+  { title: "Class 5 Christmas Time Table", href: "/class-5-christmas-timetable-26", keywords: "class 5 timetable exam date schedule christmas" },
+  { title: "Class 5 Christmas Portions", href: "/class-5-portions-26", keywords: "class 5 portions syllabus pdf" },
+  { title: "Class 5 Previous Year Question Papers", href: "/class-5-previous-year-questions-26", keywords: "class 5 question paper previous year questions pdf" },
+
+  { title: "Class 6 Main Page", href: "/class-6", keywords: "class 6 sixth standard" },
+  { title: "Class 6 Christmas Time Table", href: "/class-6-christmas-timetable-26", keywords: "class 6 timetable exam date schedule christmas" },
+  { title: "Class 6 Christmas Portions", href: "/class-6-portions-26", keywords: "class 6 portions syllabus pdf" },
+  { title: "Class 6 Previous Year Question Papers", href: "/class-6-previous-year-questions-26", keywords: "class 6 question paper previous year questions pdf" },
+
+  { title: "Class 7 Main Page", href: "/class-7", keywords: "class 7 seventh standard" },
+  { title: "Class 7 Christmas Time Table", href: "/class-7-christmas-timetable-26", keywords: "class 7 timetable exam date schedule christmas" },
+  { title: "Class 7 Christmas Portions", href: "/class-7-portions-26", keywords: "class 7 portions syllabus pdf" },
+  { title: "Class 7 Previous Year Question Papers", href: "/class-7-previous-year-questions-26", keywords: "class 7 question paper previous year questions pdf" },
+
+  { title: "Class 8 Main Page", href: "/class-8", keywords: "class 8 eighth standard" },
+  { title: "Class 8 Christmas Time Table", href: "/class-8-christmas-timetable-26", keywords: "class 8 timetable exam date schedule christmas" },
+  { title: "Class 8 Christmas Portions", href: "/class-8-portions-26", keywords: "class 8 portions syllabus pdf" },
+  { title: "Class 8 Previous Year Question Papers", href: "/class-8-previous-year-questions-26", keywords: "class 8 question paper previous year questions pdf" },
+
+  { title: "Class 9 Main Page", href: "/class-9", keywords: "class 9 ninth standard" },
+  { title: "Class 9 Christmas Time Table", href: "/class-9-christmas-timetable-26", keywords: "class 9 timetable exam date schedule christmas" },
+  { title: "Class 9 Christmas Portions", href: "/class-9-portions-26", keywords: "class 9 portions syllabus pdf" },
+  { title: "Class 9 Previous Year Question Papers", href: "/class-9-previous-year-questions-26", keywords: "class 9 question paper previous year questions pdf" },
+
+  { title: "SSLC Main Page", href: "/sslc", keywords: "sslc class 10 tenth standard" },
+  { title: "SSLC Christmas Time Table", href: "/sslc-christmas-timetable-26", keywords: "sslc class 10 timetable exam date schedule christmas" },
+  { title: "SSLC Christmas Portions", href: "/sslc-portions-26", keywords: "sslc class 10 portions syllabus pdf" },
+  { title: "SSLC Previous Year Question Papers", href: "/sslc-previous-year-questions-26", keywords: "sslc class 10 question paper previous year questions pdf" },
+  { title: "SSLC Onam Exam", href: "/onam-exam/class-10", keywords: "sslc class 10 onam exam" },
+
+  { title: "Plus One Main Page", href: "/plus-one", keywords: "plus one plusone class 11 higher secondary" },
+  { title: "Plus One Christmas Time Table", href: "/plus-one-christmas-timetable-2026", keywords: "plus one class 11 timetable exam date schedule christmas" },
+  { title: "Plus One Christmas Portions", href: "/plus-one-portions-26", keywords: "plus one class 11 portions syllabus pdf" },
+  { title: "Plus One Previous Year Question Papers", href: "/plus-one-previous-year-questions-26", keywords: "plus one class 11 question paper previous year questions pdf" },
+  { title: "Plus One Improvement Exam", href: "/plus-one-improvement-26", keywords: "plus one improvement exam supplementary" },
+  { title: "Plus One Onam Exam", href: "/onam-exam/plus-one", keywords: "plus one onam exam class 11" },
+
+  { title: "Plus Two Main Page", href: "/plus-two", keywords: "plus two plustwo class 12 higher secondary" },
+  { title: "Plus Two Christmas Time Table", href: "/plus-two-science-christmas-timetable-2026", keywords: "plus two class 12 timetable exam date schedule christmas" },
+  { title: "Plus Two Christmas Portions", href: "/plus-two-portions-26", keywords: "plus two class 12 portions syllabus pdf weightage" },
+  { title: "Plus Two Previous Year Question Papers", href: "/plus-two-previous-year-questions-26", keywords: "plus two class 12 question paper previous year questions pdf" },
+
+  { title: "Christmas Exam", href: "/christmas-exam-2026", keywords: "christmas exam 2026" },
+  { title: "Onam Exam", href: "/onam-exam", keywords: "onam exam resources" },
+  { title: "Video Classes", href: "/video-classes", keywords: "youtube videos lessons study classes" },
+  { title: "About Us", href: "/about", keywords: "about exam focus plus" },
+  { title: "Contact Us", href: "/contact", keywords: "contact email support" },
+  { title: "Privacy Policy", href: "/privacy-policy", keywords: "privacy policy cookies" },
+  { title: "Disclaimer", href: "/disclaimer", keywords: "disclaimer information" },
+];
+
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -37,9 +93,17 @@ export default function Navbar() {
     localStorage.setItem("examfocus-theme", newMode ? "dark" : "light");
   }
 
-  const filteredItems = menuItems.filter((item) =>
-    item.title.toLowerCase().includes(search.toLowerCase())
-  );
+  const searchWords = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+
+  const filteredItems =
+    searchWords.length > 0
+      ? searchItems.filter((item) => {
+          const searchableText =
+            (item.title + " " + item.keywords + " " + item.href).toLowerCase();
+
+          return searchWords.every((word) => searchableText.includes(word));
+        })
+      : [];
 
   function closeAll() {
     setMenuOpen(false);
@@ -51,7 +115,6 @@ export default function Navbar() {
     <>
       <header className="sticky top-0 z-50 border-b border-gray-200 bg-white shadow-sm dark:border-gray-700 dark:bg-gray-950">
         <div className="relative mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
-
           <button
             onClick={() => {
               setMenuOpen(!menuOpen);
@@ -75,7 +138,6 @@ export default function Navbar() {
           </Link>
 
           <div className="flex items-center gap-1 sm:gap-2">
-
             <button
               onClick={toggleDarkMode}
               aria-label="Toggle night mode"
@@ -94,7 +156,6 @@ export default function Navbar() {
             >
               🔍
             </button>
-
           </div>
         </div>
 
@@ -107,7 +168,6 @@ export default function Navbar() {
             />
 
             <div className="absolute left-4 top-full z-50 mt-2 w-[280px] max-w-[calc(100vw-32px)] overflow-hidden rounded-xl border border-gray-200 bg-white shadow-xl dark:border-gray-700 dark:bg-gray-900">
-
               <div className="border-b border-gray-100 px-4 py-3 dark:border-gray-700">
                 <p className="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
                   Explore Exam Focus Plus
@@ -139,7 +199,6 @@ export default function Navbar() {
                   Visit Our YouTube Channel
                 </a>
               </div>
-
             </div>
           </>
         )}
@@ -153,7 +212,7 @@ export default function Navbar() {
                   type="search"
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
-                  placeholder="Search pages and study resources..."
+                  placeholder="Search classes, timetable, portions, question papers..."
                   className="w-full bg-transparent py-3 text-sm text-gray-900 outline-none placeholder:text-gray-500 dark:text-white"
                   autoFocus
                 />
@@ -170,7 +229,7 @@ export default function Navbar() {
               </div>
 
               {search.trim() !== "" && (
-                <div className="mt-3 space-y-1">
+                <div className="mt-3 max-h-80 space-y-1 overflow-y-auto">
                   {filteredItems.length > 0 ? (
                     filteredItems.map((item) => (
                       <Link
@@ -183,7 +242,7 @@ export default function Navbar() {
                       </Link>
                     ))
                   ) : (
-                    <p className="px-4 py-3 text-sm text-gray-500">
+                    <p className="px-4 py-3 text-sm text-gray-500 dark:text-gray-400">
                       No matching pages found.
                     </p>
                   )}
