@@ -116,14 +116,14 @@ export default function PlusOnePortionsPage() {
           </p>
 
           <a
-            href="https://youtu.be/M0cfo4IIOhc"
+            href="https://youtu.be/M0cfo4IIOhc?si=WNvmT_A3-uKkQNNf"
             target="_blank"
             rel="noopener noreferrer"
             className="group block"
           >
             <div className="relative mx-auto max-w-md overflow-hidden rounded-lg bg-gray-900">
               <img
-                src="https://img.youtube.com/vi/xwoKo-HSYBY/hqdefault.jpg"
+                src="https://img.youtube.com/vi/M0cfo4IIOhc/hqdefault.jpg"
                 alt="Plus One Christmas Exam Portions 2026 video"
                 className="aspect-video w-full object-cover"
               />
