@@ -9,13 +9,11 @@ const subjects = [
 ];
 
 export const metadata = {
-  title: "Plus One Christmas Exam Question Paper 2025 | PDF | Exam Focus Plus",
+  title: "Plus One Previous Year Question Papers PDF | Exam Focus Plus",
   description:
     "Download Plus One previous year question papers for English, Physics, Chemistry, Mathematics and Biology. Access subject-wise question paper PDFs for exam preparation.",
   keywords: [
     "Plus One Previous Year Question Papers",
-    "plus one christmas exam question paper 2025",
-    "plus one christmas exam question paper 2026",
     "Plus One Question Papers PDF",
     "Plus One Physics Question Paper",
     "Plus One Maths Question Paper",
@@ -134,21 +132,23 @@ export default function PlusOnePreviousYearQuestionsPage() {
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
             <Link
               href="/plus-one"
-              className="rounded-lg border border-green-200 bg-white p-3 text-center text-sm font-semibold text-green-900 hover:bg-green-50"
+              className="rounded-lg border border-green-300 bg-green-100 p-3 text-center text-sm font-semibold text-green-950 shadow-sm hover:bg-green-200"
             >
-              Plus One Main Page
+              Plus One Main Page →
             </Link>
+
             <Link
               href="/plus-one-christmas-timetable-2026"
-              className="rounded-lg border border-green-200 bg-white p-3 text-center text-sm font-semibold text-green-900 hover:bg-green-50"
+              className="rounded-lg border border-green-300 bg-green-100 p-3 text-center text-sm font-semibold text-green-950 shadow-sm hover:bg-green-200"
             >
-              Christmas Exam Time Table
+              Christmas Exam Time Table →
             </Link>
+
             <Link
               href="/plus-one-portions-26"
-              className="rounded-lg border border-green-200 bg-white p-3 text-center text-sm font-semibold text-green-900 hover:bg-green-50"
+              className="rounded-lg border border-green-300 bg-green-100 p-3 text-center text-sm font-semibold text-green-950 shadow-sm hover:bg-green-200"
             >
-              Christmas Exam Portions
+              Christmas Exam Portions →
             </Link>
           </div>
         </section>
