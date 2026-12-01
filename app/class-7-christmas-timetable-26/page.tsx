@@ -4,27 +4,22 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Class 7 Christmas Exam Time Table 2026 | Kerala - Exam Focus Plus",
   description:
-    "Check the Kerala Class 7 Christmas Exam Time Table 2026 with subject-wise dates and afternoon session details. View and download the timetable PDF and find portions, question papers and video classes at Exam Focus Plus.",
+    "Check the Kerala Class 7 Christmas Exam Time Table 2026. Find subject-wise examination dates, session details and useful study resources at Exam Focus Plus.",
   keywords: [
     "Class 7 Christmas Exam Time Table 2026",
-    "Class 7 Christmas Exam Question Paper 2026",
-    "Class 7 Christmas Exam Question Paper 2025",
-    "Class 7 Christmas Exam 2026",
+    "Class 7 Christmas Exam Time Table",
     "Kerala Class 7 Exam Time Table",
-    "Class 7 Christmas Examination Schedule",
-    "Class 7 Exam Time Table PDF",
-    "Class 7 December Exam 2026",
-    "Kerala School Christmas Exam 2026",
-    "Class 7 Study Materials",
+    "Class 7 December Exam Time Table",
+    "Class 7 Christmas Exam Dates 2026",
     "Exam Focus Plus",
   ],
   alternates: {
-    canonical: "https://examfocusplus.in/class-7-christmas-timetable-26",
+    canonical: "/class-7-christmas-timetable-26",
   },
   openGraph: {
     title: "Class 7 Christmas Exam Time Table 2026",
     description:
-      "View the Kerala Class 7 Christmas Exam Time Table 2026, download the PDF and explore related study resources.",
+      "Kerala Class 7 Christmas examination timetable with subject-wise dates and session details.",
     url: "https://examfocusplus.in/class-7-christmas-timetable-26",
     siteName: "Exam Focus Plus",
     type: "website",
@@ -42,18 +37,7 @@ const exams = [
   { date: "17/12/2026", day: "Thursday", subject: "Arts", session: "AN" },
 ];
 
-const videos = [
-  { subject: "Malayalam 1", href: "https://youtube.com/@examfocusplus-hg7hb" },
-  { subject: "Malayalam 2", href: "https://youtube.com/@examfocusplus-hg7hb" },
-  { subject: "Hindi", href: "https://youtube.com/@examfocusplus-hg7hb" },
-  { subject: "Mathematics", href: "https://youtube.com/@examfocusplus-hg7hb" },
-  { subject: "Science", href: "https://youtube.com/@examfocusplus-hg7hb" },
-];
-
-const pdfUrl =
-  "/pdf/christmas-exam-timetable/class-7-christmas-timetable-26.pdf";
-
-const classes = [
+const otherClasses = [
   { name: "Class 5", href: "/class-5" },
   { name: "Class 6", href: "/class-6" },
   { name: "Class 7", href: "/class-7" },
@@ -66,74 +50,70 @@ const classes = [
 
 export default function Class7ChristmasTimetablePage() {
   return (
-    <main className="min-h-screen bg-gray-50 px-4 py-10 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-6xl space-y-8">
+    <main className="min-h-screen bg-gray-50 py-8 dark:bg-gray-950">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6">
 
-        {/* Hero */}
-        <section className="rounded-2xl bg-gradient-to-r from-blue-700 to-indigo-700 px-5 py-8 text-center text-white shadow-md sm:px-8 sm:py-10">
-          <p className="mb-3 text-sm font-semibold tracking-wider text-blue-100">
-            EXAM FOCUS PLUS
+        <section className="rounded-2xl bg-gradient-to-r from-blue-700 to-indigo-700 p-6 text-white shadow-lg sm:p-9">
+          <p className="text-sm font-semibold uppercase tracking-wider text-blue-100">
+            Exam Focus Plus
           </p>
 
-          <h1 className="text-2xl font-bold sm:text-4xl">
+          <h1 className="mt-3 text-2xl font-extrabold sm:text-4xl">
             Class 7 Christmas Exam Time Table 2026
           </h1>
 
-          <p className="mx-auto mt-4 max-w-4xl text-sm leading-7 text-blue-50 sm:text-base">
-            Welcome to the Class 7 Christmas Exam Time Table 2026 page
-            at Exam Focus Plus. This page provides the Kerala Class 7
-            Christmas examination schedule with subject-wise dates,
-            days and afternoon session details. The examination period
-            is scheduled from 8 December to 17 December 2026. Students
-            can refer to the timetable to organise their daily study
-            routine and plan revision before each examination. The
-            schedule is presented in a clear format for easy access
-            on mobile phones and computers. A downloadable PDF is also
-            provided for students and parents who prefer to keep an
-            offline copy of the examination timetable.
+          <p className="mt-4 max-w-3xl text-sm leading-7 text-blue-50 sm:text-base">
+            Find the Kerala Class 7 Christmas Exam Time Table 2026 with
+            subject-wise examination dates and session details. This page
+            provides the complete timetable in an easy-to-read format for
+            students and parents. Students can check each examination date,
+            plan their revision schedule and prepare for the Christmas
+            examinations. The timetable is arranged date-wise to make it
+            easier to follow on both mobile phones and computers.
           </p>
         </section>
 
-        {/* Timetable */}
-        <section>
+        <section className="mt-8 rounded-2xl bg-white p-4 shadow-sm dark:bg-gray-900 sm:p-6">
           <div className="mb-5">
-            <h2 className="text-xl font-bold text-gray-900">
-              Class 7 Christmas Examination Schedule
+            <h2 className="text-xl font-bold text-gray-900 dark:text-white sm:text-2xl">
+              Class 7 Christmas Exam Schedule 2026
             </h2>
-            <p className="mt-2 text-sm leading-6 text-gray-600">
-              The examination schedule below lists all eight subjects
-              and their respective dates. All examinations are
-              scheduled for the afternoon session (AN).
+            <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">
+              Subject-wise examination dates and afternoon session details.
             </p>
           </div>
 
-          <div className="hidden overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm sm:block">
-            <table className="w-full text-left">
-              <thead className="bg-blue-700 text-white">
+          <div className="hidden overflow-hidden rounded-xl border border-gray-200 dark:border-gray-700 sm:block">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-blue-50 text-gray-800 dark:bg-gray-800 dark:text-gray-100">
                 <tr>
-                  <th className="px-5 py-4 text-sm font-semibold">Date</th>
-                  <th className="px-5 py-4 text-sm font-semibold">Day</th>
-                  <th className="px-5 py-4 text-sm font-semibold">Subject</th>
-                  <th className="px-5 py-4 text-sm font-semibold">Session</th>
+                  <th className="px-4 py-4 font-bold">Date</th>
+                  <th className="px-4 py-4 font-bold">Day</th>
+                  <th className="px-4 py-4 font-bold">Subject</th>
+                  <th className="px-4 py-4 text-center font-bold">Session</th>
                 </tr>
               </thead>
               <tbody>
                 {exams.map((exam, index) => (
                   <tr
-                    key={exam.date + exam.subject}
-                    className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}
+                    key={exam.date}
+                    className={
+                      index % 2 === 0
+                        ? "bg-white dark:bg-gray-900"
+                        : "bg-gray-50 dark:bg-gray-800/60"
+                    }
                   >
-                    <td className="px-5 py-4 text-sm text-gray-700">
+                    <td className="border-t border-gray-200 px-4 py-4 font-semibold text-gray-800 dark:border-gray-700 dark:text-gray-200">
                       {exam.date}
                     </td>
-                    <td className="px-5 py-4 text-sm text-gray-700">
+                    <td className="border-t border-gray-200 px-4 py-4 text-gray-700 dark:border-gray-700 dark:text-gray-300">
                       {exam.day}
                     </td>
-                    <td className="px-5 py-4 text-sm font-semibold text-gray-900">
+                    <td className="border-t border-gray-200 px-4 py-4 font-semibold text-gray-900 dark:border-gray-700 dark:text-white">
                       {exam.subject}
                     </td>
-                    <td className="px-5 py-4">
-                      <span className="rounded-full bg-orange-100 px-3 py-1 text-xs font-bold text-orange-700">
+                    <td className="border-t border-gray-200 px-4 py-4 text-center dark:border-gray-700">
+                      <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-bold text-blue-700 dark:bg-blue-950 dark:text-blue-300">
                         {exam.session}
                       </span>
                     </td>
@@ -143,203 +123,148 @@ export default function Class7ChristmasTimetablePage() {
             </table>
           </div>
 
-          {/* Mobile timetable */}
           <div className="grid gap-3 sm:hidden">
-            {exams.map((exam) => (
+            {exams.map((exam, index) => (
               <div
-                key={exam.date + exam.subject}
-                className="rounded-xl border border-gray-200 bg-white p-4 shadow-sm"
+                key={exam.date}
+                className="rounded-xl border border-gray-200 bg-gray-50 p-4 dark:border-gray-700 dark:bg-gray-800"
               >
                 <div className="flex items-center justify-between gap-3">
-                  <div>
-                    <p className="text-xs font-medium text-gray-500">
-                      {exam.date} · {exam.day}
-                    </p>
-                    <h3 className="mt-1 text-base font-bold text-gray-900">
-                      {exam.subject}
-                    </h3>
-                  </div>
-                  <span className="shrink-0 rounded-full bg-orange-100 px-3 py-1 text-xs font-bold text-orange-700">
+                  <span className="text-sm font-bold text-blue-700 dark:text-blue-300">
+                    {exam.date}
+                  </span>
+                  <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-bold text-blue-700 dark:bg-blue-950 dark:text-blue-300">
                     {exam.session}
                   </span>
                 </div>
+
+                <h3 className="mt-2 text-base font-bold text-gray-900 dark:text-white">
+                  {exam.subject}
+                </h3>
+
+                <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
+                  {exam.day}
+                </p>
               </div>
             ))}
           </div>
-        </section>
 
-        {/* After timetable */}
-        <section className="rounded-xl border border-blue-100 bg-blue-50 p-5">
-          <h2 className="font-bold text-blue-900">
-            Plan Your Christmas Exam Preparation
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-blue-800">
-            The examinations are conducted over eight days within
-            the period from 8 to 17 December. Use the available
-            preparation days wisely. Revise the next subject after
-            completing each examination and keep your textbooks
-            and practice materials ready.
+          <p className="mt-5 text-sm leading-6 text-gray-600 dark:text-gray-300">
+            Students are advised to follow the examination schedule and
+            complete their subject-wise revision before each examination.
+            Keep the required study materials ready and use the available
+            revision resources for better preparation.
           </p>
         </section>
 
-        {/* PDF Download */}
-        <section className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
-          <h2 className="text-lg font-bold text-gray-900">
+        <section className="mt-8 rounded-2xl border border-blue-100 bg-blue-50 p-5 dark:border-blue-900 dark:bg-blue-950/30 sm:p-6">
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white">
             Download Class 7 Christmas Exam Time Table 2026
           </h2>
-          <p className="mt-2 text-sm leading-6 text-gray-600">
-            Keep a copy of the complete examination timetable on
-            your device for quick reference while preparing for
-            the Christmas examinations.
+
+          <p className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">
+            View or download the Class 7 Christmas examination timetable PDF
+            for offline reference.
           </p>
 
-          <div className="mt-5 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-5 flex flex-wrap gap-3">
             <a
-              href={pdfUrl}
+              href="/pdf/christmas-exam-timetable/class-7-christmas-timetable-26.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
+              className="rounded-lg bg-blue-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
             >
-              View PDF
+              View Time Table
             </a>
 
             <a
-              href={pdfUrl}
+              href="/pdf/christmas-exam-timetable/class-7-christmas-timetable-26.pdf"
               download
-              className="inline-flex items-center justify-center rounded-lg border border-blue-600 px-5 py-3 text-sm font-semibold text-blue-700 transition hover:bg-blue-50"
+              className="rounded-lg border border-blue-700 px-5 py-3 text-sm font-bold text-blue-700 transition hover:bg-blue-100 dark:border-blue-400 dark:text-blue-300 dark:hover:bg-blue-950"
             >
               Download PDF
             </a>
           </div>
         </section>
 
-        {/* Related resources */}
-        <section>
-          <h2 className="mb-2 text-xl font-bold text-gray-900">
-            Related Class 7 Exam Resources
+        <section className="mt-8">
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white">
+            Class 7 Christmas Exam Study Materials
           </h2>
-          <p className="mb-5 text-sm leading-6 text-gray-600">
-            Continue your preparation with the Class 7 examination
-            portions and previous year question papers.
+
+          <p className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">
+            Use the following study resources along with the examination
+            timetable to organise your preparation.
           </p>
 
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="mt-4 grid gap-4 sm:grid-cols-2">
             <Link
               href="/class-7-portions-26"
-              className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+              className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md dark:border-gray-700 dark:bg-gray-900"
             >
-              <span className="text-3xl">📚</span>
-              <h3 className="mt-3 font-bold text-gray-900">
+              <span className="text-2xl">📚</span>
+              <h3 className="mt-3 font-bold text-gray-900 dark:text-white">
                 Class 7 Christmas Exam Portions 2026
               </h3>
-              <p className="mt-2 text-sm leading-6 text-gray-600">
-                Check subject-wise portions and organise your
-                revision according to the lessons included
-                for the Christmas examination.
+              <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                Check the subject-wise portions and prepare according to the
+                examination syllabus.
               </p>
-              <span className="mt-3 inline-block text-sm font-semibold text-blue-700">
+              <span className="mt-4 inline-block text-sm font-bold text-blue-700 dark:text-blue-300">
                 View Portions →
               </span>
             </Link>
 
             <Link
               href="/class-7-previous-year-questions-26"
-              className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+              className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md dark:border-gray-700 dark:bg-gray-900"
             >
-              <span className="text-3xl">📝</span>
-              <h3 className="mt-3 font-bold text-gray-900">
+              <span className="text-2xl">📝</span>
+              <h3 className="mt-3 font-bold text-gray-900 dark:text-white">
                 Class 7 Previous Year Question Papers
               </h3>
-              <p className="mt-2 text-sm leading-6 text-gray-600">
-                Practise subject-wise Christmas exam question
-                papers to understand question patterns and
-                improve your examination preparation.
+              <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                Practise previous examination question papers to improve
+                preparation and confidence.
               </p>
-              <span className="mt-3 inline-block text-sm font-semibold text-blue-700">
+              <span className="mt-4 inline-block text-sm font-bold text-blue-700 dark:text-blue-300">
                 View Question Papers →
               </span>
             </Link>
           </div>
         </section>
 
-        {/* Video classes */}
-        <section>
-          <h2 className="text-xl font-bold text-gray-900">
-            Class 7 Video Classes
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-gray-600">
-            Watch subject-wise learning videos and examination
-            discussions on the Exam Focus Plus YouTube channel.
-            These videos can be used as additional revision support.
-          </p>
-
-          <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
-            {videos.map((video) => (
-              <a
-                key={video.subject}
-                href={video.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md"
-              >
-                <div className="relative flex aspect-video items-center justify-center bg-gray-100">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-red-600 text-sm text-white">
-                    ▶️
-                  </span>
-                </div>
-                <div className="p-2">
-                  <p className="text-center text-xs font-semibold text-gray-800">
-                    {video.subject}
-                  </p>
-                  <p className="mt-1 text-center text-xs text-blue-700">
-                    Watch Video
-                  </p>
-                </div>
-              </a>
-            ))}
-          </div>
-          <p className="mt-3 text-xs text-gray-500">
-            Subject-specific Class 7 video links can be added here
-            when available.
-          </p>
-        </section>
-
-        {/* YouTube channel */}
-        <section className="rounded-xl border border-red-100 bg-white p-5 shadow-sm sm:p-6">
-          <h2 className="text-lg font-bold text-gray-900">
+        <section className="mt-8 rounded-2xl bg-white p-5 shadow-sm dark:bg-gray-900 sm:p-6">
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white">
             Exam Focus Plus YouTube Channel
           </h2>
-          <p className="mt-2 text-sm leading-6 text-gray-600">
-            Visit our YouTube channel for answer key discussions,
-            subject-wise video lessons and useful examination
-            preparation content for school students.
+
+          <p className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">
+            Visit our YouTube channel for educational videos, exam discussions
+            and useful learning resources for Kerala school students.
           </p>
+
           <a
             href="https://youtube.com/@examfocusplus-hg7hb"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-flex items-center rounded-lg bg-red-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
+            className="mt-4 inline-flex rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-red-700"
           >
-            Visit YouTube Channel →
+            Visit YouTube Channel
           </a>
         </section>
 
-        {/* Other classes */}
-        <section>
-          <h2 className="mb-2 text-xl font-bold text-gray-900">
+        <section className="mt-8">
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white">
             Explore Other Classes
           </h2>
-          <p className="mb-5 text-sm leading-6 text-gray-600">
-            Find Christmas examination resources and study materials
-            for other classes at Exam Focus Plus.
-          </p>
 
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-            {classes.map((item) => (
+          <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {otherClasses.map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
-                className="rounded-lg border border-gray-200 bg-white px-4 py-4 text-center text-sm font-semibold text-gray-700 shadow-sm transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700"
+                className="rounded-lg border border-gray-200 bg-white px-4 py-4 text-center text-sm font-bold text-gray-800 transition hover:border-blue-500 hover:text-blue-700 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:text-blue-300"
               >
                 {item.name}
               </Link>
@@ -347,11 +272,10 @@ export default function Class7ChristmasTimetablePage() {
           </div>
         </section>
 
-        {/* Back */}
-        <div className="pt-2 text-center">
+        <div className="mt-8 text-center">
           <Link
             href="/class-7"
-            className="inline-flex items-center rounded-lg bg-gray-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-gray-900"
+            className="inline-flex rounded-lg bg-gray-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-gray-700 dark:bg-gray-700 dark:hover:bg-gray-600"
           >
             ← Back to Class 7
           </Link>
