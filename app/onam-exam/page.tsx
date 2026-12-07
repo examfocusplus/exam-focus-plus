@@ -38,30 +38,54 @@ export default function OnamExamPage() {
     { name: "Class 10", link: "/onam-exam/class-10", icon: "🎓" },
   ];
 
-  const relatedResources = [
+  const christmasPyqLinks = [
     {
-      icon: "📅",
-      title: "Christmas Exam Time Tables",
-      description:
-        "Find class-wise Christmas examination timetables and check the schedules for different standards.",
-      link: "/christmas-exam",
-      button: "View Timetables",
+      label: "Class 5 Question Papers",
+      sub: "Christmas Exam & Class 5",
+      href: "/class-5",
+      badge: "Class 5",
     },
     {
-      icon: "✏️",
-      title: "Subject-wise Exam Portions",
-      description:
-        "Explore class-wise portions and subject-wise PDF materials to identify the lessons included in your examinations.",
-      link: "/portions",
-      button: "View Portions",
+      label: "Class 6 Question Papers",
+      sub: "Christmas Exam & Class 6",
+      href: "/class-6",
+      badge: "Class 6",
     },
     {
-      icon: "📝",
-      title: "Previous Year Question Papers",
-      description:
-        "Practise with previous year question papers to understand question patterns and improve your exam preparation.",
-      link: "/previous-year-questions",
-      button: "View Question Papers",
+      label: "Class 7 Question Papers",
+      sub: "Christmas Exam & Class 7",
+      href: "/class-7",
+      badge: "Class 7",
+    },
+    {
+      label: "Class 8 Question Papers",
+      sub: "Christmas Exam & Class 8",
+      href: "/class-8",
+      badge: "Class 8",
+    },
+    {
+      label: "Class 9 Question Papers",
+      sub: "Christmas Exam & Class 9",
+      href: "/class-9",
+      badge: "Class 9",
+    },
+    {
+      label: "SSLC (Class 10) Christmas PYQs",
+      sub: "English & Malayalam Medium",
+      href: "/sslc-previous-year-questions-26",
+      badge: "SSLC",
+    },
+    {
+      label: "Plus One Christmas PYQs",
+      sub: "Higher Secondary Class 11",
+      href: "/plus-one-previous-year-questions-26",
+      badge: "Plus One",
+    },
+    {
+      label: "Plus Two Christmas PYQs",
+      sub: "Higher Secondary Class 12",
+      href: "/plus-two-previous-year-questions-26",
+      badge: "Plus Two",
     },
   ];
 
@@ -140,46 +164,43 @@ export default function OnamExamPage() {
               </div>
             </section>
 
-            <section>
+            {/* Christmas Exam Previous Year Question Papers – All Classes */}
+            <section className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
               <h2 className="mb-2 text-xl font-bold text-gray-900 sm:text-2xl">
-                Related Study Resources
+                📝 Christmas Exam Previous Year Question Papers (All Classes)
               </h2>
 
               <p className="mb-5 text-sm leading-7 text-gray-600 sm:text-base">
-                Apart from the Onam examination timetable, students can
-                explore other learning materials available on Exam Focus
-                Plus. These resources include upcoming examination
-                schedules, subject-wise portions and previous year
-                question papers. Use the relevant pages to check syllabus
-                details, practise questions and plan your studies throughout
-                the academic year.
+                Practise with previous year Christmas examination question
+                papers across classes to understand question patterns, revise
+                important chapters, and improve exam readiness. Select your
+                class below to open the available resources.
               </p>
 
-              <div className="grid gap-4 md:grid-cols-3">
-                {relatedResources.map((resource) => (
-                  <div
-                    key={resource.title}
-                    className="flex flex-col rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {christmasPyqLinks.map((item) => (
+                  <Link
+                    key={item.label}
+                    href={item.href}
+                    className="group flex items-center justify-between rounded-xl border border-blue-100 bg-slate-50/80 p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50 hover:shadow-md"
                   >
-                    <div className="mb-3 text-3xl" aria-hidden="true">
-                      {resource.icon}
+                    <div>
+                      <span className="inline-block rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-bold text-blue-800">
+                        {item.badge}
+                      </span>
+                      <h3 className="mt-1.5 text-sm font-bold text-gray-900 group-hover:text-blue-800 sm:text-base">
+                        {item.label}
+                      </h3>
+                      <p className="text-xs text-gray-500">{item.sub}</p>
                     </div>
 
-                    <h3 className="mb-2 text-base font-bold text-gray-900">
-                      {resource.title}
-                    </h3>
-
-                    <p className="mb-4 flex-1 text-sm leading-6 text-gray-600">
-                      {resource.description}
-                    </p>
-
-                    <Link
-                      href={resource.link}
-                      className="inline-flex w-fit rounded-lg bg-blue-700 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-800"
+                    <span
+                      aria-hidden="true"
+                      className="ml-3 text-lg font-bold text-blue-700 transition group-hover:translate-x-1"
                     >
-                      {resource.button}
-                    </Link>
-                  </div>
+                      →
+                    </span>
+                  </Link>
                 ))}
               </div>
             </section>
@@ -270,11 +291,11 @@ export default function OnamExamPage() {
                 </div>
                 <div>
                   <h3 className="font-bold text-gray-900">
-                    Where can I check Christmas exams and portions?
+                    Where can I find Christmas previous year question papers?
                   </h3>
                   <p className="mt-0.5">
-                    Use the Related Study Resources cards or the quick links
-                    below to jump to timetables, portions, and question papers.
+                    Use the Christmas Exam Previous Year Question Papers section
+                    or the class links below to open each class page.
                   </p>
                 </div>
               </div>
