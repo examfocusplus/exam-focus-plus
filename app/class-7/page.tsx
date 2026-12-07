@@ -403,46 +403,43 @@ export default function Class7Page() {
               </div>
             </section>
 
-            {/* Left Bottom YouTube Channel Box */}
-            <section className="overflow-hidden rounded-2xl border border-red-200 bg-gradient-to-r from-red-50 to-orange-50 p-5 shadow-sm dark:border-red-900 dark:from-red-950/40 dark:to-orange-950/30 sm:p-7">
-              <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-                <div className="flex items-start gap-4">
-                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-red-100 text-3xl dark:bg-red-900">
-                    ▶️
-                  </div>
-
-                  <div>
-                    <h2 className="text-xl font-extrabold text-gray-900 dark:text-white">
-                      Exam Focus Plus YouTube Channel
-                    </h2>
-
-                    <p className="mt-2 max-w-2xl text-sm leading-7 text-gray-700 dark:text-gray-300">
-                      Watch educational videos, subject discussions and useful
-                      exam preparation content for Kerala school students.
-                      Subscribe to our channel to stay updated with new learning
-                      resources.
-                    </p>
-                  </div>
-                </div>
-
-                <a
-                  href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex shrink-0 items-center justify-center rounded-lg bg-red-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-red-700"
-                >
-                  Subscribe on YouTube →
-                </a>
-              </div>
-            </section>
-
             <footer className="border-t border-gray-200 py-4 text-center text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
               © 2026 Exam Focus Plus. All Rights Reserved.
             </footer>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - Balanced with Descriptions & 5, 6, 7 Links) */}
+          {/* RIGHT SIDEBAR (4 Columns - YouTube Top, Tips, 8th & 9th Christmas Links, 5-7 Links & Plus One/Two Box) */}
           <aside className="space-y-6 lg:col-span-4">
+            {/* YouTube Channel Box (Right Top) */}
+            <section className="overflow-hidden rounded-2xl border border-red-200 bg-gradient-to-r from-red-50 to-orange-50 p-5 shadow-sm dark:border-red-900 dark:from-red-950/40 dark:to-orange-950/30">
+              <div className="flex items-start gap-3.5">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-red-100 text-2xl dark:bg-red-900">
+                  ▶️
+                </div>
+
+                <div>
+                  <h2 className="text-lg font-extrabold text-gray-900 dark:text-white">
+                    Exam Focus Plus YouTube Channel
+                  </h2>
+
+                  <p className="mt-1.5 text-xs leading-6 text-gray-700 dark:text-gray-300 sm:text-sm">
+                    Watch educational videos, subject discussions and useful exam
+                    preparation content for Kerala school students. Subscribe to
+                    stay updated with new learning resources.
+                  </p>
+                </div>
+              </div>
+
+              <a
+                href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex w-full items-center justify-center rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-red-700"
+              >
+                Subscribe on YouTube →
+              </a>
+            </section>
+
             {/* Class 7 Christmas Exam Tips */}
             <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
