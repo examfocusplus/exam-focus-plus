@@ -57,6 +57,33 @@ const sections = [
   },
 ];
 
+const pageHighlights = [
+  {
+    badge: "Schedule & PDF",
+    title: "Complete Exam Dates & FN/AN Timings",
+    detail:
+      "View all 10 subject exam dates from 08/12/2026 to 17/12/2026 with Forenoon (FN) and Afternoon (AN) slots, plus direct PDF viewing and download.",
+  },
+  {
+    badge: "9 Subjects",
+    title: "Subject-Wise Christmas Portions PDFs",
+    detail:
+      "Download chapter-wise portions for Malayalam, Hindi, English, Mathematics, Biology, Chemistry, Physics, Geography, and History.",
+  },
+  {
+    badge: "EM & MM",
+    title: "Previous Year Christmas Question Papers",
+    detail:
+      "Practise with Class 9 Christmas Exam 2025 papers across English Medium and Malayalam Medium to understand question patterns and time management.",
+  },
+  {
+    badge: "Study Support",
+    title: "Revision Routine & Video Explanations",
+    detail:
+      "Combine PDF practice with structured chapter revision and educational videos on the Exam Focus Plus YouTube channel.",
+  },
+];
+
 const class8ChristmasResources = [
   {
     label: "Class 8 Christmas Exam Time Table 2026",
@@ -200,6 +227,68 @@ export default function Class9Page() {
                 ))}
               </div>
             </section>
+
+            {/* What Resources Are Included on This Page */}
+            <section className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm sm:p-6">
+              <h2 className="mb-2 text-2xl font-bold text-gray-900">
+                What You Get in Class 9 Christmas Exam Resources
+              </h2>
+              <p className="mb-5 text-sm leading-7 text-gray-600 sm:text-base">
+                Every linked resource on this page is organised so Kerala Class
+                9 students can quickly find their exam schedule, check included
+                chapters, and practise question papers without searching across
+                multiple pages.
+              </p>
+
+              <div className="grid gap-4 sm:grid-cols-2">
+                {pageHighlights.map((item) => (
+                  <div
+                    key={item.title}
+                    className="rounded-xl border border-blue-100 bg-slate-50/80 p-4"
+                  >
+                    <span className="inline-block rounded-full bg-blue-100 px-3 py-1 text-xs font-bold text-blue-800">
+                      {item.badge}
+                    </span>
+                    <h3 className="mt-2.5 text-base font-bold text-gray-900">
+                      {item.title}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-6 text-gray-600">
+                      {item.detail}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-6 rounded-xl border border-blue-200 bg-blue-50/70 p-4 text-sm leading-7 text-gray-700">
+                <strong className="text-blue-950">How to Use This Page:</strong>{" "}
+                Start by opening the{" "}
+                <Link
+                  href="/class-9-christmas-timetable-26"
+                  className="font-semibold text-blue-700 underline"
+                >
+                  Christmas Exam Time Table 2026
+                </Link>{" "}
+                to note your subject dates, download the required PDFs from{" "}
+                <Link
+                  href="/class-9-portions-26"
+                  className="font-semibold text-blue-700 underline"
+                >
+                  Christmas Exam Portions 2026
+                </Link>
+                , and finish your revision by practising with{" "}
+                <Link
+                  href="/class-9-previous-year-questions-26"
+                  className="font-semibold text-blue-700 underline"
+                >
+                  Christmas Exam Question Papers 2025
+                </Link>
+                .
+              </div>
+            </section>
+
+            <footer className="border-t border-gray-200 py-4 text-center text-sm text-gray-500">
+              © 2026 Exam Focus Plus. All Rights Reserved.
+            </footer>
           </div>
 
           {/* RIGHT SIDEBAR (4 Columns - YouTube, Tips, 8th & SSLC Christmas Links, Other Classes & Plus One/Two Box) */}
