@@ -187,6 +187,53 @@ export default function SSLCPreviousYearQuestionsPage() {
               </div>
             </section>
 
+            {/* Written Study & Practice Tips in Left Column */}
+            <section className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 shadow-sm">
+              <h2 className="text-base font-bold text-emerald-950 sm:text-lg">
+                ✍️ SSLC Question Paper Practice Tips
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-emerald-950">
+                Solving past Christmas exam papers helps you see which chapters
+                carry recurring questions and how long each section actually
+                takes.
+              </p>
+              <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-emerald-900">
+                <li>
+                  <strong>Timed Self-Test:</strong> Set a timer and write full
+                  answers without opening your textbook so you can check speed
+                  and structure.
+                </li>
+                <li>
+                  <strong>Neat Steps &amp; Labels:</strong> In Mathematics, show
+                  every step clearly; in Science, label diagrams neatly and write
+                  units in numerical answers.
+                </li>
+                <li>
+                  <strong>Map &amp; Language Accuracy:</strong> For Social
+                  Science, mark places accurately and keep points crisp; for
+                  languages, watch spelling, grammar, and format.
+                </li>
+                <li>
+                  <strong>Check Portions First:</strong> Match every question
+                  with the{" "}
+                  <Link
+                    href="/sslc-portions-26"
+                    className="font-semibold text-emerald-950 underline"
+                  >
+                    SSLC Christmas Portions
+                  </Link>{" "}
+                  and plan dates with the{" "}
+                  <Link
+                    href="/sslc-christmas-timetable-26"
+                    className="font-semibold text-emerald-950 underline"
+                  >
+                    SSLC Time Table
+                  </Link>
+                  .
+                </li>
+              </ul>
+            </section>
+
             <section className="rounded-xl border border-green-200 bg-green-50 p-4 shadow-sm">
               <h2 className="text-sm font-bold text-green-950 sm:text-base">
                 How to Use Previous Year Question Papers
@@ -274,7 +321,7 @@ export default function SSLCPreviousYearQuestionsPage() {
             </div>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - Written Tips, FAQ & Links) */}
+          {/* RIGHT SIDEBAR (4 Columns - FAQ & Class/Stream Links) */}
           <aside className="space-y-6 lg:col-span-4">
             <section className="overflow-hidden rounded-2xl bg-red-600 p-5 text-center text-white shadow-sm">
               <div className="text-2xl">▶️</div>
@@ -295,54 +342,6 @@ export default function SSLCPreviousYearQuestionsPage() {
               </a>
             </section>
 
-            {/* Written Study & Practice Tips */}
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 shadow-sm">
-              <h2 className="border-b border-emerald-200 pb-2.5 text-base font-extrabold text-emerald-950">
-                ✍️ SSLC Question Paper Practice Tips
-              </h2>
-              <p className="mt-2.5 text-xs leading-6 text-emerald-950 sm:text-sm">
-                Solving past Christmas exam papers helps you see which chapters
-                carry recurring questions and how long each section actually
-                takes.
-              </p>
-              <ul className="mt-2.5 list-disc space-y-2 pl-4 text-xs leading-6 text-emerald-900 sm:text-sm">
-                <li>
-                  <strong>Timed Self-Test:</strong> Set a timer and write full
-                  answers without opening your textbook so you can check speed
-                  and structure.
-                </li>
-                <li>
-                  <strong>Neat Steps &amp; Labels:</strong> In Mathematics, show
-                  every step clearly; in Science, label diagrams neatly and write
-                  units in numerical answers.
-                </li>
-                <li>
-                  <strong>Map &amp; Language Accuracy:</strong> For Social
-                  Science, mark places accurately and keep points crisp; for
-                  languages, watch spelling, grammar, and format.
-                </li>
-                <li>
-                  <strong>Check Portions First:</strong> Match every question
-                  with the{" "}
-                  <Link
-                    href="/sslc-portions-26"
-                    className="font-semibold text-emerald-950 underline"
-                  >
-                    SSLC Christmas Portions
-                  </Link>{" "}
-                  and plan dates with the{" "}
-                  <Link
-                    href="/sslc-christmas-timetable-26"
-                    className="font-semibold text-emerald-950 underline"
-                  >
-                    SSLC Time Table
-                  </Link>
-                  .
-                </li>
-              </ul>
-            </div>
-
-            {/* FAQ Section */}
             <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900">
                 ❓ Frequently Asked Questions
