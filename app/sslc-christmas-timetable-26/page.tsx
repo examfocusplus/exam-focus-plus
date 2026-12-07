@@ -55,6 +55,14 @@ const otherClasses = [
   { name: "Plus Two", href: "/plus-two" },
 ];
 
+const highSchoolAndUpClasses = [
+  { name: "Class 9 Exam Resources", href: "/class-9" },
+  { name: "Class 8 Exam Resources", href: "/class-8" },
+  { name: "Class 7 Exam Resources", href: "/class-7" },
+  { name: "Class 6 Exam Resources", href: "/class-6" },
+  { name: "Class 5 Exam Resources", href: "/class-5" },
+];
+
 export default function SSLCTimetablePage() {
   return (
     <main className="min-h-screen bg-gray-50 px-3 py-6 text-gray-800 sm:px-6 sm:py-9">
@@ -330,7 +338,7 @@ export default function SSLCTimetablePage() {
             </section>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - SSLC & HSS Portal Guidance) */}
+          {/* RIGHT SIDEBAR (4 Columns - SSLC, Class 5-9 & HSS Portal Guidance) */}
           <aside className="space-y-6 lg:col-span-4">
             {/* YouTube Channel Card */}
             <div className="rounded-2xl border border-red-900 bg-white p-5 text-center shadow-sm">
@@ -434,6 +442,25 @@ export default function SSLCTimetablePage() {
                     → SSLC Previous Year Question Papers
                   </Link>
                 </li>
+              </ul>
+            </div>
+
+            {/* Class 9 to Class 5 Links */}
+            <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900">
+                📖 Class 9 to Class 5 Resources
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700">
+                {highSchoolAndUpClasses.map((item) => (
+                  <li key={item.name}>
+                    <Link
+                      href={item.href}
+                      className="block rounded-lg bg-gray-50 px-3 py-2 hover:bg-blue-50 hover:underline"
+                    >
+                      → {item.name}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
 
