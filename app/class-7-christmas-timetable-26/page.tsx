@@ -40,14 +40,17 @@ const exams = [
 const class8ChristmasResources = [
   {
     label: "Class 8 Christmas Exam Time Table 2026",
+    note: "Subject-wise dates and AN sessions",
     href: "/class-8-christmas-timetable-26",
   },
   {
     label: "Class 8 Christmas Exam Portions 2026",
+    note: "Subject-wise portions PDFs & video",
     href: "/class-8-portions-26",
   },
   {
     label: "Class 8 Christmas Exam Previous Year Question Papers",
+    note: "2025 papers for practice",
     href: "/class-8-previous-year-questions-26",
   },
 ];
@@ -55,14 +58,17 @@ const class8ChristmasResources = [
 const class9ChristmasResources = [
   {
     label: "Class 9 Christmas Exam Time Table 2026",
+    note: "Exam dates and FN/AN schedule",
     href: "/class-9-christmas-timetable-26",
   },
   {
     label: "Class 9 Christmas Exam Portions 2026",
+    note: "Subject-wise portions PDFs",
     href: "/class-9-portions-26",
   },
   {
     label: "Class 9 Christmas Exam Previous Year Question Papers",
+    note: "2025 EM & MM question papers",
     href: "/class-9-previous-year-questions-26",
   },
 ];
@@ -89,11 +95,17 @@ export default function Class7ChristmasTimetablePage() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Top Breadcrumb */}
         <nav className="mb-4 flex flex-wrap items-center gap-2 text-xs font-medium text-gray-600 dark:text-gray-300 sm:text-sm">
-          <Link href="/" className="text-blue-700 hover:underline dark:text-blue-300">
+          <Link
+            href="/"
+            className="text-blue-700 hover:underline dark:text-blue-300"
+          >
             Home
           </Link>
           <span>/</span>
-          <Link href="/class-7" className="text-blue-700 hover:underline dark:text-blue-300">
+          <Link
+            href="/class-7"
+            className="text-blue-700 hover:underline dark:text-blue-300"
+          >
             Class 7
           </Link>
           <span>/</span>
@@ -321,7 +333,7 @@ export default function Class7ChristmasTimetablePage() {
             </footer>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - YouTube, Tips, 8th & 9th Christmas Links, Other Classes & Plus One/Two Box) */}
+          {/* RIGHT SIDEBAR (4 Columns - With Clear Descriptions) */}
           <aside className="space-y-6 lg:col-span-4">
             {/* YouTube Channel Box */}
             <section className="rounded-2xl bg-white p-5 shadow-sm dark:bg-gray-900">
@@ -350,6 +362,10 @@ export default function Class7ChristmasTimetablePage() {
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
                 📌 Class 7 Christmas Exam Tips
               </h2>
+              <p className="mt-2.5 text-xs leading-6 text-gray-600 dark:text-gray-400 sm:text-sm">
+                Practical study tips to help Class 7 students organise revision
+                around the Christmas examination schedule.
+              </p>
               <ul className="mt-3 list-disc space-y-2.5 pl-4 text-xs leading-6 text-gray-700 dark:text-gray-300 sm:text-sm">
                 <li>
                   <strong>Work Backward From Dates:</strong> Note the Dec 8 to Dec
@@ -383,38 +399,56 @@ export default function Class7ChristmasTimetablePage() {
               </ul>
             </div>
 
-            {/* Class 8 Christmas Exam Resources (3 Links) */}
+            {/* Class 8 Christmas Exam Resources */}
             <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
                 🎄 Class 8 Christmas Exam Resources
               </h2>
-              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700 dark:text-blue-300">
+              <p className="mt-2.5 text-xs leading-6 text-gray-600 dark:text-gray-400 sm:text-sm">
+                Access Class 8 Christmas exam schedule, subject-wise portions,
+                and previous year question papers.
+              </p>
+              <ul className="mt-3 space-y-2.5 text-sm">
                 {class8ChristmasResources.map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}
-                      className="block rounded-lg bg-blue-50/70 px-3 py-2 transition hover:bg-blue-100/70 hover:underline dark:bg-blue-950/50"
+                      className="block rounded-lg bg-blue-50/70 px-3 py-2.5 transition hover:bg-blue-100/70 dark:bg-blue-950/50"
                     >
-                      → {item.label}
+                      <span className="block font-semibold text-blue-700 hover:underline dark:text-blue-300">
+                        → {item.label}
+                      </span>
+                      <span className="mt-0.5 block text-xs text-gray-600 dark:text-gray-400">
+                        {item.note}
+                      </span>
                     </Link>
                   </li>
                 ))}
               </ul>
             </div>
 
-            {/* Class 9 Christmas Exam Resources (3 Links) */}
+            {/* Class 9 Christmas Exam Resources */}
             <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
                 🎄 Class 9 Christmas Exam Resources
               </h2>
-              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700 dark:text-blue-300">
+              <p className="mt-2.5 text-xs leading-6 text-gray-600 dark:text-gray-400 sm:text-sm">
+                Browse Class 9 Christmas exam timetable, portions PDFs, and
+                previous year question papers.
+              </p>
+              <ul className="mt-3 space-y-2.5 text-sm">
                 {class9ChristmasResources.map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}
-                      className="block rounded-lg bg-blue-50/70 px-3 py-2 transition hover:bg-blue-100/70 hover:underline dark:bg-blue-950/50"
+                      className="block rounded-lg bg-blue-50/70 px-3 py-2.5 transition hover:bg-blue-100/70 dark:bg-blue-950/50"
                     >
-                      → {item.label}
+                      <span className="block font-semibold text-blue-700 hover:underline dark:text-blue-300">
+                        → {item.label}
+                      </span>
+                      <span className="mt-0.5 block text-xs text-gray-600 dark:text-gray-400">
+                        {item.note}
+                      </span>
                     </Link>
                   </li>
                 ))}
@@ -426,6 +460,10 @@ export default function Class7ChristmasTimetablePage() {
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
                 🏫 Other Classes Links
               </h2>
+              <p className="mt-2.5 text-xs leading-6 text-gray-600 dark:text-gray-400 sm:text-sm">
+                Jump directly to study materials and exam pages for other school
+                classes.
+              </p>
               <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700 dark:text-blue-300">
                 {otherClasses.map((item) => (
                   <li key={item.href}>
@@ -446,8 +484,8 @@ export default function Class7ChristmasTimetablePage() {
                 🎓 Plus One &amp; Plus Two
               </h2>
               <p className="mt-2.5 text-xs leading-6 text-indigo-900/80 dark:text-indigo-200/80 sm:text-sm">
-                Explore Higher Secondary resources for Plus One and Plus Two
-                students.
+                Explore Higher Secondary resources, schedules, and study guides
+                for Plus One and Plus Two students.
               </p>
               <ul className="mt-3 space-y-2 text-sm font-semibold text-indigo-800 dark:text-indigo-200">
                 {higherSecondaryLinks.map((item) => (
