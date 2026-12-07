@@ -84,16 +84,16 @@ const resources = [
     icon: "📅",
   },
   {
-    title: "Class 6 Study Portions 2026",
+    title: "Class 6 Christmas Exam Portions 2026",
     description:
-      "Find subject-wise portions to understand the lessons included in the examination and organise your revision.",
+      "Find subject-wise Christmas exam portions to understand the lessons included in the examination and organise your revision.",
     href: "/class-6-portions-26",
     icon: "📚",
   },
   {
-    title: "Class 6 Previous Year Question Papers",
+    title: "Class 6 Christmas Exam Previous Year Question Papers",
     description:
-      "Practise with previous examination question papers to become familiar with question patterns and improve preparation.",
+      "Practise with previous Christmas examination question papers to become familiar with question patterns and improve preparation.",
     href: "/class-6-previous-year-questions-26",
     icon: "📝",
   },
@@ -266,22 +266,22 @@ export default function Class6OnamExam() {
 
             <section className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
               <h2 className="text-xl font-bold text-gray-900 sm:text-2xl">
-                Class 6 Study Materials and Related Resources
+                Class 6 Christmas Exam Materials and Related Resources
               </h2>
 
               <p className="mt-2 text-sm leading-7 text-gray-600">
                 Preparing for school examinations involves more than checking
-                the timetable. Students can benefit from reviewing the portions,
-                practising different types of questions and keeping track of
-                upcoming examination dates. The resources below are organised
-                to help Class 6 students find relevant learning materials without
-                searching through unrelated pages. The Christmas timetable can
-                help with future exam planning, while the portions page gives
-                students a subject-wise reference for revision. Previous year
-                question papers can be used for practice and to understand how
-                questions are presented. Open the relevant resource to explore
-                the available materials and use them alongside regular classroom
-                learning.
+                the timetable. Students can benefit from reviewing the Christmas
+                exam portions, practising different types of questions and
+                keeping track of upcoming examination dates. The resources below
+                are organised to help Class 6 students find relevant Christmas
+                exam materials without searching through unrelated pages. The
+                Christmas timetable can help with exam planning, while the
+                Christmas portions page gives students a subject-wise reference
+                for revision. Christmas previous year question papers can be used
+                for practice and to understand how questions are presented. Open
+                the relevant resource to explore the available materials and use
+                them alongside regular classroom learning.
               </p>
 
               <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -424,11 +424,11 @@ export default function Class6OnamExam() {
                 </div>
                 <div>
                   <h3 className="font-bold text-gray-900">
-                    Where can I find Class 6 portions and past papers?
+                    Where can I find Class 6 Christmas portions and past papers?
                   </h3>
                   <p className="mt-0.5">
-                    Use the Class 6 Study Materials cards or the resource links
-                    below.
+                    Use the Class 6 Christmas Exam Materials cards or the resource
+                    links below.
                   </p>
                 </div>
               </div>
