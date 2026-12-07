@@ -73,6 +73,12 @@ const class9ChristmasResources = [
   },
 ];
 
+const sidebarOtherClasses = [
+  { name: "Class 5", href: "/class-5" },
+  { name: "Class 6", href: "/class-6" },
+  { name: "Class 7", href: "/class-7" },
+];
+
 const otherClasses = [
   { name: "Class 5", href: "/class-5" },
   { name: "Class 6", href: "/class-6" },
@@ -333,7 +339,7 @@ export default function Class7ChristmasTimetablePage() {
             </footer>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - With Clear Descriptions) */}
+          {/* RIGHT SIDEBAR (4 Columns - Balanced with 5, 6, 7 Links) */}
           <aside className="space-y-6 lg:col-span-4">
             {/* YouTube Channel Box */}
             <section className="rounded-2xl bg-white p-5 shadow-sm dark:bg-gray-900">
@@ -455,17 +461,17 @@ export default function Class7ChristmasTimetablePage() {
               </ul>
             </div>
 
-            {/* Other Classes Links */}
+            {/* Other Classes Links (Class 5, 6, 7) */}
             <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
                 🏫 Other Classes Links
               </h2>
               <p className="mt-2.5 text-xs leading-6 text-gray-600 dark:text-gray-400 sm:text-sm">
-                Jump directly to study materials and exam pages for other school
-                classes.
+                Jump directly to study materials and exam pages for Class 5,
+                Class 6, and Class 7.
               </p>
               <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700 dark:text-blue-300">
-                {otherClasses.map((item) => (
+                {sidebarOtherClasses.map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}
