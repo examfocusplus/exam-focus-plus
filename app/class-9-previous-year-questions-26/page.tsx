@@ -302,57 +302,6 @@ export default function Class9PreviousYearQuestionsPage() {
               </Link>
             </section>
 
-            <section className="rounded-2xl bg-red-50 p-5 dark:bg-red-950/30">
-              <div className="flex flex-col items-center gap-3 text-center">
-                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-xl font-bold text-red-600 dark:bg-red-900">
-                  ▶️
-                </div>
-
-                <h2 className="font-bold text-gray-900 dark:text-white">
-                  Subscribe to Exam Focus Plus
-                </h2>
-
-                <p className="max-w-2xl text-sm leading-6 text-gray-700 dark:text-gray-300">
-                  Follow our YouTube channel for educational videos,
-                  exam-related updates and useful learning support for school
-                  students.
-                </p>
-
-                <a
-                  href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-red-700"
-                >
-                  <span className="text-lg">▶️</span>
-                  Subscribe on YouTube
-                </a>
-              </div>
-            </section>
-
-            <section className="rounded-2xl border border-blue-100 bg-white p-5 text-center shadow-sm dark:border-blue-900 dark:bg-gray-900">
-              <h2 className="font-bold text-gray-900 dark:text-white">
-                Class 9 Christmas Exam Study Materials
-              </h2>
-
-              <p className="mt-2 text-sm leading-7 text-gray-600 dark:text-gray-300">
-                Explore more Class 9 Christmas exam study resources on Exam Focus
-                Plus. Find Christmas examination timetables, subject-wise
-                portions and previous year question papers in one place. These
-                materials can help you organise your revision, practise
-                important questions and prepare for the Christmas examination.
-                Visit the Class 9 resource page to access the available study
-                materials and updates.
-              </p>
-
-              <Link
-                href="/class-9"
-                className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"
-              >
-                View Class 9 Resources
-              </Link>
-            </section>
-
             <section className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
               <h2 className="text-center text-lg font-bold text-gray-900 dark:text-white">
                 Other Classes
@@ -381,12 +330,61 @@ export default function Class9PreviousYearQuestionsPage() {
             </section>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - 4 Exam Tips, 8th & SSLC Christmas Links, Other Classes & Plus One/Plus Two Box) */}
+          {/* RIGHT SIDEBAR (4 Columns - YouTube, Study Materials, Tips, Christmas Links & Plus One/Two Box) */}
           <aside className="space-y-6 lg:col-span-4">
-            {/* 4 Exam Tips */}
+            {/* Subscribe to Exam Focus Plus (YouTube Box) */}
+            <section className="rounded-2xl bg-red-50 p-5 shadow-sm dark:bg-red-950/30">
+              <div className="flex flex-col items-center gap-3 text-center">
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-xl font-bold text-red-600 dark:bg-red-900">
+                  ▶️
+                </div>
+
+                <h2 className="font-bold text-gray-900 dark:text-white">
+                  Subscribe to Exam Focus Plus
+                </h2>
+
+                <p className="text-sm leading-6 text-gray-700 dark:text-gray-300">
+                  Follow our YouTube channel for educational videos,
+                  exam-related updates and useful learning support for school
+                  students.
+                </p>
+
+                <a
+                  href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-red-700"
+                >
+                  <span className="text-lg">▶️</span>
+                  Subscribe on YouTube
+                </a>
+              </div>
+            </section>
+
+            {/* Class 9 Christmas Exam Study Materials Box */}
+            <section className="rounded-2xl border border-blue-100 bg-white p-5 text-center shadow-sm dark:border-blue-900 dark:bg-gray-900">
+              <h2 className="font-bold text-gray-900 dark:text-white">
+                Class 9 Christmas Exam Study Materials
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-gray-600 dark:text-gray-300">
+                Explore more Class 9 Christmas exam study resources on Exam Focus
+                Plus. Find Christmas examination timetables, subject-wise
+                portions and previous year question papers in one place.
+              </p>
+
+              <Link
+                href="/class-9"
+                className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"
+              >
+                View Class 9 Resources
+              </Link>
+            </section>
+
+            {/* Class 9 Christmas Exam Tips */}
             <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
-                📌 Class 9 Christmas Exam Tips (4 Points)
+                📌 Class 9 Christmas Exam Tips
               </h2>
               <ul className="mt-3 list-disc space-y-2.5 pl-4 text-xs leading-6 text-gray-700 dark:text-gray-300 sm:text-sm">
                 <li>
