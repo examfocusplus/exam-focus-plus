@@ -374,45 +374,37 @@ export default function PlusTwoScienceTimetablePage() {
               </div>
             </div>
 
-            {/* YouTube Channels Box in Sidebar */}
+            {/* Exam Focus Plus YouTube Channel Box in Sidebar */}
             <div className="rounded-2xl border border-red-200 bg-gradient-to-br from-red-50 to-white p-5 shadow-sm">
               <h2 className="border-b border-red-100 pb-3 text-base font-extrabold text-slate-900">
-                ▶️ YouTube Video Classes &amp; Answer Keys
+                ▶️ Exam Focus Plus YouTube Channel
               </h2>
               <p className="mt-3 text-xs leading-6 text-slate-700 sm:text-sm">
                 Watch exam answer keys, chapter revisions, and preparation tips
-                on our YouTube channels:
+                on our official YouTube channel:
               </p>
-              <div className="mt-3 space-y-2 text-sm font-semibold">
+              <div className="mt-3">
                 <a
-                  href="https://www.youtube.com/@ExamFocusKerala"
+                  href="https://youtube.com/@examfocusplus-hg7hb?si=M_23Nski_PyNmtjQ"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block rounded-lg border border-red-200 bg-white px-3 py-2 text-red-700 hover:bg-red-50"
+                  className="block rounded-lg border border-red-200 bg-white px-3 py-2.5 text-sm font-semibold text-red-700 hover:bg-red-50"
                 >
-                  ▶ Exam Focus YouTube Channel
-                </a>
-                <a
-                  href="https://www.youtube.com/@STUDY-FIX"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block rounded-lg border border-red-200 bg-white px-3 py-2 text-red-700 hover:bg-red-50"
-                >
-                  ▶ STUDY-FIX YouTube Channel
+                  ▶ Visit Exam Focus Plus on YouTube
                 </a>
               </div>
             </div>
 
-            {/* Plus One & SSLC Quick Links Box */}
+            {/* Plus One Related Links Box */}
             <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
               <h2 className="border-b border-slate-200 pb-3 text-base font-extrabold text-slate-900">
-                🎓 Plus One &amp; SSLC Quick Links
+                🎓 Plus One Exam Links
               </h2>
-              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700">
+              <ul className="mt-3 space-y-2.5 text-sm font-medium text-blue-700">
                 <li>
                   <Link
                     href="/plus-one-christmas-timetable-2026"
-                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
                   >
                     → Plus One Christmas Time Table 2026
                   </Link>
@@ -420,7 +412,7 @@ export default function PlusTwoScienceTimetablePage() {
                 <li>
                   <Link
                     href="/plus-one-portions-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
                   >
                     → Plus One Christmas Exam Portions 2026
                   </Link>
@@ -428,15 +420,32 @@ export default function PlusTwoScienceTimetablePage() {
                 <li>
                   <Link
                     href="/plus-one-previous-year-questions-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
                   >
                     → Plus One Previous Year Question Papers
                   </Link>
                 </li>
                 <li>
                   <Link
+                    href="/plus-one"
+                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
+                  >
+                    → Plus One Study Materials
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* SSLC Related Links Box Directly Below Plus One */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-slate-200 pb-3 text-base font-extrabold text-slate-900">
+                🏫 SSLC Exam Links
+              </h2>
+              <ul className="mt-3 space-y-2.5 text-sm font-medium text-blue-700">
+                <li>
+                  <Link
                     href="/sslc-christmas-timetable-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
                   >
                     → SSLC Christmas Time Table 2026
                   </Link>
@@ -444,9 +453,25 @@ export default function PlusTwoScienceTimetablePage() {
                 <li>
                   <Link
                     href="/sslc-portions-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
                   >
                     → SSLC Christmas Exam Portions 2026
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/sslc-previous-year-questions-26"
+                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
+                  >
+                    → SSLC Previous Year Question Papers
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/sslc"
+                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
+                  >
+                    → SSLC Study Materials
                   </Link>
                 </li>
               </ul>
