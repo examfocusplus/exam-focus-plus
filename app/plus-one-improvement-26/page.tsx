@@ -87,7 +87,10 @@ export default function PlusOneImprovementPage() {
       <div className="mx-auto max-w-7xl">
         {/* Top Breadcrumb */}
         <nav className="mb-4 flex flex-wrap items-center gap-2 text-xs font-medium text-slate-600 dark:text-gray-400 sm:text-sm">
-          <Link href="/" className="text-blue-700 hover:underline dark:text-blue-400">
+          <Link
+            href="/"
+            className="text-blue-700 hover:underline dark:text-blue-400"
+          >
             Home
           </Link>
           <span>/</span>
@@ -127,19 +130,19 @@ export default function PlusOneImprovementPage() {
               </h2>
 
               <p className="text-sm leading-7 text-slate-700 dark:text-gray-300 sm:text-base">
-                The Kerala Plus One Improvement Exam 2026 provides Higher Secondary
-                students with an opportunity to improve their academic performance.
-                Exam Focus Plus brings together useful examination resources,
-                including subject-wise question papers, answer keys and video
-                discussions. Students can download the available question papers,
-                check their answers and review important topics through the
-                provided learning materials. Practising previous examination
-                questions can help students understand question patterns, improve
-                time management and identify areas that need more attention.
-                Students can also watch subject-wise question paper and answer key
-                discussions on our YouTube channel. Visit this page to access the
-                available resources and support your improvement examination
-                preparation.
+                The Kerala Plus One Improvement Exam 2026 provides Higher
+                Secondary students with an opportunity to improve their academic
+                performance. Exam Focus Plus brings together useful examination
+                resources, including subject-wise question papers, answer keys
+                and video discussions. Students can download the available
+                question papers, check their answers and review important topics
+                through the provided learning materials. Practising previous
+                examination questions can help students understand question
+                patterns, improve time management and identify areas that need
+                more attention. Students can also watch subject-wise question
+                paper and answer key discussions on our YouTube channel. Visit
+                this page to access the available resources and support your
+                improvement examination preparation.
               </p>
             </section>
 
@@ -219,9 +222,10 @@ export default function PlusOneImprovementPage() {
                   🎥 Question Paper &amp; Answer Key Discussions
                 </h2>
                 <p className="mt-2 text-sm leading-7 text-slate-600 dark:text-gray-400 sm:text-base">
-                  Watch subject-wise video discussions to understand the questions,
-                  review answers and learn how to approach the examination.
-                  Select a video below to watch the discussion on YouTube.
+                  Watch subject-wise video discussions to understand the
+                  questions, review answers and learn how to approach the
+                  examination. Select a video below to watch the discussion on
+                  YouTube.
                 </p>
               </div>
 
@@ -323,7 +327,7 @@ export default function PlusOneImprovementPage() {
             </div>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - Matches Left Column Height) */}
+          {/* RIGHT SIDEBAR (4 Columns - Balanced Height with Left Column) */}
           <aside className="space-y-6 lg:col-span-4">
             <section className="rounded-2xl bg-gray-900 p-6 text-center text-white shadow-sm dark:bg-black">
               <div className="mb-2 text-3xl">▶️</div>
@@ -516,6 +520,37 @@ export default function PlusOneImprovementPage() {
                   >
                     → SSLC Previous Year Question Papers
                   </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 shadow-sm dark:border-emerald-900 dark:bg-emerald-950/30">
+              <h2 className="border-b border-emerald-200 pb-2.5 text-base font-extrabold text-emerald-950 dark:border-emerald-800 dark:text-emerald-200">
+                🏆 Improvement Marks &amp; Double Pass Tips
+              </h2>
+              <ul className="mt-3 list-disc space-y-2.5 pl-4 text-xs leading-6 text-emerald-950 dark:text-emerald-100 sm:text-sm">
+                <li>
+                  <strong>Best-of-Two Score Rule:</strong> Generally, the higher
+                  mark between the regular Plus One exam and the improvement
+                  exam is retained, so your score does not drop if you attempt
+                  improvement.
+                </li>
+                <li>
+                  <strong>Subject Limit &amp; Combined Total:</strong> Regular
+                  candidates typically get to improve up to three subjects, and
+                  Plus One marks combine with Plus Two for the final Higher
+                  Secondary total.
+                </li>
+                <li>
+                  <strong>Target High-Gain Subjects:</strong> Pick the subjects
+                  where you lost easy marks in numericals, formulas, or
+                  structured answers and practise past papers thoroughly.
+                </li>
+                <li>
+                  <strong>Verify Official Rules:</strong> Always double-check
+                  subject-specific eligibility, re-evaluation/scrutiny dates,
+                  and final mark carry-forward rules with your school or
+                  official DHSE notifications.
                 </li>
               </ul>
             </div>
