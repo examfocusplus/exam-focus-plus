@@ -274,7 +274,7 @@ export default function SSLCPreviousYearQuestionsPage() {
             </div>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - Matches Left Column Height) */}
+          {/* RIGHT SIDEBAR (4 Columns - Written Tips, FAQ & Links) */}
           <aside className="space-y-6 lg:col-span-4">
             <section className="overflow-hidden rounded-2xl bg-red-600 p-5 text-center text-white shadow-sm">
               <div className="text-2xl">▶️</div>
@@ -295,36 +295,87 @@ export default function SSLCPreviousYearQuestionsPage() {
               </a>
             </section>
 
-            <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
-              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900">
-                📌 Question Paper Practice Tips
+            {/* Written Study & Practice Tips */}
+            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 shadow-sm">
+              <h2 className="border-b border-emerald-200 pb-2.5 text-base font-extrabold text-emerald-950">
+                ✍️ SSLC Question Paper Practice Tips
               </h2>
-              <ul className="mt-3 list-disc space-y-2 pl-4 text-xs leading-6 text-gray-700 sm:text-sm">
+              <p className="mt-2.5 text-xs leading-6 text-emerald-950 sm:text-sm">
+                Solving past Christmas exam papers helps you see which chapters
+                carry recurring questions and how long each section actually
+                takes.
+              </p>
+              <ul className="mt-2.5 list-disc space-y-2 pl-4 text-xs leading-6 text-emerald-900 sm:text-sm">
                 <li>
-                  Attempt papers in timed slots without looking at notes first.
+                  <strong>Timed Self-Test:</strong> Set a timer and write full
+                  answers without opening your textbook so you can check speed
+                  and structure.
                 </li>
                 <li>
-                  Check Social Science maps/dates, Maths steps, and Science
-                  diagrams carefully.
+                  <strong>Neat Steps &amp; Labels:</strong> In Mathematics, show
+                  every step clearly; in Science, label diagrams neatly and write
+                  units in numerical answers.
                 </li>
                 <li>
-                  Match questions against{" "}
+                  <strong>Map &amp; Language Accuracy:</strong> For Social
+                  Science, mark places accurately and keep points crisp; for
+                  languages, watch spelling, grammar, and format.
+                </li>
+                <li>
+                  <strong>Check Portions First:</strong> Match every question
+                  with the{" "}
                   <Link
                     href="/sslc-portions-26"
-                    className="font-semibold text-green-800 underline"
+                    className="font-semibold text-emerald-950 underline"
                   >
                     SSLC Christmas Portions
                   </Link>{" "}
-                  and{" "}
+                  and plan dates with the{" "}
                   <Link
                     href="/sslc-christmas-timetable-26"
-                    className="font-semibold text-green-800 underline"
+                    className="font-semibold text-emerald-950 underline"
                   >
                     SSLC Time Table
                   </Link>
                   .
                 </li>
               </ul>
+            </div>
+
+            {/* FAQ Section */}
+            <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900">
+                ❓ Frequently Asked Questions
+              </h2>
+              <div className="mt-3 space-y-3 text-xs leading-6 text-gray-700 sm:text-sm">
+                <div>
+                  <h3 className="font-bold text-gray-900">
+                    Are both English Medium and Malayalam Medium PDFs available?
+                  </h3>
+                  <p className="mt-0.5">
+                    Yes, English Medium has 8 subject PDFs and Malayalam Medium
+                    has 5 core subject PDFs listed above.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="font-bold text-gray-900">
+                    Can I open the PDFs in the browser or download them?
+                  </h3>
+                  <p className="mt-0.5">
+                    Click View to open a paper in a new tab, or click Download
+                    to save the PDF directly to your device.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="font-bold text-gray-900">
+                    How should I use 2025 Christmas papers for 2026 prep?
+                  </h3>
+                  <p className="mt-0.5">
+                    Use them to test question patterns, manage exam time, and
+                    revise chapters that need extra attention.
+                  </p>
+                </div>
+              </div>
             </div>
 
             <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
@@ -408,7 +459,7 @@ export default function SSLCPreviousYearQuestionsPage() {
                 </li>
                 <li>
                   <Link
-                    href="/plus-two-science-christmas-timetable-2026"
+                    href="/plus-two-science-christmas-timetable-26"
                     className="block rounded-lg bg-gray-50 px-3 py-2 hover:bg-blue-50 hover:underline"
                   >
                     → Plus Two Christmas Time Table 2026
