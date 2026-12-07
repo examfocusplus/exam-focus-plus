@@ -106,7 +106,7 @@ export default function PlusTwoScienceTimetablePage() {
               </div>
             </section>
 
-            {/* Main Timetable Table */}
+            {/* Main Timetable Table + Download Button Right Below */}
             <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
               <div className="bg-blue-900 p-4 text-white sm:p-5">
                 <h2 className="text-lg font-bold">
@@ -165,6 +165,23 @@ export default function PlusTwoScienceTimetablePage() {
                   should verify exact bell timings with their respective
                   Higher Secondary schools.
                 </p>
+
+                {/* Download Button Directly Below Timetable Table */}
+                <div className="mt-5 rounded-xl border border-blue-200 bg-blue-50 p-4 text-center sm:p-5">
+                  <p className="text-sm font-bold text-slate-900">
+                    📥 Download Plus Two Christmas Exam Time Table 2026 PDF
+                  </p>
+                  <p className="mt-1 text-xs text-slate-600">
+                    Save a copy of the schedule for offline study planning.
+                  </p>
+                  <a
+                    href="/pdf/christmas-exam-timetable/plus-two-christmas-exam-timetable-2026.pdf"
+                    download
+                    className="mt-3 inline-flex items-center justify-center gap-2 rounded-xl bg-blue-700 px-6 py-2.5 text-sm font-bold text-white transition hover:bg-blue-800"
+                  >
+                    ⬇️ Download Time Table PDF
+                  </a>
+                </div>
               </div>
             </section>
 
@@ -248,104 +265,6 @@ export default function PlusTwoScienceTimetablePage() {
                 </div>
               </div>
             </section>
-
-            {/* Important Exam Day Instructions */}
-            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
-              <h2 className="mb-3 text-xl font-bold text-slate-900">
-                Important Instructions for Students
-              </h2>
-              <ul className="list-disc space-y-2 pl-5 text-sm leading-6 text-slate-700">
-                <li>
-                  Reach the examination centre at least 30 minutes before the
-                  Forenoon session begins.
-                </li>
-                <li>
-                  Carry your school ID card, blue/black ballpoint pens, pencil,
-                  scale, and scientific/non-programmable calculator (if
-                  permitted by school guidelines).
-                </li>
-                <li>
-                  Cross-check the deleted and included chapters on our{" "}
-                  <Link
-                    href="/plus-two-portions-26"
-                    className="font-semibold text-blue-700 underline"
-                  >
-                    Plus Two Portions Page
-                  </Link>{" "}
-                  before starting final revision.
-                </li>
-              </ul>
-            </section>
-
-            {/* FAQ Section */}
-            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
-              <h2 className="mb-4 text-xl font-bold text-slate-900">
-                Frequently Asked Questions (FAQ)
-              </h2>
-
-              <div className="space-y-4 text-sm leading-7 text-slate-700">
-                <div>
-                  <h3 className="font-bold text-slate-900">
-                    1. When does the Plus Two Science Christmas Exam 2026 start?
-                  </h3>
-                  <p className="mt-1">
-                    The Plus Two Science Christmas Examination 2026 starts on
-                    Wednesday, December 9, 2026, with Physics and ends on
-                    Thursday, December 17, 2026, with English.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="font-bold text-slate-900">
-                    2. What does FN mean in the Plus Two Christmas timetable?
-                  </h3>
-                  <p className="mt-1">
-                    FN stands for Forenoon, indicating that all listed exams are
-                    held during the morning session.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="font-bold text-slate-900">
-                    3. Where can I download Plus Two Christmas exam previous
-                    question papers and answer keys?
-                  </h3>
-                  <p className="mt-1">
-                    You can access subject-wise previous year question papers
-                    and answer keys directly from our{" "}
-                    <Link
-                      href="/plus-two-previous-year-questions-26"
-                      className="font-semibold text-blue-700 underline"
-                    >
-                      Plus Two Previous Year Questions 2026
-                    </Link>{" "}
-                    section.
-                  </p>
-                </div>
-              </div>
-            </section>
-
-            {/* PDF Download Box */}
-            <section className="rounded-2xl border border-blue-200 bg-blue-50 p-5 text-center sm:p-7">
-              <div className="text-4xl">📥</div>
-
-              <h2 className="mt-3 text-xl font-extrabold text-slate-900">
-                Download Time Table PDF
-              </h2>
-
-              <p className="mt-2 text-sm leading-6 text-slate-600">
-                Download and save the Plus Two Science Christmas Exam 2026
-                timetable PDF for offline reference.
-              </p>
-
-              <a
-                href="/pdf/christmas-exam-timetable/plus-two-christmas-exam-timetable-2026.pdf"
-                download
-                className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-blue-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
-              >
-                ⬇️ Download PDF
-              </a>
-            </section>
           </div>
 
           {/* RIGHT SIDEBAR (4 Columns on Desktop, Stacks below on Mobile) */}
@@ -383,16 +302,117 @@ export default function PlusTwoScienceTimetablePage() {
               </ul>
             </div>
 
-            {/* Plus One Resources Box */}
+            {/* Important Instructions for Students in Sidebar */}
             <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
               <h2 className="border-b border-slate-200 pb-3 text-base font-extrabold text-slate-900">
-                🎓 Plus One Exam Links
+                📌 Important Instructions for Students
               </h2>
-              <ul className="mt-3 space-y-2.5 text-sm font-medium text-blue-700">
+              <ul className="mt-3 list-disc space-y-2.5 pl-4 text-xs leading-6 text-slate-700 sm:text-sm">
+                <li>
+                  Reach the exam hall at least 30 minutes before the Forenoon
+                  session starts.
+                </li>
+                <li>
+                  Carry your school ID card, blue/black pens, pencil, scale,
+                  and geometry instruments as required.
+                </li>
+                <li>
+                  Check included chapters on the{" "}
+                  <Link
+                    href="/plus-two-portions-26"
+                    className="font-semibold text-blue-700 underline"
+                  >
+                    Plus Two Portions Page
+                  </Link>{" "}
+                  before final revision.
+                </li>
+                <li>
+                  Avoid starting brand-new chapters on the night before the
+                  exam; focus on formulas, definitions, and PYQs.
+                </li>
+              </ul>
+            </div>
+
+            {/* FAQ Section in Sidebar */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-slate-200 pb-3 text-base font-extrabold text-slate-900">
+                ❓ Frequently Asked Questions
+              </h2>
+              <div className="mt-3 space-y-3 text-xs leading-6 text-slate-700 sm:text-sm">
+                <div>
+                  <h3 className="font-bold text-slate-900">
+                    When does Plus Two Christmas Exam 2026 start?
+                  </h3>
+                  <p className="mt-0.5">
+                    It begins on Wednesday, December 9, 2026 (Physics) and
+                    ends on Thursday, December 17, 2026 (English).
+                  </p>
+                </div>
+                <div>
+                  <h3 className="font-bold text-slate-900">
+                    What does FN mean?
+                  </h3>
+                  <p className="mt-0.5">
+                    FN stands for Forenoon (morning examination session).
+                  </p>
+                </div>
+                <div>
+                  <h3 className="font-bold text-slate-900">
+                    Where can I get previous papers &amp; answer keys?
+                  </h3>
+                  <p className="mt-0.5">
+                    Visit{" "}
+                    <Link
+                      href="/plus-two-previous-year-questions-26"
+                      className="font-semibold text-blue-700 underline"
+                    >
+                      Plus Two PYQs 2026
+                    </Link>{" "}
+                    for question papers and answer discussion.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* YouTube Channels Box in Sidebar */}
+            <div className="rounded-2xl border border-red-200 bg-gradient-to-br from-red-50 to-white p-5 shadow-sm">
+              <h2 className="border-b border-red-100 pb-3 text-base font-extrabold text-slate-900">
+                ▶️ YouTube Video Classes &amp; Answer Keys
+              </h2>
+              <p className="mt-3 text-xs leading-6 text-slate-700 sm:text-sm">
+                Watch exam answer keys, chapter revisions, and preparation tips
+                on our YouTube channels:
+              </p>
+              <div className="mt-3 space-y-2 text-sm font-semibold">
+                <a
+                  href="https://www.youtube.com/@ExamFocusKerala"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-lg border border-red-200 bg-white px-3 py-2 text-red-700 hover:bg-red-50"
+                >
+                  ▶ Exam Focus YouTube Channel
+                </a>
+                <a
+                  href="https://www.youtube.com/@STUDY-FIX"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-lg border border-red-200 bg-white px-3 py-2 text-red-700 hover:bg-red-50"
+                >
+                  ▶ STUDY-FIX YouTube Channel
+                </a>
+              </div>
+            </div>
+
+            {/* Plus One & SSLC Quick Links Box */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-slate-200 pb-3 text-base font-extrabold text-slate-900">
+                🎓 Plus One &amp; SSLC Quick Links
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700">
                 <li>
                   <Link
                     href="/plus-one-christmas-timetable-2026"
-                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
                   >
                     → Plus One Christmas Time Table 2026
                   </Link>
@@ -400,7 +420,7 @@ export default function PlusTwoScienceTimetablePage() {
                 <li>
                   <Link
                     href="/plus-one-portions-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
                   >
                     → Plus One Christmas Exam Portions 2026
                   </Link>
@@ -408,32 +428,15 @@ export default function PlusTwoScienceTimetablePage() {
                 <li>
                   <Link
                     href="/plus-one-previous-year-questions-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
                   >
                     → Plus One Previous Year Question Papers
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="/plus-one"
-                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
-                  >
-                    → Plus One Study Materials
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            {/* SSLC Quick Links Box */}
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-              <h2 className="border-b border-slate-200 pb-3 text-base font-extrabold text-slate-900">
-                🏫 SSLC &amp; High School Links
-              </h2>
-              <ul className="mt-3 space-y-2.5 text-sm font-medium text-blue-700">
-                <li>
-                  <Link
                     href="/sslc-christmas-timetable-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
                   >
                     → SSLC Christmas Time Table 2026
                   </Link>
@@ -441,17 +444,9 @@ export default function PlusTwoScienceTimetablePage() {
                 <li>
                   <Link
                     href="/sslc-portions-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
+                    className="block rounded-lg bg-slate-50 px-3 py-2 hover:bg-blue-50 hover:underline"
                   >
                     → SSLC Christmas Exam Portions 2026
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/sslc-previous-year-questions-26"
-                    className="block rounded-lg bg-slate-50 px-3 py-2.5 hover:bg-blue-50 hover:underline"
-                  >
-                    → SSLC Previous Year Question Papers
                   </Link>
                 </li>
               </ul>
