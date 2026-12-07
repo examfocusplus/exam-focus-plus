@@ -271,24 +271,8 @@ export default function Class7PortionsPage() {
               </div>
             </section>
 
-            <div className="text-center">
-              <Link
-                href="/class-7"
-                className="inline-flex items-center rounded-lg bg-gray-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-gray-900"
-              >
-                ← Back to Class 7
-              </Link>
-            </div>
-
-            <footer className="border-t border-gray-200 py-4 text-center text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
-              © 2026 Exam Focus Plus. All Rights Reserved.
-            </footer>
-          </div>
-
-          {/* RIGHT SIDEBAR (4 Columns - Balanced with Descriptions & 5, 6, 7 Links) */}
-          <aside className="space-y-6 lg:col-span-4">
-            {/* YouTube Channel Box */}
-            <section className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-700 dark:bg-gray-900">
+            {/* Left Bottom YouTube Channel Box */}
+            <section className="rounded-xl border border-red-200 bg-red-50/70 p-5 shadow-sm dark:border-red-900/60 dark:bg-red-950/20 sm:p-7">
               <h2 className="text-xl font-bold text-gray-900 dark:text-white">
                 Exam Focus Plus YouTube Channel
               </h2>
@@ -309,6 +293,22 @@ export default function Class7PortionsPage() {
               </a>
             </section>
 
+            <div className="text-center">
+              <Link
+                href="/class-7"
+                className="inline-flex items-center rounded-lg bg-gray-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-gray-900"
+              >
+                ← Back to Class 7
+              </Link>
+            </div>
+
+            <footer className="border-t border-gray-200 py-4 text-center text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
+              © 2026 Exam Focus Plus. All Rights Reserved.
+            </footer>
+          </div>
+
+          {/* RIGHT SIDEBAR (4 Columns - Balanced with Descriptions & 5, 6, 7 Links) */}
+          <aside className="space-y-6 lg:col-span-4">
             {/* Class 7 Christmas Exam Tips */}
             <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
