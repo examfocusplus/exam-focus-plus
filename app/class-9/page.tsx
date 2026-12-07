@@ -57,6 +57,36 @@ const sections = [
   },
 ];
 
+const class8ChristmasResources = [
+  {
+    label: "Class 8 Christmas Exam Time Table 2026",
+    href: "/class-8-christmas-timetable-26",
+  },
+  {
+    label: "Class 8 Christmas Exam Portions 2026",
+    href: "/class-8-portions-26",
+  },
+  {
+    label: "Class 8 Christmas Exam Previous Year Question Papers",
+    href: "/class-8-previous-year-questions-26",
+  },
+];
+
+const sslcChristmasResources = [
+  {
+    label: "SSLC Christmas Exam Time Table 2026",
+    href: "/sslc-christmas-timetable-26",
+  },
+  {
+    label: "SSLC Christmas Exam Portions 2026",
+    href: "/sslc-portions-26",
+  },
+  {
+    label: "SSLC Christmas Exam Previous Year Question Papers",
+    href: "/sslc-previous-year-questions-26",
+  },
+];
+
 const otherClasses = [
   { name: "Class 5", href: "/class-5" },
   { name: "Class 6", href: "/class-6" },
@@ -67,122 +97,265 @@ const otherClasses = [
   { name: "Plus Two", href: "/plus-two" },
 ];
 
+const higherSecondaryLinks = [
+  { name: "Plus One (Class 11)", href: "/plus-one" },
+  { name: "Plus Two (Class 12)", href: "/plus-two" },
+];
+
 export default function Class9Page() {
   return (
-    <main className="min-h-screen bg-gray-50 px-4 py-10 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-6xl">
+    <main className="min-h-screen bg-gray-50 px-4 py-8 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl">
+        {/* Top Breadcrumb */}
+        <nav className="mb-4 flex flex-wrap items-center gap-2 text-xs font-medium text-gray-600 sm:text-sm">
+          <Link href="/" className="text-blue-700 hover:underline">
+            Home
+          </Link>
+          <span>/</span>
+          <span className="text-gray-900">Class 9 Christmas Exam 2026</span>
+        </nav>
 
-        <section className="mb-10 rounded-2xl bg-gradient-to-br from-indigo-950 to-blue-800 px-6 py-9 text-center shadow-lg sm:px-10 sm:py-12">
-          <p className="mb-3 text-sm font-bold tracking-widest text-blue-200">
-            EXAM FOCUS PLUS
-          </p>
+        {/* 2-Column Layout: Left Main Content + Balanced Right Sidebar */}
+        <div className="grid grid-cols-1 items-start gap-7 lg:grid-cols-12">
+          {/* LEFT MAIN CONTENT (8 Columns) */}
+          <div className="space-y-8 lg:col-span-8">
+            <section className="rounded-2xl bg-gradient-to-br from-indigo-950 to-blue-800 px-6 py-9 text-center shadow-lg sm:px-10 sm:py-11">
+              <p className="mb-3 text-sm font-bold tracking-widest text-blue-200">
+                EXAM FOCUS PLUS
+              </p>
 
-          <h1 className="text-3xl font-bold text-white sm:text-4xl">
-            Class 9 Christmas Exam 2026
-          </h1>
+              <h1 className="text-3xl font-bold text-white sm:text-4xl">
+                Class 9 Christmas Exam 2026
+              </h1>
 
-          <p className="mx-auto mt-5 max-w-3xl text-sm leading-7 text-blue-100 sm:text-base">
-            Welcome to the Class 9 Christmas Exam section of Exam Focus
-            Plus. This page helps Kerala Class 9 students and parents
-            access useful examination information and study materials
-            in one place. Find the Christmas Exam Time Table 2026,
-            subject-wise examination portions and previous year
-            Christmas question papers. Students can check examination
-            dates, identify the topics to study and practise previous
-            question papers for better preparation. The resources are
-            organised for easy access on mobile phones, tablets and
-            computers. Visit the individual sections to view or
-            download the available study materials.
-          </p>
-        </section>
+              <p className="mx-auto mt-5 max-w-3xl text-sm leading-7 text-blue-100 sm:text-base">
+                Welcome to the Class 9 Christmas Exam section of Exam Focus
+                Plus. This page helps Kerala Class 9 students and parents
+                access useful examination information and study materials in one
+                place. Find the Christmas Exam Time Table 2026, subject-wise
+                examination portions and previous year Christmas question
+                papers. Students can check examination dates, identify the
+                topics to study and practise previous question papers for better
+                preparation. The resources are organised for easy access on
+                mobile phones, tablets and computers. Visit the individual
+                sections to view or download the available study materials.
+              </p>
+            </section>
 
-        <section className="mb-12">
-          <h2 className="mb-6 text-2xl font-bold text-gray-900">
-            Class 9 Christmas Exam Resources
-          </h2>
+            <section className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm sm:p-6">
+              <h2 className="mb-5 text-2xl font-bold text-gray-900">
+                Class 9 Christmas Exam Resources
+              </h2>
 
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {sections.map((section) => (
-              <div
-                key={section.title}
-                className="flex flex-col rounded-2xl border border-blue-200 bg-blue-50 p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
-              >
-                <div className="mb-4 text-4xl">
-                  {section.icon}
-                </div>
+              <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {sections.map((section) => (
+                  <div
+                    key={section.title}
+                    className="flex flex-col rounded-2xl border border-blue-200 bg-blue-50 p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md"
+                  >
+                    <div className="mb-4 text-4xl">{section.icon}</div>
 
-                <h3 className="text-xl font-bold text-blue-950">
-                  {section.title}
-                </h3>
+                    <h3 className="text-xl font-bold text-blue-950">
+                      {section.title}
+                    </h3>
 
-                <p className="mt-3 flex-grow leading-7 text-gray-700">
-                  {section.description}
-                </p>
+                    <p className="mt-3 flex-grow leading-7 text-gray-700">
+                      {section.description}
+                    </p>
 
-                <Link
-                  href={section.link}
-                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-lg border border-blue-700 bg-blue-700 px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
-                >
-                  {section.button}
-                  <span>→</span>
-                </Link>
+                    <Link
+                      href={section.link}
+                      className="mt-6 inline-flex items-center justify-center gap-2 rounded-lg border border-blue-700 bg-blue-700 px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
+                    >
+                      {section.button}
+                      <span>→</span>
+                    </Link>
+                  </div>
+                ))}
               </div>
-            ))}
+            </section>
+
+            <section className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm sm:p-6">
+              <h2 className="mb-3 text-2xl font-bold text-gray-900">
+                Class 9 Christmas Exam Study Resources
+              </h2>
+
+              <p className="mb-5 leading-7 text-gray-600">
+                Explore the individual Class 9 Christmas exam resource pages to
+                access examination schedules, subject-wise portions and
+                previous year question papers. You can also visit other class
+                sections on Exam Focus Plus to find study materials and
+                examination updates for different standards.
+              </p>
+
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+                {otherClasses.map((item) => (
+                  <Link
+                    key={item.name}
+                    href={item.href}
+                    className="rounded-lg border border-blue-700 bg-blue-700 px-4 py-3 text-center text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
+                  >
+                    {item.name}
+                  </Link>
+                ))}
+              </div>
+            </section>
           </div>
-        </section>
 
-        <section className="mb-12 rounded-2xl border border-red-200 bg-red-50 p-6 text-center sm:p-8">
-          <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-red-600 text-2xl font-bold text-white">
-            ▶️
-          </div>
+          {/* RIGHT SIDEBAR (4 Columns - YouTube, Tips, 8th & SSLC Christmas Links, Other Classes & Plus One/Two Box) */}
+          <aside className="space-y-6 lg:col-span-4">
+            {/* YouTube Box */}
+            <section className="rounded-2xl border border-red-200 bg-red-50 p-5 text-center shadow-sm">
+              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-red-600 text-xl font-bold text-white">
+                ▶️
+              </div>
 
-          <h2 className="text-2xl font-bold text-gray-900">
-            Learn with Exam Focus Plus
-          </h2>
+              <h2 className="text-xl font-bold text-gray-900">
+                Learn with Exam Focus Plus
+              </h2>
 
-          <p className="mx-auto mt-3 max-w-2xl leading-7 text-gray-700">
-            Subscribe to our YouTube channel for exam preparation
-            videos, question paper discussions, study tips and useful
-            learning resources for Kerala school students.
-          </p>
+              <p className="mt-2.5 text-sm leading-6 text-gray-700">
+                Subscribe to our YouTube channel for exam preparation videos,
+                question paper discussions, study tips and useful learning
+                resources for Kerala school students.
+              </p>
 
-          <a
-            href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-6 py-3 font-bold text-white transition hover:bg-red-700"
-          >
-            <span>▶️</span>
-            Subscribe on YouTube
-          </a>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="mb-3 text-2xl font-bold text-gray-900">
-            Class 9 Study Resources
-          </h2>
-
-          <p className="mb-5 leading-7 text-gray-600">
-            Explore the individual Class 9 resource pages to access
-            examination schedules, subject-wise portions and previous
-            year question papers. You can also visit other class
-            sections on Exam Focus Plus to find study materials and
-            examination updates for different standards.
-          </p>
-
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
-            {otherClasses.map((item) => (
-              <Link
-                key={item.name}
-                href={item.href}
-                className="rounded-lg border border-blue-700 bg-blue-700 px-4 py-3 text-center text-sm font-bold text-white shadow-sm transition hover:bg-blue-800"
+              <a
+                href="https://youtube.com/@examfocusplus-hg7hb?sub_confirmation=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center justify-center gap-2 rounded-lg bg-red-600 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-red-700"
               >
-                {item.name}
-              </Link>
-            ))}
-          </div>
-        </section>
+                <span>▶️</span>
+                Subscribe on YouTube
+              </a>
+            </section>
 
+            {/* Class 9 Christmas Exam Tips */}
+            <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900">
+                📌 Class 9 Christmas Exam Tips
+              </h2>
+              <ul className="mt-3 list-disc space-y-2.5 pl-4 text-xs leading-6 text-gray-700 sm:text-sm">
+                <li>
+                  <strong>Start With the Schedule:</strong> Check{" "}
+                  <Link
+                    href="/class-9-christmas-timetable-26"
+                    className="font-semibold text-blue-700 underline"
+                  >
+                    Class 9 Christmas Exam Time Table 2026
+                  </Link>{" "}
+                  and mark FN/AN sessions and any back-to-back subjects first.
+                </li>
+                <li>
+                  <strong>Confirm Included Chapters:</strong> Open{" "}
+                  <Link
+                    href="/class-9-portions-26"
+                    className="font-semibold text-blue-700 underline"
+                  >
+                    Class 9 Christmas Exam Portions 2026
+                  </Link>{" "}
+                  for each subject so your revision stays focused on exam topics.
+                </li>
+                <li>
+                  <strong>Balance Theory &amp; Practice:</strong> Combine short
+                  notes and key concepts with numericals, diagrams, and written
+                  answers.
+                </li>
+                <li>
+                  <strong>Solve Past Question Papers:</strong> Practise with{" "}
+                  <Link
+                    href="/class-9-previous-year-questions-26"
+                    className="font-semibold text-blue-700 underline"
+                  >
+                    Class 9 Christmas Exam Question Papers 2025
+                  </Link>{" "}
+                  under timed conditions to improve speed and accuracy.
+                </li>
+              </ul>
+            </div>
+
+            {/* Class 8 Christmas Exam Resources (3 Links) */}
+            <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900">
+                🎄 Class 8 Christmas Exam Resources
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700">
+                {class8ChristmasResources.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      className="block rounded-lg bg-blue-50/70 px-3 py-2 transition hover:bg-blue-100/70 hover:underline"
+                    >
+                      → {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* SSLC Christmas Exam Resources (3 Links) */}
+            <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900">
+                🎄 SSLC Christmas Exam Resources
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700">
+                {sslcChristmasResources.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      className="block rounded-lg bg-blue-50/70 px-3 py-2 transition hover:bg-blue-100/70 hover:underline"
+                    >
+                      → {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Other Classes Links */}
+            <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900">
+                🏫 Other Classes Links
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700">
+                {otherClasses.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      className="block rounded-lg bg-gray-50 px-3 py-2 transition hover:bg-blue-50 hover:underline"
+                    >
+                      → {item.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Separate Box: Plus One & Plus Two */}
+            <div className="rounded-2xl border border-indigo-200 bg-indigo-50/80 p-5 shadow-sm">
+              <h2 className="border-b border-indigo-200 pb-2.5 text-base font-extrabold text-indigo-950">
+                🎓 Plus One &amp; Plus Two
+              </h2>
+              <p className="mt-2.5 text-xs leading-6 text-indigo-900/80 sm:text-sm">
+                Explore Higher Secondary resources for Plus One and Plus Two
+                students.
+              </p>
+              <ul className="mt-3 space-y-2 text-sm font-semibold text-indigo-800">
+                {higherSecondaryLinks.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      className="block rounded-lg bg-white px-3 py-2 shadow-xs transition hover:bg-indigo-100 hover:underline"
+                    >
+                      → {item.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </aside>
+        </div>
       </div>
     </main>
   );
