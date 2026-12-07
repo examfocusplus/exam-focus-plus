@@ -59,6 +59,21 @@ const timetable = [
   { date: "17/12/2026", day: "Thursday", subject: "Arts", session: "FN" },
 ];
 
+const class8ChristmasLinks = [
+  {
+    label: "Class 8 Christmas Exam Time Table 2026",
+    href: "/class-8-christmas-timetable-26",
+  },
+  {
+    label: "Class 8 Christmas Exam Portions 2026",
+    href: "/class-8-portions-26",
+  },
+  {
+    label: "Class 8 Christmas Exam Previous Year Question Papers",
+    href: "/class-8-previous-year-questions-26",
+  },
+];
+
 const class9ChristmasLinks = [
   {
     label: "Class 9 Christmas Exam Time Table 2026",
@@ -71,6 +86,21 @@ const class9ChristmasLinks = [
   {
     label: "Class 9 Christmas Exam Previous Year Question Papers",
     href: "/class-9-previous-year-questions-26",
+  },
+];
+
+const sslcChristmasLinks = [
+  {
+    label: "SSLC Christmas Exam Time Table 2026",
+    href: "/sslc-christmas-timetable-26",
+  },
+  {
+    label: "SSLC Christmas Exam Portions 2026",
+    href: "/sslc-portions-26",
+  },
+  {
+    label: "SSLC Christmas Exam Previous Year Question Papers",
+    href: "/sslc-previous-year-questions-26",
   },
 ];
 
@@ -98,7 +128,9 @@ export default function Class9ChristmasTimetablePage() {
             Class 9
           </Link>
           <span>/</span>
-          <span className="text-gray-900">Christmas Exam Time Table 2026</span>
+          <span className="text-gray-900">
+            Christmas Exam Time Table 2026
+          </span>
         </nav>
 
         {/* 2-Column Layout: Left Main Content + Balanced Right Sidebar */}
@@ -389,7 +421,7 @@ export default function Class9ChristmasTimetablePage() {
             </section>
           </div>
 
-          {/* RIGHT SIDEBAR (4 Columns - 4 Exam Tips, Christmas Links & FAQ) */}
+          {/* RIGHT SIDEBAR (4 Columns - 4 Exam Tips, 8th, 9th & SSLC Christmas Links + FAQ) */}
           <aside className="space-y-6 lg:col-span-4">
             {/* 4 Exam Tips */}
             <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
@@ -432,13 +464,51 @@ export default function Class9ChristmasTimetablePage() {
               </ul>
             </div>
 
-            {/* Class 9 Christmas Exam Links */}
+            {/* Class 9 Christmas Exam 3 Links */}
             <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
               <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
                 🎄 Class 9 Christmas Exam Links
               </h2>
               <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700 dark:text-blue-300">
                 {class9ChristmasLinks.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      className="block rounded-lg bg-blue-50/70 px-3 py-2 transition hover:bg-blue-100/70 hover:underline dark:bg-blue-950/50"
+                    >
+                      → {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Class 8 Christmas Exam 3 Links */}
+            <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
+              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
+                🎄 Class 8 Christmas Exam Links
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700 dark:text-blue-300">
+                {class8ChristmasLinks.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      className="block rounded-lg bg-blue-50/70 px-3 py-2 transition hover:bg-blue-100/70 hover:underline dark:bg-blue-950/50"
+                    >
+                      → {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* SSLC Christmas Exam 3 Links */}
+            <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
+              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
+                🎄 SSLC Christmas Exam Links
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700 dark:text-blue-300">
+                {sslcChristmasLinks.map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}
@@ -459,7 +529,8 @@ export default function Class9ChristmasTimetablePage() {
               <div className="mt-3 space-y-3 text-xs leading-6 text-gray-700 dark:text-gray-300 sm:text-sm">
                 <div>
                   <h3 className="font-bold text-gray-900 dark:text-white">
-                    When do Class 9 Christmas exams start and end in December 2026?
+                    When do Class 9 Christmas exams start and end in December
+                    2026?
                   </h3>
                   <p className="mt-0.5">
                     They start on 08/12/2026 (Language 1 &amp; Hindi) and end on
@@ -468,33 +539,15 @@ export default function Class9ChristmasTimetablePage() {
                 </div>
                 <div>
                   <h3 className="font-bold text-gray-900 dark:text-white">
-                    Where can I get Class 9 Christmas portions and question papers?
+                    Where can I get Class 8, Class 9, and SSLC Christmas
+                    resources?
                   </h3>
                   <p className="mt-0.5">
-                    Use the Class 9 Christmas Exam Links card right above to open
-                    portions and previous year question papers directly.
+                    Use the Class 9, Class 8, and SSLC Christmas Exam Links
+                    cards right above in the sidebar.
                   </p>
                 </div>
               </div>
-            </div>
-
-            {/* Other Classes Quick Links */}
-            <div className="rounded-2xl border border-blue-100 bg-white p-5 shadow-sm dark:border-blue-900 dark:bg-gray-900">
-              <h2 className="border-b border-gray-200 pb-2.5 text-base font-extrabold text-gray-900 dark:border-gray-800 dark:text-white">
-                🏫 Other Classes
-              </h2>
-              <ul className="mt-3 space-y-2 text-sm font-medium text-blue-700 dark:text-blue-300">
-                {otherClasses.map((item) => (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      className="block rounded-lg bg-gray-50 px-3 py-2 transition hover:bg-blue-50 hover:underline dark:bg-gray-800/60"
-                    >
-                      → {item.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
             </div>
           </aside>
         </div>
