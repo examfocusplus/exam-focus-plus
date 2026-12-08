@@ -325,7 +325,7 @@ export default function Class6PortionsPage() {
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-6 text-slate-800 sm:py-8">
       <div className="mx-auto max-w-6xl space-y-6">
-        {/* Breadcrumb Navigation: Home / Class 6 / Portions */}
+        {/* Breadcrumb Navigation: Home / Class 6 / Christmas Exam Portions 2026 */}
         <nav
           aria-label="Breadcrumb"
           className="flex flex-wrap items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-medium text-slate-600 shadow-sm sm:text-sm"
@@ -341,13 +341,6 @@ export default function Class6PortionsPage() {
           <span className="font-semibold text-slate-800">
             Christmas Exam Portions 2026
           </span>
-          <span className="text-slate-400">|</span>
-          <Link
-            href="/class-6-previous-year-questions-26"
-            className="text-xs font-semibold text-indigo-700 hover:underline sm:text-sm"
-          >
-            Home / Class 6 / Question Papers →
-          </Link>
         </nav>
 
         {/* Main 2-Column Split Layout (Left Main Content + Right Sidebar like Plus Two) */}
