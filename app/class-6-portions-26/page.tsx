@@ -30,22 +30,26 @@ export const metadata: Metadata = {
   },
 };
 
+interface ChapterDetail {
+  title: string;
+  topics: string;
+  focus: string;
+}
+
+interface ResourceLink {
+  label: string;
+  href: string;
+  external?: boolean;
+}
+
 interface SubjectPortionItem {
   id: string;
   subject: string;
   badge: string;
   overview: string;
-  chapters: {
-    title: string;
-    topics: string;
-    focus: string;
-  }[];
+  chapters: ChapterDetail[];
   studyTips: string[];
-  resources: {
-    label: string;
-    href: string;
-    external?: boolean;
-  }[];
+  resources: ResourceLink[];
 }
 
 const subjectPortions: SubjectPortionItem[] = [
@@ -493,8 +497,7 @@ const classes = [
 export default function Class6PortionsPage() {
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-8 text-slate-800">
-      <div className="mx-auto max-w-5xl space-y-6">
-        {/* Hero Section */}
+      <div className="mx-auto max-w-6xl space-y-6">
         <section className="rounded-2xl bg-gradient-to-r from-blue-700 via-blue-800 to-indigo-800 p-6 text-white shadow-lg sm:p-10">
           <p className="mb-3 inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-blue-100">
             Exam Focus Plus · Kerala Syllabus Study Portal
@@ -533,7 +536,6 @@ export default function Class6PortionsPage() {
           </div>
         </section>
 
-        {/* Quick Subject Jump Bar */}
         <section
           aria-label="Quick subject jump links"
           className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
@@ -554,7 +556,6 @@ export default function Class6PortionsPage() {
           </div>
         </section>
 
-        {/* Overview & Exam Guide */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
           <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
             Class 6 Christmas Exam 2026 Overview &amp; Portion Guide
@@ -570,12 +571,11 @@ export default function Class6PortionsPage() {
           <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
             Use the subject-wise cards below to map out key topics, high-value
             question types, and practical revision habits for each subject.
-            Always cross-check exact chapter numbers with your school teacher's
+            Always cross-check exact chapter numbers with your school teacher&apos;s
             portion list.
           </p>
         </section>
 
-        {/* 2-Column Subject-Wise Portions Grid */}
         <section
           id="subject-portions"
           className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8"
@@ -590,7 +590,7 @@ export default function Class6PortionsPage() {
               </h2>
             </div>
             <span className="text-xs font-medium text-slate-500">
-              2-Column Study View (Desktop) · Single Column (Mobile)
+              2-Column Grid Layout
             </span>
           </div>
 
@@ -600,7 +600,7 @@ export default function Class6PortionsPage() {
             question papers.
           </p>
 
-          <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
+          <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
             {subjectPortions.map((item) => (
               <article
                 key={item.id}
@@ -644,7 +644,7 @@ export default function Class6PortionsPage() {
                     ))}
                   </div>
 
-                  <div className="mt-4 rounded-xl bg-amber-50/80 p-3.5 border border-amber-200/70">
+                  <div className="mt-4 rounded-xl border border-amber-200/70 bg-amber-50/80 p-3.5">
                     <h4 className="text-xs font-bold uppercase tracking-wide text-amber-900">
                       Smart Preparation Tips
                     </h4>
@@ -684,7 +684,6 @@ export default function Class6PortionsPage() {
           </div>
         </section>
 
-        {/* Step-by-Step Preparation Strategy */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
           <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
             Step-by-Step Christmas Exam Preparation Plan
@@ -694,7 +693,7 @@ export default function Class6PortionsPage() {
             cover every portion without rushing.
           </p>
 
-          <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
             {examPreparationPlan.map((step) => (
               <div
                 key={step.phase}
@@ -716,8 +715,7 @@ export default function Class6PortionsPage() {
           </div>
         </section>
 
-        {/* Timetable & Question Papers Cards */}
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
             <div className="mb-2 text-2xl">📅</div>
 
@@ -759,7 +757,6 @@ export default function Class6PortionsPage() {
           </section>
         </div>
 
-        {/* YouTube Answer Key Videos */}
         <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-2 text-2xl">🎥</div>
 
@@ -823,7 +820,6 @@ export default function Class6PortionsPage() {
           </div>
         </section>
 
-        {/* Frequently Asked Questions */}
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
           <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
             Frequently Asked Questions (FAQs)
@@ -850,7 +846,6 @@ export default function Class6PortionsPage() {
           </div>
         </section>
 
-        {/* YouTube Channel CTA */}
         <section className="rounded-2xl border border-red-100 bg-white p-5 text-center shadow-sm sm:p-6">
           <h2 className="text-xl font-bold text-slate-800">
             Subscribe to Exam Focus Plus
@@ -871,7 +866,6 @@ export default function Class6PortionsPage() {
           </a>
         </section>
 
-        {/* Other Classes Directory */}
         <section
           id="other-classes"
           className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
