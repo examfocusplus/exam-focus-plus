@@ -3,19 +3,19 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title:
-    "Class 6 Christmas Exam Portions 2026 | Syllabus, Chapters & Study Guide | Exam Focus Plus",
+    "Class 6 Christmas Exam Portions 2026 | Syllabus, Links & Resources | Exam Focus Plus",
   description:
-    "Complete Class 6 Christmas Exam Portions 2026 guide for Kerala syllabus students. Check subject-wise chapters, exam focus areas, preparation tips, timetable, previous year question papers and answer key videos.",
+    "Check Class 6 Christmas Exam Portions 2026, subject-wise portions, Class 5 & Class 6 Christmas exam links, Onam exam resources, previous year question papers and YouTube videos at Exam Focus Plus.",
   keywords: [
     "Class 6 Christmas Exam Portions 2026",
     "Class 6 Christmas Exam Time Table 2026",
     "Class 6 Christmas Exam Question Paper 2025",
+    "Class 5 Christmas Exam Portions 2026",
+    "Class 6 Onam Exam",
     "Class 6 portions Kerala",
     "Class 6 Christmas Exam",
-    "Class 6 exam preparation",
     "Class 6 question papers",
     "Kerala syllabus Class 6",
-    "SCERT Kerala Class 6 syllabus",
     "Exam Focus Plus",
   ],
   alternates: {
@@ -24,395 +24,211 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Class 6 Christmas Exam Portions 2026 | Exam Focus Plus",
     description:
-      "Class 6 Christmas exam portions, subject-wise chapter breakdowns, revision strategy, timetable and video classes for Kerala syllabus students.",
+      "Class 6 Christmas exam portions, Class 5 & 6 Christmas links, Onam exam resources, question papers and YouTube classes for Kerala syllabus students.",
     url: "https://examfocusplus.in/class-6-portions-26",
     type: "website",
   },
 };
 
-interface ChapterDetail {
+interface UsefulLinkItem {
   title: string;
-  topics: string;
-  focus: string;
-}
-
-interface ResourceLink {
-  label: string;
+  subtitle: string;
   href: string;
+  tag: string;
   external?: boolean;
 }
 
-interface SubjectPortionItem {
+interface SubjectCardItem {
   id: string;
   subject: string;
   badge: string;
-  overview: string;
-  chapters: ChapterDetail[];
-  studyTips: string[];
-  resources: ResourceLink[];
+  summary: string;
+  chapters: string[];
+  examFocus: string;
+  tip: string;
 }
 
-const subjectPortions: SubjectPortionItem[] = [
+const class5ChristmasLinks: UsefulLinkItem[] = [
+  {
+    title: "Class 5 Christmas Exam Portions 2026",
+    subtitle: "Subject-wise Christmas exam syllabus and chapter list for Class 5.",
+    href: "/class-5-portions-26",
+    tag: "Class 5 · Christmas",
+  },
+  {
+    title: "Class 5 Christmas Exam Time Table 2026",
+    subtitle: "Check exam dates and session schedule for Class 5 Christmas exam.",
+    href: "/class-5-christmas-timetable-26",
+    tag: "Class 5 · Christmas",
+  },
+  {
+    title: "Class 5 Christmas Previous Year Questions",
+    subtitle: "Practise Class 5 Christmas exam previous year question papers.",
+    href: "/class-5-previous-year-questions-26",
+    tag: "Class 5 · Christmas",
+  },
+];
+
+const class6ChristmasLinks: UsefulLinkItem[] = [
+  {
+    title: "Class 6 Christmas Exam Portions 2026",
+    subtitle: "Complete Class 6 Christmas exam syllabus and subject portions.",
+    href: "/class-6-portions-26",
+    tag: "Class 6 · Christmas",
+  },
+  {
+    title: "Class 6 Christmas Exam Time Table 2026",
+    subtitle: "Check Class 6 Christmas examination dates and afternoon sessions.",
+    href: "/class-6-christmas-timetable-26",
+    tag: "Class 6 · Christmas",
+  },
+  {
+    title: "Class 6 Christmas Previous Year Questions",
+    subtitle: "Practise Class 6 Christmas exam previous year question papers.",
+    href: "/class-6-previous-year-questions-26",
+    tag: "Class 6 · Christmas",
+  },
+];
+
+const onamAndYoutubeLinks: UsefulLinkItem[] = [
+  {
+    title: "Class 6 Onam Exam Portions & Notes",
+    subtitle: "First term / Onam exam portions and revision notes for Class 6.",
+    href: "/class-6-onam-portions",
+    tag: "Onam Exam",
+  },
+  {
+    title: "Class 6 Onam Exam Question Papers",
+    subtitle: "Previous year Onam examination question papers for practice.",
+    href: "/class-6-onam-question-papers",
+    tag: "Onam Exam",
+  },
+  {
+    title: "Onam Exam Resources Hub (All Classes)",
+    subtitle: "Browse Onam exam portions, question papers and answer keys.",
+    href: "/onam-exam",
+    tag: "Onam Exam",
+  },
+  {
+    title: "Exam Focus Plus YouTube Channel",
+    subtitle: "Watch answer key discussions, lessons and exam updates on YouTube.",
+    href: "https://www.youtube.com/@examfocusplus-hg7hb",
+    tag: "YouTube",
+    external: true,
+  },
+];
+
+const subjectPortions: SubjectCardItem[] = [
   {
     id: "malayalam-1",
-    subject: "Malayalam I (Padavali)",
-    badge: "Language · Prose & Poetry",
-    overview:
-      "Malayalam I evaluates comprehension, literary appreciation, language usage, and creative writing based on stories, poems, and essays taught up to the Christmas evaluation.",
+    subject: "Malayalam I",
+    badge: "Christmas Portion",
+    summary:
+      "Chapters, stories, and poems covered up to the Christmas examination along with textbook activities.",
     chapters: [
-      {
-        title: "Christmas Term Prose & Narrative Units",
-        topics:
-          "Character traits, central theme, contextual meaning, and incident sequencing",
-        focus: "Short answers, character sketches, and incident-based questions",
-      },
-      {
-        title: "Christmas Term Poetry & Lyrical Units",
-        topics:
-          "Poetic imagery, emotional tone, rhythm, and real-life message of the poem",
-        focus: "Aswadana Kurippu (appreciation note) and line-meaning questions",
-      },
-      {
-        title: "Grammar & Discourse Activities",
-        topics:
-          "Synonyms/antonyms, tense/word forms, diary entry, letter, and notice/description",
-        focus: "Clear structure, accurate vocabulary, and relevant examples",
-      },
+      "Christmas term prose lessons (character traits, events, and theme)",
+      "Christmas term poems (meaning, imagery, and Aswadana Kurippu)",
+      "Vocabulary, word forms, letter writing, and short paragraph notes",
     ],
-    studyTips: [
-      "Read each poem aloud twice to catch imagery and emotional tone before writing an appreciation note.",
-      "Prepare key word banks from every chapter so vocabulary questions become quick marks.",
-      "Practise writing structured short responses instead of copying long textbook sentences blindly.",
-    ],
-    resources: [
-      {
-        label: "Malayalam 1 Video",
-        href: "https://youtu.be/8-JnPX6NB6c",
-        external: true,
-      },
-      {
-        label: "Class 6 PYQs",
-        href: "/class-6-previous-year-questions-26",
-      },
-    ],
+    examFocus: "Short answers, appreciation notes, and textual activities.",
+    tip: "Read textbook paragraphs and poems carefully and practise writing clear points.",
   },
   {
     id: "malayalam-2",
-    subject: "Malayalam II (Keralapadavali)",
-    badge: "Language · Composition & Usage",
-    overview:
-      "Malayalam II strengthens reading depth, expressive writing, and functional grammar so students can communicate ideas clearly and accurately in examinations.",
+    subject: "Malayalam II",
+    badge: "Christmas Portion",
+    summary:
+      "Second term language usage, reading comprehension, grammar exercises, and writing tasks.",
     chapters: [
-      {
-        title: "Second Term Reading & Comprehension Passages",
-        topics:
-          "Main idea extraction, inference questions, and contextual word meanings",
-        focus: "Accurate, concise answers directly tied to the passage",
-      },
-      {
-        title: "Functional Grammar & Sentence Structure",
-        topics:
-          "Word formation, prefixes/suffixes, sentence transformation, and usage rules",
-        focus: "Zero spelling slips and clear grammatical agreement",
-      },
-      {
-        title: "Creative & Functional Writing",
-        topics:
-          "Speech/announcement points, informal/formal notes, and situational dialogues",
-        focus: "Appropriate tone, logical flow, and complete points",
-      },
+      "Reading passages and contextual comprehension questions",
+      "Grammar topics (word structure, tense/usage, and sentence framing)",
+      "Diary entry, notice/announcement points, and situational writing",
     ],
-    studyTips: [
-      "Revise grammar rules alongside examples from the textbook rather than memorizing definitions alone.",
-      "Keep a separate notebook page for common spelling errors in Malayalam.",
-      "Time your writing practice so you finish every question with 10 minutes left for review.",
-    ],
-    resources: [
-      {
-        label: "Malayalam 2 Video",
-        href: "https://youtu.be/uhztqJ6MWTU",
-        external: true,
-      },
-      {
-        label: "Class 6 Time Table",
-        href: "/class-6-christmas-timetable-26",
-      },
-    ],
+    examFocus: "Accurate grammar, spelling, and neat discourse structure.",
+    tip: "Revise grammar rules with examples and check spelling before finishing.",
   },
   {
     id: "english",
     subject: "English",
-    badge: "Core Language · Skills & Grammar",
-    overview:
-      "Class 6 English tests reading comprehension, vocabulary in context, grammar accuracy, and written discourses such as diary entries, conversations, and short paragraphs.",
+    badge: "Christmas Portion",
+    summary:
+      "Units, stories, poems, grammar, and written discourses included in the Class 6 Christmas syllabus.",
     chapters: [
-      {
-        title: "Christmas Syllabus Units & Stories",
-        topics:
-          "Plot events, speaker viewpoints, character reactions, and theme summary",
-        focus: "Inference questions and event-based short answers",
-      },
-      {
-        title: "Poems & Poetic Devices",
-        topics:
-          "Central message, imagery, rhyming/sound patterns, and personal response",
-        focus: "Explaining lines in simple, grammatically correct English",
-      },
-      {
-        title: "Grammar & Written Discourses",
-        topics:
-          "Tenses, prepositions, conjunctions, diary entry, letter, profile, and dialogue",
-        focus: "Correct tense consistency and proper discourse layout",
-      },
+      "Christmas syllabus lessons and comprehension questions",
+      "Poems, central idea, and line-based questions",
+      "Grammar (tenses, prepositions, conjunctions), diary, letter, and dialogue",
     ],
-    studyTips: [
-      "Underline new words while reading chapters and note their part of speech and meaning.",
-      "Practise writing 5–8 sentence diary entries and short paragraphs cleanly.",
-      "Check singular/plural verbs and past/present tense consistency during final revision.",
-    ],
-    resources: [
-      {
-        label: "Class 6 Question Papers",
-        href: "/class-6-previous-year-questions-26",
-      },
-      {
-        label: "Class 6 Hub",
-        href: "/class-6",
-      },
-    ],
+    examFocus: "Discourse writing, vocabulary meaning, and correct grammar.",
+    tip: "Practise writing short discourses in simple, grammatically correct sentences.",
   },
   {
     id: "hindi",
     subject: "Hindi",
-    badge: "Language · Reading & Expression",
-    overview:
-      "Hindi focuses on familiarizing students with stories, poems, script accuracy, everyday vocabulary, and simple sentence/paragraph construction for the Christmas exam.",
+    badge: "Christmas Portion",
+    summary:
+      "Lessons, poems, word meanings, and basic grammar covered up to the Christmas exam.",
     chapters: [
-      {
-        title: "Christmas Term Lessons & Stories",
-        topics:
-          "Key events, character actions, moral takeaway, and question-answer sets",
-        focus: "Simple, accurate answers in clear Hindi sentences",
-      },
-      {
-        title: "Poems & Recitation Themes",
-        topics:
-          "Core idea, nature/everyday themes, and meaning of key stanzas",
-        focus: "Summary points and word meanings",
-      },
-      {
-        title: "Vyakaran (Grammar & Vocabulary)",
-        topics:
-          "Vilom (opposites), Paryayvachi/meanings, Ling/Vachan, and sentence formation",
-        focus: "Matra (vowel sign) accuracy and neat Devanagari handwriting",
-      },
+      "Christmas exam chapters and story-based questions",
+      "Poems and main idea / meaning questions",
+      "Vyakaran: opposites (Vilom), word meanings, gender/number, and sentences",
     ],
-    studyTips: [
-      "Pay close attention to matras and halant marks so words keep their exact meaning.",
-      "Practice framing short, grammatically sound Hindi sentences from daily life.",
-      "Revise all textbook exercise questions and glossary lists chapter by chapter.",
-    ],
-    resources: [
-      {
-        label: "Hindi Video",
-        href: "https://youtu.be/leYkAEU1a8k",
-        external: true,
-      },
-      {
-        label: "Class 6 PYQs",
-        href: "/class-6-previous-year-questions-26",
-      },
-    ],
+    examFocus: "Correct matras, neat script, and direct textbook answers.",
+    tip: "Revise textbook exercises and practice Hindi spelling daily.",
   },
   {
     id: "mathematics",
     subject: "Mathematics",
-    badge: "Problem Solving · Concepts",
-    overview:
-      "Mathematics rewards regular hands-on practice. Focus on understanding why a method works, showing neat steps, and solving both direct and word-based questions.",
+    badge: "Christmas Portion",
+    summary:
+      "Core arithmetic, fractions/decimals, geometry basics, and word problems from the Christmas syllabus.",
     chapters: [
-      {
-        title: "Number Concepts, Fractions & Decimals",
-        topics:
-          "Place value, operations, equivalent fractions, decimal conversions, and comparisons",
-        focus: "Step-by-step calculation accuracy and real-life word problems",
-      },
-      {
-        title: "Basic Geometry, Angles & Shapes",
-        topics:
-          "Lines, angles, polygons, symmetry, perimeter, and basic spatial reasoning",
-        focus: "Neat figures, labels, and correct unit notation",
-      },
-      {
-        title: "Measurement, Patterns & Data Handling",
-        topics:
-          "Length, weight, capacity, time/money applications, number patterns, and simple charts",
-        focus: "Unit conversion before calculation and reading data carefully",
-      },
+      "Number concepts, fractions, decimals, and operations",
+      "Basic geometry, angles, shapes, and measurement units",
+      "Word problems, patterns, and data handling activities",
     ],
-    studyTips: [
-      "Solve textbook examples and exercise sums on paper without looking at the solution first.",
-      "Always write units (cm, m, kg, L, etc.) in final answers and intermediate steps where needed.",
-      "Re-work mistakes from earlier class tests so you do not repeat the same logic slip.",
-    ],
-    resources: [
-      {
-        label: "Maths Video",
-        href: "https://youtu.be/Y32VrYBLcdo",
-        external: true,
-      },
-      {
-        label: "Class 6 PYQs",
-        href: "/class-6-previous-year-questions-26",
-      },
-    ],
+    examFocus: "Step-by-step working, correct units, and word problems.",
+    tip: "Solve textbook sums and previous year problems step by step on paper.",
   },
   {
     id: "basic-science",
     subject: "Basic Science",
-    badge: "Observation · Inquiry & Concepts",
-    overview:
-      "Basic Science builds scientific curiosity through everyday observations, classroom experiments, classification, and cause-and-effect explanations.",
+    badge: "Christmas Portion",
+    summary:
+      "Science chapters, classroom experiments, observations, and concepts taught before the Christmas exam.",
     chapters: [
-      {
-        title: "Living World, Plants & Habitats",
-        topics:
-          "Plant parts/functions, adaptations, life processes, and interaction with surroundings",
-        focus: "Clear comparisons, examples, and reason-based answers",
-      },
-      {
-        title: "Matter, Changes & Everyday Materials",
-        topics:
-          "States/properties of materials, mixtures/separation, and physical observations",
-        focus: "Experiment observations, conclusions, and real-world applications",
-      },
-      {
-        title: "Force, Motion, Light & Energy Basics",
-        topics:
-          "Everyday pushes/pulls, light/shadows, sound/heat awareness, and safe usage",
-        focus: "Explaining 'why' and 'how' using scientific terms accurately",
-      },
+      "Living world, plants, adaptations, and everyday observations",
+      "Matter, materials, changes, and lab activity conclusions",
+      "Basic physical concepts, diagrams, and reason-based questions",
     ],
-    studyTips: [
-      "For every activity in the chapter, remember three things: Aim, Observation, and Conclusion.",
-      "Use bullet points or clear sentences when comparing two properties or phenomena.",
-      "Connect science concepts to daily surroundings so answers sound natural and clear.",
-    ],
-    resources: [
-      {
-        label: "Science Video",
-        href: "https://youtu.be/wKj81c0puww",
-        external: true,
-      },
-      {
-        label: "Class 6 PYQs",
-        href: "/class-6-previous-year-questions-26",
-      },
-    ],
+    examFocus: "Experiment observations, differences, and 'why/how' answers.",
+    tip: "Remember aim, observation, and conclusion for every textbook activity.",
   },
   {
     id: "social-science",
     subject: "Social Science",
-    badge: "History · Geography & Civics",
-    overview:
-      "Social Science helps students understand human society, historical developments, geography, and civic responsibilities through structured notes and map/visual awareness.",
+    badge: "Christmas Portion",
+    summary:
+      "History, geography, and civics chapters covered up to the Class 6 Christmas examination.",
     chapters: [
-      {
-        title: "Historical Milestones & Early Societies",
-        topics:
-          "Chronology, key developments, livelihood, culture, and sources of history",
-        focus: "Cause-and-effect points, timelines, and short structured answers",
-      },
-      {
-        title: "Earth, Landforms, Maps & Environment",
-        topics:
-          "Directions, scales/symbols, landforms, climate/weather basics, and resource care",
-        focus: "Map/diagram reading and connecting geography to human life",
-      },
-      {
-        title: "Community, Rules & Civic Life",
-        topics:
-          "Local institutions, cooperation, diversity, and responsible citizenship habits",
-        focus: "Practical examples and clear civic explanations",
-      },
+      "History chapters, timelines, and key developments",
+      "Geography topics, maps/directions, and environment",
+      "Civics concepts, community rules, and everyday examples",
     ],
-    studyTips: [
-      "Create concise bullet summaries for each sub-topic instead of reading long paragraphs repeatedly.",
-      "Practice reading maps, charts, and timelines carefully so visual questions are easy.",
-      "Link historical or geographical facts with real examples to write complete answers.",
-    ],
-    resources: [
-      {
-        label: "Class 6 Time Table",
-        href: "/class-6-christmas-timetable-26",
-      },
-      {
-        label: "Class 6 PYQs",
-        href: "/class-6-previous-year-questions-26",
-      },
-    ],
+    examFocus: "Short structured points, map/visual questions, and key terms.",
+    tip: "Make short bullet points for each topic for quick last-day revision.",
   },
   {
-    id: "it-and-activities",
-    subject: "ICT & Continuous Evaluation",
-    badge: "Practical Skills · School Activities",
-    overview:
-      "Alongside written exams, school-level practical activities, projects, and ICT skills play an important role in overall academic confidence and term performance.",
+    id: "it-activities",
+    subject: "ICT & School Activities",
+    badge: "Term Evaluation",
+    summary:
+      "Basic computer skills, school assignments, and continuous evaluation activities.",
     chapters: [
-      {
-        title: "Basic Computer & Digital Tools",
-        topics:
-          "File handling, typing/text formatting, presentation basics, and safe internet habits",
-        focus: "Practical steps and knowing tool functions",
-      },
-      {
-        title: "Assignments, Charts & Lab/Project Work",
-        topics:
-          "Neatness, accurate data, own-word explanations, and timely submission",
-        focus: "Completing internal/activity tasks ahead of the exam rush",
-      },
+      "Basic digital tools, file handling, and safe computer habits",
+      "Classroom activities, charts, and practical tasks",
     ],
-    studyTips: [
-      "Finish pending school practicals or project write-ups early so Christmas exam days stay free.",
-      "Keep notes organized by subject folder or notebook section for stress-free revision.",
-    ],
-    resources: [
-      {
-        label: "Class 6 Hub",
-        href: "/class-6",
-      },
-      {
-        label: "All Classes",
-        href: "/class-6-portions-26#other-classes",
-      },
-    ],
-  },
-];
-
-const examPreparationPlan = [
-  {
-    phase: "Phase 1: Syllabus & Portion Mapping",
-    timeline: "2–3 Weeks Before Exam",
-    action:
-      "List every chapter included up to the Christmas term with your teacher's confirmation. Mark chapters you know well versus chapters needing extra practice.",
-  },
-  {
-    phase: "Phase 2: Concept Clarity & Notes",
-    timeline: "Up to 1 Week Before Exam",
-    action:
-      "Go through textbook lessons, definitions, formulas, and activities. Write short summary points and practice numerical/language exercises daily.",
-  },
-  {
-    phase: "Phase 3: PYQs & Answer Key Review",
-    timeline: "Last 4–5 Days",
-    action:
-      "Solve previous year Christmas exam papers and watch answer key discussions to understand question phrasing, mark distribution, and time management.",
-  },
-  {
-    phase: "Phase 4: Light Revision & Rest",
-    timeline: "Night Before & Exam Morning",
-    action:
-      "Revise short notes, formulas, and key points only. Avoid starting brand-new tough topics late at night and get proper sleep before the exam.",
+    examFocus: "Practical steps, neat presentation, and timely completion.",
+    tip: "Complete pending school activity work early so exam days stay focused.",
   },
 ];
 
@@ -431,25 +247,6 @@ function getYouTubeId(url: string) {
 
   return match ? match[1] : "";
 }
-
-const faqs = [
-  {
-    q: "How can I confirm exact chapter numbers for my school's Class 6 Christmas Exam 2026?",
-    a: "Check your subject teacher's portion circular and classroom teaching progress, as exact lesson coverage up to the Christmas term can vary slightly by school schedule.",
-  },
-  {
-    q: "Why should I practice Class 6 previous year Christmas question papers?",
-    a: "Previous year papers show recurring question formats, difficulty level, and how much detail is expected in short and long answers within the exam duration.",
-  },
-  {
-    q: "How should I split study time between Maths, Science, and Languages?",
-    a: "Dedicate daily practice to Mathematics and problem-solving subjects while alternating language reading/writing and Social Science/Basic Science revision so no subject is neglected.",
-  },
-  {
-    q: "Where can I find the exam schedule and other class materials on Exam Focus Plus?",
-    a: "Use the Class 6 Time Table and Class 6 Previous Year Question Papers links on this page, or browse Class 5 through Plus Two from the class directory below.",
-  },
-];
 
 const classes = [
   {
@@ -497,266 +294,204 @@ const classes = [
 export default function Class6PortionsPage() {
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-8 text-slate-800">
-      <div className="mx-auto max-w-6xl space-y-6">
-        <section className="rounded-2xl bg-gradient-to-r from-blue-700 via-blue-800 to-indigo-800 p-6 text-white shadow-lg sm:p-10">
-          <p className="mb-3 inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-blue-100">
-            Exam Focus Plus · Kerala Syllabus Study Portal
+      <div className="mx-auto max-w-5xl space-y-6">
+        {/* Top Banner */}
+        <section className="rounded-2xl bg-gradient-to-r from-blue-700 to-indigo-700 p-6 text-white shadow-lg sm:p-10">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-blue-100">
+            Exam Focus Plus
           </p>
 
-          <h1 className="text-2xl font-bold leading-tight sm:text-4xl">
+          <h1 className="text-2xl font-bold leading-tight sm:text-3xl">
             Class 6 Christmas Exam Portions 2026
           </h1>
 
           <p className="mt-4 text-sm leading-7 text-blue-50 sm:text-base">
-            Prepare for the Class 6 Christmas Examination 2026 with a clear
-            subject-wise portion breakdown, chapter focus areas, study
-            strategy, exam timetable, previous year question papers, and
-            answer key video discussions on Exam Focus Plus.
+            Check Class 6 Christmas Exam Portions 2026, subject-wise topics,
+            Class 5 and Class 6 Christmas exam links, Onam exam resources,
+            previous year question papers, and YouTube answer key discussions
+            on Exam Focus Plus.
           </p>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a
-              href="#subject-portions"
-              className="inline-flex items-center justify-center rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-blue-800 transition hover:bg-blue-50"
-            >
-              Browse Portions ↓
-            </a>
-            <Link
-              href="/class-6-christmas-timetable-26"
-              className="inline-flex items-center justify-center rounded-lg border border-white/30 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20"
-            >
-              Exam Time Table
-            </Link>
-            <Link
-              href="/class-6-previous-year-questions-26"
-              className="inline-flex items-center justify-center rounded-lg border border-white/30 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/20"
-            >
-              Previous Year Questions
-            </Link>
-          </div>
         </section>
 
-        <section
-          aria-label="Quick subject jump links"
-          className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
-        >
-          <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500">
-            Quick Jump by Subject
+        {/* 2-Column Subject-Wise Portions Grid */}
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <h2 className="text-xl font-bold text-slate-800">
+            Class 6 Christmas Exam Subject-Wise Portions 2026
           </h2>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {subjectPortions.map((item) => (
-              <a
-                key={item.id}
-                href={`#${item.id}`}
-                className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-blue-400 hover:bg-blue-50 hover:text-blue-700 sm:text-sm"
-              >
-                {item.subject}
-              </a>
-            ))}
-          </div>
-        </section>
-
-        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
-            Class 6 Christmas Exam 2026 Overview &amp; Portion Guide
-          </h2>
-          <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
-            The Christmas Examination (Second Term / Mid-Year Evaluation) checks
-            how well Class 6 students have understood concepts covered from the
-            beginning of the academic year through the term syllabus. Rather than
-            memorizing lines at the last minute, students who review textbook
-            activities, practise writing answers clearly, and solve past papers
-            perform with much greater confidence.
-          </p>
-          <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
-            Use the subject-wise cards below to map out key topics, high-value
-            question types, and practical revision habits for each subject.
-            Always cross-check exact chapter numbers with your school teacher&apos;s
-            portion list.
-          </p>
-        </section>
-
-        <section
-          id="subject-portions"
-          className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8"
-        >
-          <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-wider text-blue-600">
-                Syllabus &amp; Chapter Focus
-              </p>
-              <h2 className="mt-1 text-xl font-bold text-slate-900 sm:text-2xl">
-                Subject-Wise Christmas Exam Portions 2026
-              </h2>
-            </div>
-            <span className="text-xs font-medium text-slate-500">
-              2-Column Grid Layout
-            </span>
-          </div>
 
           <p className="mt-2 text-sm leading-6 text-slate-600">
-            Each subject card highlights core syllabus areas, what examiners
-            look for, quick study tips, and direct links to helpful videos or
-            question papers.
+            Subject-wise chapters, exam focus areas, and quick revision tips
+            for Kerala syllabus Class 6 students. Confirm exact chapter numbers
+            with your school portion list.
           </p>
 
-          <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
+          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
             {subjectPortions.map((item) => (
-              <article
+              <div
                 key={item.id}
                 id={item.id}
-                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:border-blue-300 hover:bg-white hover:shadow-sm"
+                className="flex flex-col justify-between rounded-xl border border-slate-200 bg-slate-50 p-4"
               >
                 <div>
-                  <div className="flex flex-wrap items-start justify-between gap-2">
-                    <h3 className="text-lg font-bold text-slate-900">
+                  <div className="flex items-center justify-between gap-2">
+                    <h3 className="text-base font-bold text-slate-900">
                       {item.subject}
                     </h3>
-                    <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-800">
+                    <span className="rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-semibold text-blue-700">
                       {item.badge}
                     </span>
                   </div>
 
-                  <p className="mt-3 text-xs leading-6 text-slate-600 sm:text-sm">
-                    {item.overview}
+                  <p className="mt-2 text-xs leading-5 text-slate-600 sm:text-sm">
+                    {item.summary}
                   </p>
 
-                  <div className="mt-4 space-y-3">
+                  <ul className="mt-3 list-disc space-y-1 pl-4 text-xs leading-5 text-slate-700">
                     {item.chapters.map((ch) => (
-                      <div
-                        key={ch.title}
-                        className="rounded-xl border border-slate-200/80 bg-white p-3.5"
-                      >
-                        <h4 className="text-sm font-bold text-slate-800">
-                          {ch.title}
-                        </h4>
-                        <p className="mt-1 text-xs leading-5 text-slate-600">
-                          <strong className="font-semibold text-slate-700">
-                            Key Topics:
-                          </strong>{" "}
-                          {ch.topics}
-                        </p>
-                        <p className="mt-1 text-xs leading-5 text-blue-700">
-                          <strong className="font-semibold">Exam Focus:</strong>{" "}
-                          {ch.focus}
-                        </p>
-                      </div>
+                      <li key={ch}>{ch}</li>
                     ))}
-                  </div>
+                  </ul>
 
-                  <div className="mt-4 rounded-xl border border-amber-200/70 bg-amber-50/80 p-3.5">
-                    <h4 className="text-xs font-bold uppercase tracking-wide text-amber-900">
-                      Smart Preparation Tips
-                    </h4>
-                    <ul className="mt-2 list-disc space-y-1.5 pl-4 text-xs leading-5 text-slate-700">
-                      {item.studyTips.map((tip) => (
-                        <li key={tip}>{tip}</li>
-                      ))}
-                    </ul>
-                  </div>
+                  <p className="mt-3 text-xs leading-5 text-blue-700">
+                    <strong>Focus:</strong> {item.examFocus}
+                  </p>
                 </div>
 
-                <div className="mt-4 flex flex-wrap gap-2 border-t border-slate-200 pt-3.5">
-                  {item.resources.map((res) =>
-                    res.external ? (
-                      <a
-                        key={res.label}
-                        href={res.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-blue-700"
-                      >
-                        {res.label} ↗
-                      </a>
-                    ) : (
-                      <Link
-                        key={res.label}
-                        href={res.href}
-                        className="inline-flex items-center rounded-lg border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-700 transition hover:bg-blue-100"
-                      >
-                        {res.label} →
-                      </Link>
-                    )
-                  )}
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
-            Step-by-Step Christmas Exam Preparation Plan
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-slate-600">
-            Break your revision into four simple stages so you stay calm and
-            cover every portion without rushing.
-          </p>
-
-          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
-            {examPreparationPlan.map((step) => (
-              <div
-                key={step.phase}
-                className="rounded-xl border border-slate-200 bg-slate-50 p-4"
-              >
-                <div className="flex items-center justify-between gap-2">
-                  <h3 className="text-sm font-bold text-slate-900 sm:text-base">
-                    {step.phase}
-                  </h3>
-                  <span className="rounded-md bg-indigo-100 px-2.5 py-0.5 text-xs font-semibold text-indigo-800">
-                    {step.timeline}
-                  </span>
-                </div>
-                <p className="mt-2.5 text-xs leading-6 text-slate-600 sm:text-sm">
-                  {step.action}
+                <p className="mt-3 rounded-lg border border-slate-200 bg-white p-2.5 text-xs leading-5 text-slate-600">
+                  <strong className="text-slate-800">Tip:</strong> {item.tip}
                 </p>
               </div>
             ))}
           </div>
         </section>
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-          <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div className="mb-2 text-2xl">📅</div>
+        {/* Useful Links: Class 5 & Class 6 Christmas Links (3 each) */}
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <h2 className="text-xl font-bold text-slate-800">
+            Class 5 &amp; Class 6 Christmas Exam Links
+          </h2>
 
-            <h2 className="text-xl font-bold text-slate-800">
-              Class 6 Christmas Exam Time Table 2026
-            </h2>
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Quick links for Class 5 and Class 6 Christmas exam portions, time
+            table, and previous year question papers.
+          </p>
 
-            <p className="mt-2 text-sm leading-7 text-slate-600">
-              Check the examination dates and session timings to plan your
-              subject-wise revision schedule and avoid last-minute confusion.
-            </p>
+          <div className="mt-5 grid grid-cols-1 gap-6 md:grid-cols-2">
+            {/* Class 5 Christmas 3 Links */}
+            <div className="space-y-3">
+              <h3 className="text-base font-bold text-blue-800">
+                Class 5 Christmas Exam Resources
+              </h3>
+              {class5ChristmasLinks.map((link) => (
+                <Link
+                  key={link.title}
+                  href={link.href}
+                  className="block rounded-xl border border-slate-200 bg-slate-50 p-3.5 transition hover:border-blue-400 hover:bg-blue-50"
+                >
+                  <span className="text-[11px] font-semibold uppercase tracking-wide text-blue-600">
+                    {link.tag}
+                  </span>
+                  <h4 className="mt-0.5 text-sm font-bold text-slate-900">
+                    {link.title}
+                  </h4>
+                  <p className="mt-1 text-xs leading-5 text-slate-600">
+                    {link.subtitle}
+                  </p>
+                  <span className="mt-1.5 inline-block text-xs font-semibold text-blue-700">
+                    Open Link →
+                  </span>
+                </Link>
+              ))}
+            </div>
 
-            <Link
-              href="/class-6-christmas-timetable-26"
-              className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
-            >
-              View Class 6 Time Table
-            </Link>
-          </section>
+            {/* Class 6 Christmas 3 Links */}
+            <div className="space-y-3">
+              <h3 className="text-base font-bold text-blue-800">
+                Class 6 Christmas Exam Resources
+              </h3>
+              {class6ChristmasLinks.map((link) => (
+                <Link
+                  key={link.title}
+                  href={link.href}
+                  className="block rounded-xl border border-slate-200 bg-slate-50 p-3.5 transition hover:border-blue-400 hover:bg-blue-50"
+                >
+                  <span className="text-[11px] font-semibold uppercase tracking-wide text-blue-600">
+                    {link.tag}
+                  </span>
+                  <h4 className="mt-0.5 text-sm font-bold text-slate-900">
+                    {link.title}
+                  </h4>
+                  <p className="mt-1 text-xs leading-5 text-slate-600">
+                    {link.subtitle}
+                  </p>
+                  <span className="mt-1.5 inline-block text-xs font-semibold text-blue-700">
+                    Open Link →
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
 
-          <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div className="mb-2 text-2xl">📝</div>
+        {/* Onam Exam & YouTube Links (2-Column Grid) */}
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <h2 className="text-xl font-bold text-slate-800">
+            Onam Exam &amp; YouTube Resources
+          </h2>
 
-            <h2 className="text-xl font-bold text-slate-800">
-              Class 6 Previous Year Question Papers
-            </h2>
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Access Class 6 Onam exam portions, Onam question papers, and Exam
+            Focus Plus YouTube classes.
+          </p>
 
-            <p className="mt-2 text-sm leading-7 text-slate-600">
-              Practise previous year Christmas exam papers to understand
-              question patterns, mark weightage, and answer presentation.
-            </p>
+          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {onamAndYoutubeLinks.map((item) =>
+              item.external ? (
+                <a
+                  key={item.title}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-xl border border-red-100 bg-red-50/40 p-4 transition hover:border-red-300 hover:bg-red-50"
+                >
+                  <span className="text-[11px] font-semibold uppercase tracking-wide text-red-600">
+                    {item.tag}
+                  </span>
+                  <h3 className="mt-0.5 text-sm font-bold text-slate-900 sm:text-base">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1 text-xs leading-5 text-slate-600">
+                    {item.subtitle}
+                  </p>
+                  <span className="mt-2 inline-block text-xs font-semibold text-red-600">
+                    Visit Channel ↗️
+                  </span>
+                </a>
+              ) : (
+                <Link
+                  key={item.title}
+                  href={item.href}
+                  className="block rounded-xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-400 hover:bg-blue-50"
+                >
+                  <span className="text-[11px] font-semibold uppercase tracking-wide text-blue-600">
+                    {item.tag}
+                  </span>
+                  <h3 className="mt-0.5 text-sm font-bold text-slate-900 sm:text-base">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1 text-xs leading-5 text-slate-600">
+                    {item.subtitle}
+                  </p>
+                  <span className="mt-2 inline-block text-xs font-semibold text-blue-700">
+                    Explore →
+                  </span>
+                </Link>
+              )
+            )}
+          </div>
+        </section>
 
-            <Link
-              href="/class-6-previous-year-questions-26"
-              className="mt-4 inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
-            >
-              View Class 6 Question Papers
-            </Link>
-          </section>
-        </div>
-
+        {/* YouTube Answer Key Videos */}
         <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-2 text-2xl">🎥</div>
 
@@ -766,7 +501,7 @@ export default function Class6PortionsPage() {
 
           <p className="mt-2 text-sm leading-6 text-slate-600">
             Watch subject-wise answer key discussions for the Class 6 Christmas
-            Examination 2025 to see how questions are approached and answered.
+            Examination 2025.
           </p>
 
           <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -820,32 +555,7 @@ export default function Class6PortionsPage() {
           </div>
         </section>
 
-        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
-            Frequently Asked Questions (FAQs)
-          </h2>
-          <div className="mt-5 space-y-3">
-            {faqs.map((faq) => (
-              <details
-                key={faq.q}
-                className="group rounded-xl border border-slate-200 bg-slate-50 p-4 open:bg-white"
-              >
-                <summary className="cursor-pointer list-none text-sm font-bold text-slate-900 sm:text-base">
-                  <div className="flex items-center justify-between gap-3">
-                    <span>{faq.q}</span>
-                    <span className="text-blue-600 transition group-open:rotate-45">
-                      +
-                    </span>
-                  </div>
-                </summary>
-                <p className="mt-2.5 text-xs leading-6 text-slate-600 sm:text-sm">
-                  {faq.a}
-                </p>
-              </details>
-            ))}
-          </div>
-        </section>
-
+        {/* Subscribe Box */}
         <section className="rounded-2xl border border-red-100 bg-white p-5 text-center shadow-sm sm:p-6">
           <h2 className="text-xl font-bold text-slate-800">
             Subscribe to Exam Focus Plus
@@ -866,10 +576,8 @@ export default function Class6PortionsPage() {
           </a>
         </section>
 
-        <section
-          id="other-classes"
-          className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
-        >
+        {/* Other Classes */}
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
           <h2 className="text-xl font-bold text-slate-800">
             Explore Resources for Other Classes
           </h2>
