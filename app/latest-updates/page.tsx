@@ -231,6 +231,17 @@ export default function LatestUpdatesPage() {
   return (
     <main className="min-h-screen bg-slate-50 px-3 py-6 text-slate-900 dark:bg-gray-950 dark:text-gray-100 sm:px-6 lg:px-8">
       <style>{`
+        @keyframes headingBlink {
+          0%, 100% {
+            opacity: 1;
+            text-shadow: 0 0 0 rgba(37, 99, 235, 0);
+          }
+          50% {
+            opacity: 0.45;
+            text-shadow: 0 0 14px rgba(37, 99, 235, 0.35);
+          }
+        }
+
         @keyframes blueBlinkBadge {
           0%, 100% {
             opacity: 1;
@@ -284,6 +295,10 @@ export default function LatestUpdatesPage() {
           50% { opacity: 0.15; }
         }
 
+        .blink-heading {
+          animation: headingBlink 1.3s ease-in-out infinite;
+        }
+
         .blink-blue-badge {
           animation: blueBlinkBadge 1.1s ease-in-out infinite;
         }
@@ -305,6 +320,7 @@ export default function LatestUpdatesPage() {
         }
 
         @media (prefers-reduced-motion: reduce) {
+          .blink-heading,
           .blink-blue-badge,
           .blink-green-badge,
           .blink-blue-card,
@@ -343,7 +359,7 @@ export default function LatestUpdatesPage() {
                 Exam Focus Plus
               </p>
 
-              <h1 className="text-2xl font-extrabold sm:text-4xl">
+              <h1 className="blink-heading text-2xl font-extrabold sm:text-4xl">
                 Latest Updates
               </h1>
 
@@ -355,20 +371,20 @@ export default function LatestUpdatesPage() {
               </p>
             </header>
 
-            {/* Latest Educational Updates with Clear Blue & Green Blinking Effects */}
+            {/* Latest Educational Updates with Blinking Headings & Cards */}
             <section>
               <div className="mb-5">
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <h2 className="text-xl font-extrabold sm:text-2xl">
+                  <h2 className="blink-heading text-xl font-extrabold sm:text-2xl">
                     Latest Educational Updates
                   </h2>
                   <span className="blink-blue-badge inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-3 py-1 text-xs font-extrabold tracking-wide text-white">
                     <span className="blink-dot h-2 w-2 rounded-full bg-white" />
-                    LIVE BLUE UPDATE
+                    EXAM UPDATES
                   </span>
                   <span className="blink-green-badge inline-flex items-center gap-1.5 rounded-full bg-emerald-600 px-3 py-1 text-xs font-extrabold tracking-wide text-white">
                     <span className="blink-dot h-2 w-2 rounded-full bg-white" />
-                    NEW GREEN UPDATE
+                    NEW LESSONS
                   </span>
                 </div>
 
@@ -384,7 +400,7 @@ export default function LatestUpdatesPage() {
                     <span className="text-3xl">🎄</span>
                     <span className="blink-blue-badge inline-flex items-center gap-1.5 rounded-full bg-blue-600 px-3 py-1 text-xs font-extrabold text-white">
                       <span className="blink-dot h-2 w-2 rounded-full bg-white" />
-                      LATEST · BLUE
+                      CHRISTMAS 2026
                     </span>
                   </div>
 
@@ -392,7 +408,7 @@ export default function LatestUpdatesPage() {
                     Examination Update
                   </p>
 
-                  <h3 className="mt-1.5 text-lg font-extrabold text-slate-900 dark:text-white sm:text-xl">
+                  <h3 className="blink-heading mt-1.5 text-lg font-extrabold text-slate-900 dark:text-white sm:text-xl">
                     Kerala Christmas Exam 2026
                   </h3>
 
@@ -416,7 +432,7 @@ export default function LatestUpdatesPage() {
                     <span className="text-3xl">🎬</span>
                     <span className="blink-green-badge inline-flex items-center gap-1.5 rounded-full bg-emerald-600 px-3 py-1 text-xs font-extrabold text-white">
                       <span className="blink-dot h-2 w-2 rounded-full bg-white" />
-                      UPDATED · GREEN
+                      NEW CLASSES
                     </span>
                   </div>
 
@@ -424,7 +440,7 @@ export default function LatestUpdatesPage() {
                     Video Learning
                   </p>
 
-                  <h3 className="mt-1.5 text-lg font-extrabold text-slate-900 dark:text-white sm:text-xl">
+                  <h3 className="blink-heading mt-1.5 text-lg font-extrabold text-slate-900 dark:text-white sm:text-xl">
                     New Video Classes
                   </h3>
 
@@ -452,7 +468,7 @@ export default function LatestUpdatesPage() {
                   Class-wise Study Materials
                 </p>
 
-                <h2 className="mt-1.5 text-xl font-extrabold sm:text-2xl">
+                <h2 className="blink-heading mt-1.5 text-xl font-extrabold sm:text-2xl">
                   Christmas Exam 2026 Resources
                 </h2>
 
@@ -474,7 +490,7 @@ export default function LatestUpdatesPage() {
                       {item.icon}
                     </div>
 
-                    <h3 className="mt-3.5 text-lg font-extrabold text-slate-900 dark:text-white">
+                    <h3 className="blink-heading mt-3.5 text-lg font-extrabold text-slate-900 dark:text-white">
                       {item.title}
                     </h3>
 
@@ -495,7 +511,7 @@ export default function LatestUpdatesPage() {
 
             {/* Class 5 & Class 6 Christmas Links (3 Links Each) */}
             <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
-              <h2 className="text-xl font-bold text-gray-900 dark:text-white">
+              <h2 className="blink-heading text-xl font-bold text-gray-900 dark:text-white">
                 Class 5 &amp; Class 6 Christmas Exam Links
               </h2>
               <p className="mt-1.5 text-xs leading-6 text-gray-600 dark:text-gray-400 sm:text-sm">
@@ -554,7 +570,7 @@ export default function LatestUpdatesPage() {
 
             {/* Onam Exam & YouTube Links */}
             <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
-              <h2 className="text-xl font-bold text-gray-900 dark:text-white">
+              <h2 className="blink-heading text-xl font-bold text-gray-900 dark:text-white">
                 Onam Exam &amp; YouTube Links
               </h2>
               <p className="mt-1.5 text-xs leading-6 text-gray-600 dark:text-gray-400 sm:text-sm">
@@ -613,7 +629,7 @@ export default function LatestUpdatesPage() {
             <section className="rounded-3xl bg-slate-900 px-6 py-8 text-center text-white dark:bg-gray-800 sm:px-8">
               <div className="text-4xl">▶️</div>
 
-              <h2 className="mt-3 text-xl font-extrabold sm:text-2xl">
+              <h2 className="blink-heading mt-3 text-xl font-extrabold sm:text-2xl">
                 Learn with Exam Focus Plus
               </h2>
 
@@ -656,7 +672,7 @@ export default function LatestUpdatesPage() {
           {/* Right Sidebar Column (1/3 Width): YouTube Card + Separate Box Per Class with 3 Links Each */}
           <aside className="space-y-4 lg:col-span-1">
             <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-gray-800 dark:bg-gray-900">
-              <h2 className="text-lg font-bold text-gray-900 dark:text-white">
+              <h2 className="blink-heading text-lg font-bold text-gray-900 dark:text-white">
                 Exam Focus Plus YouTube Channel
               </h2>
               <p className="mt-2 text-xs leading-6 text-gray-600 dark:text-gray-400">
@@ -679,7 +695,7 @@ export default function LatestUpdatesPage() {
                 key={cls.className}
                 className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900"
               >
-                <h2 className="text-sm font-bold text-gray-900 dark:text-white">
+                <h2 className="blink-heading text-sm font-bold text-gray-900 dark:text-white">
                   {cls.className} Resources
                 </h2>
                 <div className="mt-2.5 flex flex-col gap-1.5 text-xs">
@@ -687,19 +703,19 @@ export default function LatestUpdatesPage() {
                     href={cls.portionsHref}
                     className="rounded-lg border border-gray-100 bg-gray-50 px-3 py-2 font-medium text-blue-700 transition hover:border-blue-300 hover:bg-blue-50 dark:border-gray-700 dark:bg-gray-800 dark:text-blue-400"
                   >
-                    1. {cls.className} Portions →
+1. {cls.className} Portions →
                   </Link>
                   <Link
                     href={cls.timetableHref}
                     className="rounded-lg border border-gray-100 bg-gray-50 px-3 py-2 font-medium text-blue-700 transition hover:border-blue-300 hover:bg-blue-50 dark:border-gray-700 dark:bg-gray-800 dark:text-blue-400"
                   >
-                    2. {cls.className} Time Table →
+2. {cls.className} Time Table →
                   </Link>
                   <Link
                     href={cls.questionsHref}
                     className="rounded-lg border border-gray-100 bg-gray-50 px-3 py-2 font-medium text-blue-700 transition hover:border-blue-300 hover:bg-blue-50 dark:border-gray-700 dark:bg-gray-800 dark:text-blue-400"
                   >
-                    3. {cls.className} Question Papers →
+3. {cls.className} Question Papers →
                   </Link>
                 </div>
               </section>
