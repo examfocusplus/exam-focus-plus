@@ -108,7 +108,7 @@ const quickResources = [
   {
     title: "Christmas Exam 2026",
     subtitle: "Class 5 to 12 Second Term Question Papers & Keys",
-    href: "/christmas-exam",
+    href: "/christmas-exam-2026",
     icon: "📝",
     color: "from-green-600 to-emerald-400",
   },
