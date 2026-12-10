@@ -410,7 +410,7 @@ export default function SSLCPreviousYearQuestionsPage() {
                 </li>
                 <li>
                   <Link
-                    href="/plus-one-christmas-timetable-26"
+                    href="/plus-one-christmas-timetable-2026"
                     className="block rounded-lg bg-gray-50 px-3 py-2 hover:bg-blue-50 hover:underline"
                   >
                     → Plus One Christmas Time Table 2026

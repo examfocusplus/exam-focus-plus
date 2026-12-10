@@ -233,13 +233,13 @@ const classesWithThreeLinks: ClassResourceGroup[] = [
   {
     className: "Plus One",
     portionsHref: "/plus-one-portions-26",
-    timetableHref: "/plus-one-christmas-timetable-26",
+    timetableHref: "/plus-one-christmas-timetable-2026",
     questionsHref: "/plus-one-previous-year-questions-26",
   },
   {
     className: "Plus Two",
     portionsHref: "/plus-two-portions-26",
-    timetableHref: "/plus-two-christmas-timetable-26",
+    timetableHref: "/plus-two-science-christmas-timetable-2026",
     questionsHref: "/plus-two-previous-year-questions-26",
   },
 ];
