@@ -192,21 +192,39 @@ const class6ChristmasLinks: UsefulLinkItem[] = [
 
 const onamAndYoutubeLinks: UsefulLinkItem[] = [
   {
-    title: "Class 6 Onam Exam Portions & Notes",
-    subtitle: "First term / Onam exam portions and revision notes for Class 6.",
-    href: "/class-6-onam-portions",
+    title: "Class 5 Onam Exam 2026",
+    subtitle: "Class 5 Onam exam study resources.",
+    href: "/onam-exam/class-5",
     tag: "Onam Exam",
   },
   {
-    title: "Class 6 Onam Exam Question Papers",
-    subtitle: "Previous year Onam examination question papers for practice.",
-    href: "/class-6-onam-question-papers",
+    title: "Class 6 Onam Exam 2026",
+    subtitle: "Class 6 Onam exam study resources.",
+    href: "/onam-exam/class-6",
     tag: "Onam Exam",
   },
   {
-    title: "Onam Exam Resources Hub (All Classes)",
-    subtitle: "Browse Onam exam portions, question papers and answer keys.",
-    href: "/onam-exam",
+    title: "Class 7 Onam Exam 2026",
+    subtitle: "Class 7 Onam exam study resources.",
+    href: "/onam-exam/class-7",
+    tag: "Onam Exam",
+  },
+  {
+    title: "Class 8 Onam Exam 2026",
+    subtitle: "Class 8 Onam exam study resources.",
+    href: "/onam-exam/class-8",
+    tag: "Onam Exam",
+  },
+  {
+    title: "Class 9 Onam Exam 2026",
+    subtitle: "Class 9 Onam exam study resources.",
+    href: "/onam-exam/class-9",
+    tag: "Onam Exam",
+  },
+  {
+    title: "SSLC Onam Exam 2026",
+    subtitle: "Class 10 (SSLC) Onam exam study resources.",
+    href: "/onam-exam/class-10",
     tag: "Onam Exam",
   },
   {
