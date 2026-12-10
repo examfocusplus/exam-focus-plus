@@ -55,8 +55,7 @@ const searchItems = [
   { title: "Plus One Christmas Portions", href: "/plus-one-portions-26", keywords: "plus one class 11 portions syllabus pdf" },
   { title: "Plus One Previous Year Question Papers", href: "/plus-one-previous-year-questions-26", keywords: "plus one class 11 question paper previous year questions pdf" },
   { title: "Plus One Improvement Exam", href: "/plus-one-improvement-26", keywords: "plus one improvement exam supplementary" },
-  { title: "Plus One Onam Exam", href: "/onam-exam/plus-one", keywords: "plus one onam exam class 11" },
-
+  
   { title: "Plus Two Main Page", href: "/plus-two", keywords: "plus two plustwo class 12 higher secondary" },
   { title: "Plus Two Christmas Time Table", href: "/plus-two-science-christmas-timetable-2026", keywords: "plus two class 12 timetable exam date schedule christmas" },
   { title: "Plus Two Christmas Portions", href: "/plus-two-portions-26", keywords: "plus two class 12 portions syllabus pdf weightage" },
