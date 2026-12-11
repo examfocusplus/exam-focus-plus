@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "Plus One Christmas Exam 2026 | Time Table | Question Paper | Exam Focus Plus",
   description:
-    "Find Kerala Plus One Christmas Exam 2026 question papers, examination timetable, subject-wise portions, Onam Exam resources and Plus One Improvement Exam materials.",
+    "Find Kerala Plus One Christmas Exam 2026 question papers, examination timetable, subject-wise portions and Plus One Improvement Exam materials.",
   keywords: [
     "Plus One Christmas Exam 2026",
     "Plus One Christmas Exam Question Paper 2026",
@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     "Plus One Christmas Exam Timetable 2026",
     "Plus One Christmas Exam Portions",
     "Plus One Previous Year Question Papers",
-    "Plus One Onam Exam",
     "Plus One Improvement Exam 2026",
     "Exam Focus Plus",
   ],
@@ -25,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Plus One Exam Resources | Exam Focus Plus",
     description:
-      "Plus One Christmas Exam, Onam Exam and Improvement Exam study resources for Kerala Higher Secondary students.",
+      "Plus One Christmas Exam and Improvement Exam study resources for Kerala Higher Secondary students.",
     url: "https://examfocusplus.in/plus-one",
     siteName: "Exam Focus Plus",
     type: "website",
@@ -71,10 +70,9 @@ export default function PlusOnePage() {
               <p className="mt-3 text-sm leading-6 text-gray-600">
                 Welcome to the Plus One study resource section of Exam Focus
                 Plus. Kerala Higher Secondary students can access Christmas
-                Exam, Onam Exam and Improvement Exam materials here. Find
-                examination timetables, subject-wise portions, question papers
-                and useful preparation resources organised into separate
-                sections.
+                Exam and Improvement Exam materials here. Find examination
+                timetables, subject-wise portions, question papers and useful
+                preparation resources organised into separate sections.
               </p>
             </section>
 
@@ -125,42 +123,6 @@ export default function PlusOnePage() {
                       📝 Previous Year Papers
                     </Link>
                   </div>
-                </div>
-              </div>
-            </section>
-
-            {/* Onam Exam Card */}
-            <section className="overflow-hidden rounded-2xl border border-amber-200 bg-white shadow-sm">
-              <div className="grid sm:grid-cols-[170px_1fr]">
-                <div className="flex min-h-32 items-center justify-center bg-gradient-to-br from-amber-700 via-amber-600 to-orange-500 p-4 text-center text-white">
-                  <div>
-                    <div className="text-4xl">🌿</div>
-                    <p className="mt-2 text-base font-extrabold">PLUS ONE</p>
-                    <p className="text-xs font-semibold text-amber-100">
-                      ONAM EXAM
-                    </p>
-                  </div>
-                </div>
-
-                <div className="p-4 sm:p-5">
-                  <h2 className="text-lg font-bold text-gray-900">
-                    Plus One Onam Exam
-                  </h2>
-
-                  <p className="mt-1 text-sm leading-6 text-gray-600">
-                    Access Plus One Onam examination study materials and
-                    available resources for Kerala Higher Secondary students.
-                    Explore subject-related question papers and preparation
-                    materials to revise important topics before the
-                    examination.
-                  </p>
-
-                  <Link
-                    href="/onam-exam/plus-one"
-                    className="mt-3 inline-flex rounded-lg bg-amber-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-800"
-                  >
-                    View Onam Exam Resources →
-                  </Link>
                 </div>
               </div>
             </section>
@@ -224,7 +186,7 @@ export default function PlusOnePage() {
                   final board year.
                 </li>
                 <li>
-                  If any subject feels tough early on, use Onam, Christmas, and
+                  If any subject feels tough early on, use Christmas and
                   Improvement exam practice to fix gaps step by step.
                 </li>
               </ul>
@@ -342,9 +304,8 @@ export default function PlusOnePage() {
                     Which Plus One exam sections are available here?
                   </h3>
                   <p className="mt-0.5">
-                    You can access Plus One Christmas Exam 2026, Onam Exam
-                    resources, and Improvement Exam 2026 materials from this
-                    page.
+                    You can access Plus One Christmas Exam 2026 and Improvement
+                    Exam 2026 materials from this page.
                   </p>
                 </div>
                 <div>
