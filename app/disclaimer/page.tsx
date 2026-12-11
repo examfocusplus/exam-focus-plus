@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Disclaimer | Exam Focus Plus",
   description:
-    "Read the disclaimer of Exam Focus Plus regarding educational information, examination updates, study materials, Onam and Christmas links, and website content.",
+    "Read the disclaimer of Exam Focus Plus regarding educational information, examination updates, study materials, Christmas links, and website content.",
   alternates: {
     canonical: "https://examfocusplus.in/disclaimer",
   },
@@ -72,34 +72,6 @@ const class6ChristmasLinks: UsefulLinkItem[] = [
     subtitle: "Practise Class 6 Christmas exam previous year question papers.",
     href: "/class-6-previous-year-questions-26",
     tag: "Class 6 · Christmas",
-  },
-];
-
-const onamAndYoutubeLinks: UsefulLinkItem[] = [
-  {
-    title: "Class 6 Onam Exam Portions & Notes",
-    subtitle: "First term / Onam exam portions and revision notes for Class 6.",
-    href: "/class-6-onam-portions",
-    tag: "Onam Exam",
-  },
-  {
-    title: "Class 6 Onam Exam Question Papers",
-    subtitle: "Previous year Onam examination question papers for practice.",
-    href: "/class-6-onam-question-papers",
-    tag: "Onam Exam",
-  },
-  {
-    title: "Onam Exam Resources Hub (All Classes)",
-    subtitle: "Browse Onam exam portions, question papers and answer keys.",
-    href: "/onam-exam",
-    tag: "Onam Exam",
-  },
-  {
-    title: "Exam Focus Plus YouTube Channel",
-    subtitle: "Watch answer key discussions, lessons and exam updates on YouTube.",
-    href: "https://www.youtube.com/@examfocusplus-hg7hb",
-    tag: "YouTube",
-    external: true,
   },
 ];
 
@@ -325,63 +297,6 @@ export default function DisclaimerPage() {
                     </Link>
                   ))}
                 </div>
-              </div>
-            </section>
-
-            {/* Onam Exam & YouTube Links */}
-            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
-              <h2 className="text-xl font-bold text-slate-900">
-                Onam Exam &amp; YouTube Links
-              </h2>
-              <p className="mt-1.5 text-xs leading-6 text-slate-600 sm:text-sm">
-                Onam exam portions, Onam question papers, and Exam Focus Plus
-                YouTube channel link.
-              </p>
-
-              <div className="mt-5 grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {onamAndYoutubeLinks.map((item) =>
-                  item.external ? (
-                    <a
-                      key={item.title}
-                      href={item.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block rounded-xl border border-red-200 bg-red-50/50 p-3.5 transition hover:border-red-400 hover:bg-red-50"
-                    >
-                      <span className="text-[11px] font-semibold text-red-600">
-                        {item.tag}
-                      </span>
-                      <h3 className="mt-0.5 text-sm font-bold text-slate-900">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1 text-xs leading-5 text-slate-600">
-                        {item.subtitle}
-                      </p>
-                      <span className="mt-1.5 inline-block text-xs font-semibold text-red-600">
-                        Open YouTube ↗️
-                      </span>
-                    </a>
-                  ) : (
-                    <Link
-                      key={item.title}
-                      href={item.href}
-                      className="block rounded-xl border border-slate-200 bg-slate-50 p-3.5 transition hover:border-blue-400 hover:bg-blue-50"
-                    >
-                      <span className="text-[11px] font-semibold text-blue-600">
-                        {item.tag}
-                      </span>
-                      <h3 className="mt-0.5 text-sm font-bold text-slate-900">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1 text-xs leading-5 text-slate-600">
-                        {item.subtitle}
-                      </p>
-                      <span className="mt-1.5 inline-block text-xs font-semibold text-blue-700">
-                        Open Page →
-                      </span>
-                    </Link>
-                  )
-                )}
               </div>
             </section>
           </div>
