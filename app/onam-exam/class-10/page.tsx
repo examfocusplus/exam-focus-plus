@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "SSLC Onam Exam Time Table 2026 Kerala",
     description:
       "Download the SSLC Onam Exam Time Table 2026 PDF and access useful study resources for exam preparation.",
-    url: "https://examfocusplus.in/sslc-onam-exam-time-table-2026",
+    url: "https://examfocusplus.in/onam-exam/class-10",
     siteName: "Exam Focus Plus",
     type: "website",
   },
