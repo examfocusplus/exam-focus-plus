@@ -394,60 +394,37 @@ export default function Class6QuestionPapersPage() {
               </div>
             </section>
 
-            {/* Onam Exam & YouTube Links */}
+{/* YouTube Channel Link */}
             <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
               <h2 className="text-xl font-bold text-slate-800">
-                Onam Exam &amp; YouTube Links
+                Exam Focus Plus YouTube Channel
               </h2>
               <p className="mt-1.5 text-xs leading-6 text-slate-600 sm:text-sm">
-                Onam exam portions, Onam question papers, and Exam Focus Plus
-                YouTube channel link.
+                Watch question paper discussions, answer keys, and exam
+                preparation classes on our official YouTube channel.
               </p>
 
-              <div className="mt-5 grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {onamAndYoutubeLinks.map((item) =>
-                  item.external ? (
-                    <a
-                      key={item.title}
-                      href={item.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block rounded-xl border border-red-200 bg-red-50/50 p-3.5 transition hover:border-red-400 hover:bg-red-50"
-                    >
-                      <span className="text-[11px] font-semibold text-red-600">
-                        {item.tag}
-                      </span>
-                      <h3 className="mt-0.5 text-sm font-bold text-slate-900">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1 text-xs leading-5 text-slate-600">
-                        {item.subtitle}
-                      </p>
-                      <span className="mt-1.5 inline-block text-xs font-semibold text-red-600">
-                        Open YouTube ↗️
-                      </span>
-                    </a>
-                  ) : (
-                    <Link
-                      key={item.title}
-                      href={item.href}
-                      className="block rounded-xl border border-slate-200 bg-slate-50 p-3.5 transition hover:border-blue-400 hover:bg-blue-50"
-                    >
-                      <span className="text-[11px] font-semibold text-blue-600">
-                        {item.tag}
-                      </span>
-                      <h3 className="mt-0.5 text-sm font-bold text-slate-900">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1 text-xs leading-5 text-slate-600">
-                        {item.subtitle}
-                      </p>
-                      <span className="mt-1.5 inline-block text-xs font-semibold text-blue-700">
-                        Open Page →
-                      </span>
-                    </Link>
-                  )
-                )}
+              <div className="mt-5">
+                <a
+                  href="https://www.youtube.com/@examfocusplus-hg7hb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-xl border border-red-200 bg-red-50/50 p-3.5 transition hover:border-red-400 hover:bg-red-50"
+                >
+                  <span className="text-[11px] font-semibold text-red-600">
+                    YOUTUBE CHANNEL
+                  </span>
+                  <h3 className="mt-0.5 text-sm font-bold text-slate-900">
+                    Exam Focus Plus Video Classes
+                  </h3>
+                  <p className="mt-1 text-xs leading-5 text-slate-600">
+                    Subject-wise explanations, previous year question paper
+                    solutions, and study guides.
+                  </p>
+                  <span className="mt-1.5 inline-block text-xs font-semibold text-red-600">
+                    Open YouTube ↗️
+                  </span>
+                </a>
               </div>
             </section>
 
