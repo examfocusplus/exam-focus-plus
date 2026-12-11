@@ -87,13 +87,11 @@ const onamAndYoutubeLinks: UsefulLinkItem[] = [
   {
     title: "Class 6 Onam Exam Portions & Notes",
     subtitle: "First term / Onam exam portions and revision notes for Class 6.",
-    href: "/class-6-onam-portions",
     tag: "Onam Exam",
   },
   {
     title: "Class 6 Onam Exam Question Papers",
     subtitle: "Previous year Onam examination question papers for practice.",
-    href: "/class-6-onam-question-papers",
     tag: "Onam Exam",
   },
   {
