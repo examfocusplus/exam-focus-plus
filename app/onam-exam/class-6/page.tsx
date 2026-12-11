@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "Kerala Class 6 Study Materials",
   ],
   alternates: {
-    canonical: "/onam-exam/class-6",
+    canonical: "https://examfocusplus.in/onam-exam/class-6",
   },
   openGraph: {
     title: "Class 6 Onam Exam Time Table 2026",

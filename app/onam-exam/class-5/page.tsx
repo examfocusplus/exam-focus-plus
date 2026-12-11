@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "Exam Focus Plus",
   ],
   alternates: {
-    canonical: "/onam-exam/class-5",
+    canonical: "https://examfocusplus.in/onam-exam/class-5",
   },
   openGraph: {
     title: "Class 5 Onam Exam Time Table 2026 Kerala",

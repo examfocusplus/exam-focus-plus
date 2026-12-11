@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "SSLC Previous Year Question Papers",
   ],
   alternates: {
-    canonical: "https://examfocusplus.in/sslc-onam-exam-time-table-2026",
+   canonical: "https://examfocusplus.in/onam-exam/class-10",
   },
   openGraph: {
     title: "SSLC Onam Exam Time Table 2026 Kerala",
