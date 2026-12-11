@@ -433,60 +433,90 @@ export default function PrivacyPolicyPage() {
               </div>
             </section>
 
-            {/* Onam Exam & YouTube Links */}
+            {/* Onam Exam Hub & YouTube Links */}
             <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
               <h2 className="text-xl font-bold text-slate-900">
-                Onam Exam &amp; YouTube Links
+                Onam Exam Hub &amp; YouTube Links
               </h2>
               <p className="mt-1.5 text-xs leading-6 text-slate-600 sm:text-sm">
-                Onam exam portions, Onam question papers, and Exam Focus Plus
-                YouTube channel link.
+                Access Onam exam resources across classes and visit the Exam Focus
+                Plus YouTube channel.
               </p>
 
               <div className="mt-5 grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-                {onamAndYoutubeLinks.map((item) =>
-                  item.external ? (
-                    <a
-                      key={item.title}
-                      href={item.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block rounded-xl border border-red-200 bg-red-50/50 p-3.5 transition hover:border-red-400 hover:bg-red-50"
-                    >
-                      <span className="text-[11px] font-semibold text-red-600">
-                        {item.tag}
-                      </span>
-                      <h3 className="mt-0.5 text-sm font-bold text-slate-900">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1 text-xs leading-5 text-slate-600">
-                        {item.subtitle}
-                      </p>
-                      <span className="mt-1.5 inline-block text-xs font-semibold text-red-600">
-                        Open YouTube ↗️
-                      </span>
-                    </a>
-                  ) : (
-                    <Link
-                      key={item.title}
-                      href={item.href}
-                      className="block rounded-xl border border-slate-200 bg-slate-50 p-3.5 transition hover:border-blue-400 hover:bg-blue-50"
-                    >
-                      <span className="text-[11px] font-semibold text-blue-600">
-                        {item.tag}
-                      </span>
-                      <h3 className="mt-0.5 text-sm font-bold text-slate-900">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1 text-xs leading-5 text-slate-600">
-                        {item.subtitle}
-                      </p>
-                      <span className="mt-1.5 inline-block text-xs font-semibold text-blue-700">
-                        Open Page →
-                      </span>
-                    </Link>
-                  )
-                )}
+                <Link
+                  href="/onam-exam"
+                  className="block rounded-xl border border-slate-200 bg-slate-50 p-3.5 transition hover:border-blue-400 hover:bg-blue-50"
+                >
+                  <span className="text-[11px] font-semibold text-blue-600">
+                    ONAM EXAM HUB
+                  </span>
+                  <h3 className="mt-0.5 text-sm font-bold text-slate-900">
+                    Onam Exam Resources Hub (All Classes)
+                  </h3>
+                  <p className="mt-1 text-xs leading-5 text-slate-600">
+                    Explore all Onam exam study resources and updates across
+                    classes.
+                  </p>
+                  <span className="mt-1.5 inline-block text-xs font-semibold text-blue-700">
+                    Open Page →
+                  </span>
+                </Link>
+
+                <a
+                  href="https://youtube.com/@examfocusplus-hg7hb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block rounded-xl border border-red-200 bg-red-50/50 p-3.5 transition hover:border-red-400 hover:bg-red-50"
+                >
+                  <span className="text-[11px] font-semibold text-red-600">
+                    YOUTUBE CHANNEL
+                  </span>
+                  <h3 className="mt-0.5 text-sm font-bold text-slate-900">
+                    Exam Focus Plus YouTube Channel
+                  </h3>
+                  <p className="mt-1 text-xs leading-5 text-slate-600">
+                    Watch video classes, answer keys, and exam preparation
+                    sessions.
+                  </p>
+                  <span className="mt-1.5 inline-block text-xs font-semibold text-red-600">
+                    Open YouTube ↗️
+                  </span>
+                </a>
+              </div>
+            </section>
+
+            {/* YouTube Channel Banner */}
+            <section className="rounded-2xl border border-red-100 bg-white p-6 shadow-sm sm:p-7">
+              <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-red-50 text-3xl">
+                  ▶️
+                </div>
+
+                <div className="flex-grow">
+                  <h2 className="text-xl font-bold text-slate-900">
+                    Learn More with Exam Focus Plus
+                  </h2>
+
+                  <p className="mt-2 text-xs leading-6 text-slate-600 sm:text-sm">
+                    Visit the Exam Focus Plus YouTube channel for subject-wise
+                    video lessons, examination discussions, answer key
+                    explanations and useful learning resources. Students can
+                    watch video discussions to understand questions, revise
+                    important concepts and clear their doubts. Subscribe to our
+                    channel to stay connected with new educational videos and
+                    examination updates for Kerala syllabus students.
+                  </p>
+
+                  <Link
+                    href="https://youtube.com/@examfocusplus-hg7hb"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex items-center justify-center rounded-lg bg-red-600 px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-red-700 sm:text-sm"
+                  >
+                    Subscribe on YouTube →
+                  </Link>
+                </div>
               </div>
             </section>
           </div>
