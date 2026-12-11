@@ -137,16 +137,7 @@ const class6ChristmasLinks: QuickLinkItem[] = [
 ];
 
 const onamAndYoutubeLinks: QuickLinkItem[] = [
-  {
-    title: "Class 6 Onam Exam Portions & Notes",
-    subtitle: "First term / Onam exam portions and revision notes for Class 6.",
-    tag: "Onam Exam",
-  },
-  {
-    title: "Class 6 Onam Exam Question Papers",
-    subtitle: "Previous year Onam examination question papers for practice.",
-    tag: "Onam Exam",
-  },
+  
   {
     title: "Onam Exam Resources Hub (All Classes)",
     subtitle: "Browse Onam exam portions, question papers and answer keys.",
