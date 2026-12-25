@@ -4,1025 +4,1180 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title:
-    "SSLC Physics Chapter 3 The World of Colours and Vision Notes & Questions Answers | Kerala Syllabus",
+    "SSLC Physics Chapter 3 The World of Colours and Vision Notes & Questions Answers Malayalam Medium | Kerala Syllabus",
   description:
-    "Study SSLC Physics Chapter 3 The World of Colours and Vision. Get important questions and answers, dispersion, rainbow, electromagnetic spectrum, scattering, Tyndall effect, eye defects and revision notes for Kerala Syllabus Class 10.",
+    "SSLC Physics Chapter 3 – നിറങ്ങളുടെ ലോകവും കാഴ്ചയും. പ്രകാശത്തിന്റെ വർണ്ണവിക്ഷേപണം, വർണ്ണരാജി, മഴവില്ല്, വൈദ്യുതകാന്തിക വർണ്ണരാജി, പ്രകീർണ്ണനം, ടിൻഡൽ പ്രഭാവം, കണ്ണിന്റെ വൈകല്യങ്ങൾ എന്നിവയുടെ ചോദ്യോത്തരങ്ങളും പഠനക്കുറിപ്പുകളും.",
   keywords: [
-    "SSLC Physics Chapter 3",
-    "The World of Colours and Vision",
-    "SSLC Physics Chapter 3 Questions and Answers",
-    "Kerala Syllabus Class 10 Physics",
-    "Dispersion of Light",
-    "Electromagnetic Spectrum",
-    "Scattering of Light",
-    "Tyndall Effect",
-    "Myopia and Hypermetropia",
-    "SSLC Physics Notes",
+    "SSLC Physics Chapter 3 Malayalam Medium",
+    "The World of Colours and Vision Malayalam",
+    "SSLC Physics Chapter 3 Questions and Answers Malayalam",
+    "Kerala Syllabus Class 10 Physics Malayalam",
+    "പ്രകാശത്തിന്റെ വർണ്ണവിക്ഷേപണം",
+    "വൈദ്യുതകാന്തിക വർണ്ണരാജി",
+    "പ്രകാശത്തിന്റെ പ്രകീർണ്ണനം",
+    "ടിൻഡൽ പ്രഭാവം",
+    "ഹ്രസ്വദൃഷ്ടി ദീർഘദൃഷ്ടി",
+    "SSLC Physics Malayalam Notes",
   ],
   alternates: {
     canonical: "https://examfocusplus.in/sslc/physics/chapter-3",
   },
+  openGraph: {
+    title:
+      "SSLC Physics Chapter 3 – നിറങ്ങളുടെ ലോകവും കാഴ്ചയും | Malayalam Medium",
+    description:
+      "കേരള SSLC ഫിസിക്സ് മൂന്നാം അധ്യായമായ നിറങ്ങളുടെ ലോകവും കാഴ്ചയും എന്ന പാഠത്തിലെ പ്രധാന ചോദ്യോത്തരങ്ങളും പഠനസാമഗ്രികളും.",
+    url: "https://examfocusplus.in/sslc/physics/chapter-3",
+    siteName: "Exam Focus Plus",
+    type: "article",
+  },
 };
 
-const oneMark = [
+type QA = {
+  q: string;
+  a: string;
+};
+
+const oneMark: QA[] = [
   {
-    q: "What is the orderly arrangement of component colours in white light called?",
-    a: "It is called the spectrum.",
+    q: "സൂര്യപ്രകാശത്തിലെ ഘടകവർണ്ണങ്ങൾ ക്രമമായി വിന്യസിച്ചിരിക്കുന്നതിനെ എന്തു പറയുന്നു?",
+    a: "അതിനെ വർണ്ണരാജി (Spectrum) എന്നു പറയുന്നു.",
   },
   {
-    q: "Name the seven colours in the spectrum of sunlight.",
-    a: "Violet, Indigo, Blue, Green, Yellow, Orange and Red (VIBGYOR).",
+    q: "സൂര്യപ്രകാശത്തിന്റെ വർണ്ണരാജിയിലെ ഏഴ് നിറങ്ങൾ ഏതെല്ലാമാണ്?",
+    a: "വയലറ്റ്, ഇൻഡിഗോ, നീല, പച്ച, മഞ്ഞ, ഓറഞ്ച്, ചുവപ്പ് (VIBGYOR).",
   },
   {
-    q: "Which colour undergoes the maximum deviation through a glass prism?",
-    a: "Violet.",
+    q: "ഒരു സ്ഫടിക പ്രിസത്തിലൂടെ കടന്നുപോകുമ്പോൾ ഏറ്റവും കൂടുതൽ വ്യതിചലിക്കുന്ന നിറം ഏതാണ്?",
+    a: "വയലറ്റ്.",
   },
   {
-    q: "Which colour undergoes the minimum deviation through a glass prism?",
-    a: "Red.",
+    q: "ഒരു സ്ഫടിക പ്രിസത്തിലൂടെ കടന്നുപോകുമ്പോൾ ഏറ്റവും കുറവ് വ്യതിചലിക്കുന്ന നിറം ഏതാണ്?",
+    a: "ചുവപ്പ്.",
   },
   {
-    q: "Which colour has the shortest wavelength in visible light?",
-    a: "Violet.",
+    q: "ദൃശ്യപ്രകാശത്തിൽ ഏറ്റവും കുറഞ്ഞ തരംഗദൈർഘ്യമുള്ള നിറം ഏതാണ്?",
+    a: "വയലറ്റ്.",
   },
   {
-    q: "Which colour has the longest wavelength in visible light?",
-    a: "Red.",
+    q: "ദൃശ്യപ്രകാശത്തിൽ ഏറ്റവും കൂടിയ തരംഗദൈർഘ്യമുള്ള നിറം ഏതാണ്?",
+    a: "ചുവപ്പ്.",
   },
   {
-    q: "What is dispersion of light?",
-    a: "Dispersion is the phenomenon of splitting up of composite light into its component colours.",
+    q: "പ്രകാശത്തിന്റെ വർണ്ണവിക്ഷേപണം (Dispersion of light) എന്നാലെന്ത്?",
+    a: "സംയുക്തപ്രകാശം അതിലെ ഘടകവർണ്ണങ്ങളായി വേർപിരിയുന്ന പ്രതിഭാസമാണ് പ്രകാശത്തിന്റെ വർണ്ണവിക്ഷേപണം.",
   },
   {
-    q: "What are the primary colours of light?",
-    a: "Red, Green and Blue (RGB).",
+    q: "പ്രകാശത്തിന്റെ പ്രാഥമിക വർണ്ണങ്ങൾ ഏതെല്ലാമാണ്?",
+    a: "ചുവപ്പ്, പച്ച, നീല (RGB).",
   },
   {
-    q: "What is the secondary colour formed by mixing red and green light?",
-    a: "Yellow.",
+    q: "ചുവപ്പും പച്ചയും പ്രകാശം ചേർന്നുണ്ടാകുന്ന ദ്വിതീയ വർണ്ണം ഏതാണ്?",
+    a: "മഞ്ഞ.",
   },
   {
-    q: "What is the secondary colour formed by mixing green and blue light?",
-    a: "Cyan.",
+    q: "പച്ചയും നീലയും പ്രകാശം ചേർന്നുണ്ടാകുന്ന ദ്വിതീയ വർണ്ണം ഏതാണ്?",
+    a: "സയൻ (Cyan).",
   },
   {
-    q: "What is the secondary colour formed by mixing red and blue light?",
-    a: "Magenta.",
+    q: "ചുവപ്പും നീലയും പ്രകാശം ചേർന്നുണ്ടാകുന്ന ദ്വിതീയ വർണ്ണം ഏതാണ്?",
+    a: "മജന്ത (Magenta).",
   },
   {
-    q: "What is persistence of vision?",
-    a: "The visual experience of an object remains in the eye for about 1/16 of a second even after the object is removed from the field of vision. This is called persistence of vision.",
+    q: "ദൃഷ്ടിസ്ഥായിത്വം (Persistence of vision) എന്നാലെന്ത്?",
+    a: "ഒരു വസ്തുവിനെ കാഴ്ചാമണ്ഡലത്തിൽ നിന്ന് നീക്കം ചെയ്തതിനുശേഷവും അതിന്റെ ദൃശ്യാനുഭവം ഏകദേശം 1/16 സെക്കൻഡ് നേരം കണ്ണിൽ നിലനിൽക്കുന്നു. ഇതാണ് ദൃഷ്ടിസ്ഥായിത്വം.",
   },
   {
-    q: "What is the normal near point of a healthy human eye?",
-    a: "25 cm.",
+    q: "ആരോഗ്യമുള്ള മനുഷ്യന്റെ കണ്ണിന്റെ സാധാരണ സമീപബിന്ദു എത്രയാണ്?",
+    a: "25 സെന്റിമീറ്റർ.",
   },
   {
-    q: "Which lens is used to correct myopia?",
-    a: "A concave lens of suitable power.",
+    q: "ഹ്രസ്വദൃഷ്ടി (Myopia) പരിഹരിക്കാൻ ഉപയോഗിക്കുന്ന ലെൻസ് ഏതാണ്?",
+    a: "അനുയോജ്യമായ പവറുള്ള കോൺകേവ് ലെൻസ് (Concave lens).",
   },
   {
-    q: "Which lens is used to correct hypermetropia?",
-    a: "A convex lens of suitable power.",
+    q: "ദീർഘദൃഷ്ടി (Hypermetropia) പരിഹരിക്കാൻ ഉപയോഗിക്കുന്ന ലെൻസ് ഏതാണ്?",
+    a: "അനുയോജ്യമായ പവറുള്ള കോൺവെക്സ് ലെൻസ് (Convex lens).",
   },
 ];
 
-const twoMark = [
+const twoMark: QA[] = [
   {
-    q: "Why does a light ray deviate towards the base of a prism?",
-    a: "When a light ray enters and leaves a prism, it undergoes refraction at the two refracting faces. Due to these refractions, the ray deviates towards the base of the prism.",
+    q: "ഒരു പ്രിസത്തിലൂടെ കടന്നുപോകുന്ന പ്രകാശരശ്മി പ്രിസത്തിന്റെ പാദഭാഗത്തേക്ക് വ്യതിചലിക്കുന്നത് എന്തുകൊണ്ട്?",
+    a: "ഒരു പ്രകാശരശ്മി പ്രിസത്തിലേക്ക് പ്രവേശിക്കുമ്പോഴും പുറത്തുകടക്കുമ്പോഴും അതിന്റെ രണ്ട് അപവർത്തനതലങ്ങളിൽ അപവർത്തനത്തിന് വിധേയമാകുന്നു. ഈ അപവർത്തനങ്ങൾ മൂലം പ്രകാശരശ്മി പ്രിസത്തിന്റെ പാദഭാഗത്തേക്ക് വ്യതിചലിക്കുന്നു.",
   },
   {
-    q: "Why does violet deviate more than red in a glass prism?",
-    a: "Violet has a shorter wavelength than red. The refractive index of glass is greater for violet light, so it undergoes greater deviation than red.",
+    q: "സ്ഫടിക പ്രിസത്തിലൂടെ കടന്നുപോകുമ്പോൾ ചുവപ്പിനേക്കാൾ കൂടുതൽ വയലറ്റ് വ്യതിചലിക്കുന്നത് എന്തുകൊണ്ട്?",
+    a: "ചുവപ്പിനേക്കാൾ കുറഞ്ഞ തരംഗദൈർഘ്യമാണ് വയലറ്റിനുള്ളത്. വയലറ്റ് പ്രകാശത്തിന് സ്ഫടികത്തിലെ അപവർത്തനാങ്കം കൂടുതലാണ്. അതിനാൽ ചുവപ്പിനേക്കാൾ കൂടുതൽ വയലറ്റ് വ്യതിചലിക്കുന്നു.",
   },
   {
-    q: "What is composite light? Give an example.",
-    a: "Light composed of different colours is called composite light. Sunlight is an example of composite light.",
+    q: "സംയുക്തപ്രകാശം (Composite light) എന്നാലെന്ത്? ഒരു ഉദാഹരണം എഴുതുക.",
+    a: "വ്യത്യസ്ത നിറങ്ങൾ ചേർന്നുണ്ടാകുന്ന പ്രകാശമാണ് സംയുക്തപ്രകാശം. സൂര്യപ്രകാശം സംയുക്തപ്രകാശത്തിന് ഒരു ഉദാഹരണമാണ്.",
   },
   {
-    q: "How is a rainbow formed?",
-    a: "When sunlight enters water droplets, it undergoes refraction and dispersion. The light is internally reflected inside the droplets and refracted again while emerging. These processes together produce a rainbow.",
+    q: "മഴവില്ല് രൂപപ്പെടുന്നത് എങ്ങനെയാണ്?",
+    a: "സൂര്യപ്രകാശം ജലകണങ്ങളിലേക്ക് പ്രവേശിക്കുമ്പോൾ അപവർത്തനത്തിനും വർണ്ണവിക്ഷേപണത്തിനും വിധേയമാകുന്നു. ജലകണത്തിനുള്ളിൽ പ്രകാശം ആന്തരിക പ്രതിഫലനത്തിന് വിധേയമാകുകയും പുറത്തുകടക്കുമ്പോൾ വീണ്ടും അപവർത്തനം സംഭവിക്കുകയും ചെയ്യുന്നു. ഈ പ്രക്രിയകളുടെ ഫലമായാണ് മഴവില്ല് രൂപപ്പെടുന്നത്.",
   },
   {
-    q: "What is recombination of colours?",
-    a: "The process of combining the component colours of dispersed light to produce white light is called recombination of colours.",
+    q: "വർണ്ണങ്ങളുടെ പുനഃസംയോജനം (Recombination of colours) എന്നാലെന്ത്?",
+    a: "വർണ്ണവിക്ഷേപണത്തിലൂടെ വേർപിരിഞ്ഞ ഘടകവർണ്ണങ്ങളെ വീണ്ടും സംയോജിപ്പിച്ച് വെളുത്ത പ്രകാശം ഉണ്ടാക്കുന്ന പ്രക്രിയയാണ് വർണ്ണങ്ങളുടെ പുനഃസംയോജനം.",
   },
   {
-    q: "What are complementary colours? Give an example.",
-    a: "A secondary colour and the primary colour absent in it are called complementary colours. Yellow and blue are an example.",
+    q: "പൂരകവർണ്ണങ്ങൾ (Complementary colours) എന്നാലെന്ത്? ഒരു ഉദാഹരണം എഴുതുക.",
+    a: "ഒരു ദ്വിതീയ വർണ്ണവും അതിൽ ഉൾപ്പെടാത്ത പ്രാഥമിക വർണ്ണവും ചേർന്നതാണ് പൂരകവർണ്ണങ്ങൾ. മഞ്ഞയും നീലയും ഇതിന് ഉദാഹരണമാണ്.",
   },
   {
-    q: "What is the difference between primary colours of light and primary dyes?",
-    a: "The primary colours of light are red, green and blue (RGB). The primary dyes are cyan, magenta and yellow (CMY).",
+    q: "പ്രകാശത്തിന്റെ പ്രാഥമിക വർണ്ണങ്ങളും ചായങ്ങളുടെ പ്രാഥമിക വർണ്ണങ്ങളും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?",
+    a: "പ്രകാശത്തിന്റെ പ്രാഥമിക വർണ്ണങ്ങൾ ചുവപ്പ്, പച്ച, നീല (RGB) എന്നിവയാണ്. ചായങ്ങളുടെ പ്രാഥമിക വർണ്ണങ്ങൾ സയൻ, മജന്ത, മഞ്ഞ (CMY) എന്നിവയാണ്.",
   },
   {
-    q: "What is the power of accommodation of the eye?",
-    a: "The ability of the eye to change the curvature and focal length of its lens to form a clear image on the retina for objects at different distances is called the power of accommodation.",
+    q: "കണ്ണിന്റെ ക്രമീകരണശേഷി (Power of accommodation) എന്നാലെന്ത്?",
+    a: "വ്യത്യസ്ത അകലങ്ങളിലുള്ള വസ്തുക്കളുടെ വ്യക്തമായ പ്രതിബിംബം റെറ്റിനയിൽ രൂപപ്പെടുന്നതിനായി കണ്ണിലെ ലെൻസിന്റെ വക്രതയും ഫോക്കൽ ദൂരവും മാറ്റാനുള്ള കണ്ണിന്റെ കഴിവാണ് ക്രമീകരണശേഷി.",
   },
   {
-    q: "What is myopia? How is it corrected?",
-    a: "Myopia or short-sightedness is the defect in which nearby objects are seen clearly but distant objects are not. It is corrected using a concave lens of suitable power.",
+    q: "ഹ്രസ്വദൃഷ്ടി (Myopia) എന്നാലെന്ത്? ഇത് എങ്ങനെ പരിഹരിക്കാം?",
+    a: "അടുത്തുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണുകയും അകലെയുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയാതിരിക്കുകയും ചെയ്യുന്ന കാഴ്ചാവൈകല്യമാണ് ഹ്രസ്വദൃഷ്ടി. അനുയോജ്യമായ പവറുള്ള കോൺകേവ് ലെൻസ് ഉപയോഗിച്ച് ഇത് പരിഹരിക്കാം.",
   },
   {
-    q: "What is hypermetropia? How is it corrected?",
-    a: "Hypermetropia or long-sightedness is the defect in which distant objects are seen clearly but nearby objects are not. It is corrected using a convex lens of suitable power.",
+    q: "ദീർഘദൃഷ്ടി (Hypermetropia) എന്നാലെന്ത്? ഇത് എങ്ങനെ പരിഹരിക്കാം?",
+    a: "അകലെയുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണുകയും അടുത്തുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയാതിരിക്കുകയും ചെയ്യുന്ന കാഴ്ചാവൈകല്യമാണ് ദീർഘദൃഷ്ടി. അനുയോജ്യമായ പവറുള്ള കോൺവെക്സ് ലെൻസ് ഉപയോഗിച്ച് ഇത് പരിഹരിക്കാം.",
   },
   {
-    q: "What is presbyopia?",
-    a: "Presbyopia is an age-related defect of vision caused by the reduced efficiency of ciliary muscles and the resulting decrease in the power of accommodation.",
+    q: "പ്രെസ്ബയോപിയ (Presbyopia) എന്നാലെന്ത്?",
+    a: "സിലിയറി പേശികളുടെ കാര്യക്ഷമത കുറയുകയും കണ്ണിന്റെ ക്രമീകരണശേഷി കുറയുകയും ചെയ്യുന്നതിന്റെ ഫലമായി പ്രായം കൂടുന്നതിനനുസരിച്ച് ഉണ്ടാകുന്ന കാഴ്ചാവൈകല്യമാണ് പ്രെസ്ബയോപിയ.",
   },
   {
-    q: "What is light pollution?",
-    a: "The excessive and unwanted use of artificial light that adversely affects the natural environment is called light pollution.",
-  },
-];
-
-const threeMark = [
-  {
-    q: "Explain the dispersion of sunlight through a glass prism.",
-    a: "When a narrow beam of sunlight passes obliquely through a glass prism, it undergoes refraction at both refracting faces. Different colours have different wavelengths and refractive indices in glass. Hence, they undergo different deviations and separate into seven colours. This phenomenon is called dispersion.",
-  },
-  {
-    q: "Write the colours of the spectrum in the order of increasing deviation.",
-    a: "Red, Orange, Yellow, Green, Blue, Indigo and Violet.",
-  },
-  {
-    q: "Explain the formation of a rainbow.",
-    a: "A rainbow is formed due to the combined effect of refraction, dispersion and internal reflection of sunlight in water droplets. Sunlight is refracted and dispersed when it enters a droplet, internally reflected inside it and refracted again while emerging. A rainbow is seen in the direction opposite to the Sun.",
-  },
-  {
-    q: "What are the primary and secondary colours of light? Explain with examples.",
-    a: "Red, green and blue are the primary colours of light. By mixing two primary colours, secondary colours are obtained. Red + Green = Yellow, Green + Blue = Cyan, and Red + Blue = Magenta. Mixing all three primary colours in equal intensity produces white light.",
-  },
-  {
-    q: "Explain the electromagnetic spectrum.",
-    a: "The orderly distribution of electromagnetic radiations according to wavelength or frequency is called the electromagnetic spectrum. It includes radio waves, microwaves, infrared radiation, visible light, ultraviolet radiation, X-rays and gamma rays.",
-  },
-  {
-    q: "How does a Newton's colour disc appear when rotated rapidly? Why?",
-    a: "When Newton's colour disc is rotated rapidly, it appears almost white. Due to persistence of vision, the visual experiences of the seven colours overlap before the image of each colour disappears from the eye.",
-  },
-  {
-    q: "Explain the difference between myopia and hypermetropia.",
-    a: "In myopia, nearby objects are seen clearly but distant objects are not. The image of a distant object is formed in front of the retina. It is corrected using a concave lens. In hypermetropia, distant objects are seen clearly but nearby objects are not. The image of a nearby object is formed behind the retina. It is corrected using a convex lens.",
-  },
-  {
-    q: "What happens when ciliary muscles contract while viewing a nearby object?",
-    a: "When ciliary muscles contract, the curvature of the eye lens increases. Its focal length decreases and its power increases. This helps to focus the image of a nearby object on the retina.",
-  },
-  {
-    q: "Why does the sky appear blue?",
-    a: "When sunlight passes through the atmosphere, it is scattered by tiny particles. Colours with shorter wavelengths, such as violet, indigo and blue, undergo more scattering. The scattered blue light reaches our eyes from different directions, making the sky appear blue.",
-  },
-  {
-    q: "What is the Tyndall effect?",
-    a: "When light passes through a colloidal liquid or suspension, its particles scatter the light and make the path of the beam visible. This phenomenon is called the Tyndall effect.",
+    q: "പ്രകാശമലിനീകരണം (Light pollution) എന്നാലെന്ത്?",
+    a: "പ്രകൃതിദത്ത പരിസ്ഥിതിയെ പ്രതികൂലമായി ബാധിക്കുന്ന തരത്തിലുള്ള കൃത്രിമപ്രകാശത്തിന്റെ അമിതവും അനാവശ്യവുമായ ഉപയോഗമാണ് പ്രകാശമലിനീകരണം.",
   },
 ];
 
-const longQuestions = [
+const threeMark: QA[] = [
   {
-    q: "Explain the formation of a spectrum when sunlight passes through a glass prism. Why do different colours undergo different deviations?",
-    a: "Sunlight is composite light containing different colours. When a narrow beam of sunlight passes obliquely through a glass prism, it undergoes refraction at both refracting faces. The different colours have different wavelengths and refractive indices in glass. Therefore, they undergo different deviations and separate into a spectrum. Violet undergoes maximum deviation because of its shorter wavelength, while red undergoes minimum deviation because of its longer wavelength. The order is Violet, Indigo, Blue, Green, Yellow, Orange and Red.",
+    q: "സ്ഫടിക പ്രിസത്തിലൂടെ സൂര്യപ്രകാശം കടന്നുപോകുമ്പോഴുണ്ടാകുന്ന വർണ്ണവിക്ഷേപണം വിശദീകരിക്കുക.",
+    a: "സൂര്യപ്രകാശത്തിന്റെ ഒരു നേർത്ത രശ്മി ചരിഞ്ഞ് സ്ഫടിക പ്രിസത്തിലൂടെ കടന്നുപോകുമ്പോൾ പ്രിസത്തിന്റെ രണ്ട് അപവർത്തനതലങ്ങളിലും അപവർത്തനം സംഭവിക്കുന്നു. വ്യത്യസ്ത നിറങ്ങൾക്ക് വ്യത്യസ്ത തരംഗദൈർഘ്യങ്ങളും സ്ഫടികത്തിലെ വ്യത്യസ്ത അപവർത്തനാങ്കങ്ങളുമാണുള്ളത്. അതിനാൽ ഓരോ നിറവും വ്യത്യസ്ത അളവിൽ വ്യതിചലിക്കുകയും ഏഴ് നിറങ്ങളായി വേർപിരിയുകയും ചെയ്യുന്നു. ഈ പ്രതിഭാസമാണ് വർണ്ണവിക്ഷേപണം.",
   },
   {
-    q: "Explain the scattering of light and the blue colour of the sky.",
-    a: "Scattering is the irregular and partial directional deviation of light when it encounters particles in a medium. Shorter wavelengths undergo greater scattering than longer wavelengths when light encounters very small particles. In the atmosphere, violet, indigo and blue light undergo greater scattering. The scattered blue light reaches our eyes from different directions, so the sky appears blue.",
+    q: "വ്യതിചലനം കൂടിവരുന്ന ക്രമത്തിൽ വർണ്ണരാജിയിലെ നിറങ്ങൾ എഴുതുക.",
+    a: "ചുവപ്പ്, ഓറഞ്ച്, മഞ്ഞ, പച്ച, നീല, ഇൻഡിഗോ, വയലറ്റ്.",
   },
   {
-    q: "Why does the Sun appear red, orange or yellow during sunrise and sunset?",
-    a: "During sunrise and sunset, sunlight travels a longer distance through the atmosphere before reaching the Earth. Shorter wavelength colours such as blue and violet undergo greater scattering and are scattered away from the direct path. Red, orange and yellow undergo comparatively less scattering and reach our eyes more prominently. Hence, the Sun appears reddish, orange or yellow.",
+    q: "മഴവില്ലിന്റെ രൂപീകരണം വിശദീകരിക്കുക.",
+    a: "ജലകണങ്ങളിലെ സൂര്യപ്രകാശത്തിന്റെ അപവർത്തനം, വർണ്ണവിക്ഷേപണം, ആന്തരിക പ്രതിഫലനം എന്നിവയുടെ സംയുക്തഫലമായാണ് മഴവില്ല് രൂപപ്പെടുന്നത്. സൂര്യപ്രകാശം ജലകണത്തിലേക്ക് പ്രവേശിക്കുമ്പോൾ അപവർത്തനത്തിനും വർണ്ണവിക്ഷേപണത്തിനും വിധേയമാകുന്നു. തുടർന്ന് ജലകണത്തിനുള്ളിൽ ആന്തരിക പ്രതിഫലനം സംഭവിക്കുകയും പുറത്തുകടക്കുമ്പോൾ വീണ്ടും അപവർത്തനം സംഭവിക്കുകയും ചെയ്യുന്നു. സൂര്യന് എതിർദിശയിലാണ് മഴവില്ല് കാണപ്പെടുന്നത്.",
   },
   {
-    q: "Explain the working of the human eye and the power of accommodation.",
-    a: "Light entering the eye is refracted mainly by the cornea and eye lens. The lens forms a real and inverted image on the retina. The retina contains light-sensitive cells that convert light into nerve impulses, which are carried to the brain through the optic nerve. The ciliary muscles change the curvature and focal length of the eye lens so that clear images of objects at different distances are formed on the retina. This ability is called the power of accommodation.",
+    q: "പ്രകാശത്തിന്റെ പ്രാഥമിക വർണ്ണങ്ങളും ദ്വിതീയ വർണ്ണങ്ങളും ഏതെല്ലാമാണ്? ഉദാഹരണങ്ങൾ സഹിതം വിശദീകരിക്കുക.",
+    a: "ചുവപ്പ്, പച്ച, നീല എന്നിവയാണ് പ്രകാശത്തിന്റെ പ്രാഥമിക വർണ്ണങ്ങൾ. രണ്ട് പ്രാഥമിക വർണ്ണങ്ങൾ ചേർന്നാണ് ദ്വിതീയ വർണ്ണങ്ങൾ ഉണ്ടാകുന്നത്. ചുവപ്പ് + പച്ച = മഞ്ഞ, പച്ച + നീല = സയൻ, ചുവപ്പ് + നീല = മജന്ത. മൂന്ന് പ്രാഥമിക വർണ്ണങ്ങളും തുല്യ തീവ്രതയിൽ ചേർത്താൽ വെളുത്ത പ്രകാശം ലഭിക്കുന്നു.",
   },
   {
-    q: "Explain myopia, hypermetropia and presbyopia with their corrections.",
-    a: "Myopia is short-sightedness. A person can see nearby objects clearly but not distant objects. The image of a distant object forms in front of the retina. It is corrected using a concave lens. Hypermetropia is long-sightedness. A person can see distant objects clearly but not nearby objects. The image of a nearby object forms behind the retina. It is corrected using a convex lens. Presbyopia is an age-related defect caused by reduced efficiency of the ciliary muscles and reduced power of accommodation. Suitable corrective lenses are used depending on the person's vision requirement.",
+    q: "വൈദ്യുതകാന്തിക വർണ്ണരാജി (Electromagnetic spectrum) വിശദീകരിക്കുക.",
+    a: "വൈദ്യുതകാന്തിക വികിരണങ്ങളെ അവയുടെ തരംഗദൈർഘ്യം അല്ലെങ്കിൽ ആവൃത്തി അനുസരിച്ച് ക്രമമായി വിന്യസിച്ചിരിക്കുന്നതാണ് വൈദ്യുതകാന്തിക വർണ്ണരാജി. റേഡിയോ തരംഗങ്ങൾ, മൈക്രോവേവ്, ഇൻഫ്രാറെഡ് വികിരണം, ദൃശ്യപ്രകാശം, അൾട്രാവയലറ്റ് വികിരണം, എക്സ്-കിരണങ്ങൾ, ഗാമാ കിരണങ്ങൾ എന്നിവ ഇതിൽ ഉൾപ്പെടുന്നു.",
   },
   {
-    q: "Differentiate between colours of light and colours of dyes.",
-    a: "The primary colours of light are red, green and blue (RGB). Mixing these colours in suitable proportions produces other colours. Red and green produce yellow, green and blue produce cyan, and red and blue produce magenta. Combining all three in equal intensity produces white light. In the case of dyes, cyan, magenta and yellow (CMY) are the primary colours. Their combinations absorb different components of white light. Black dye is also used in printing.",
+    q: "ന്യൂട്ടന്റെ വർണ്ണപ്പമ്പരം വേഗത്തിൽ കറക്കുമ്പോൾ അത് എങ്ങനെ കാണപ്പെടുന്നു? എന്തുകൊണ്ട്?",
+    a: "ന്യൂട്ടന്റെ വർണ്ണപ്പമ്പരം വേഗത്തിൽ കറക്കുമ്പോൾ അത് ഏതാണ്ട് വെളുത്ത നിറത്തിൽ കാണപ്പെടുന്നു. ദൃഷ്ടിസ്ഥായിത്വം മൂലം ഏഴ് നിറങ്ങളുടെയും ദൃശ്യാനുഭവങ്ങൾ പരസ്പരം കൂടിച്ചേരുന്നു. ഓരോ നിറത്തിന്റെയും പ്രതിബിംബം കണ്ണിൽനിന്ന് അപ്രത്യക്ഷമാകുന്നതിന് മുമ്പ് അടുത്ത നിറത്തിന്റെ ദൃശ്യാനുഭവം ഉണ്ടാകുന്നതിനാലാണ് ഇത് സംഭവിക്കുന്നത്.",
   },
   {
-    q: "Explain how transparent filters transmit different colours of light.",
-    a: "A transparent coloured filter transmits light of its own colour and may also transmit the component colours that form it. A red filter transmits red light and absorbs most other colours. A yellow filter transmits red and green components of white light. A magenta filter transmits red and blue components. The colours that are not transmitted are absorbed by the filter.",
+    q: "ഹ്രസ്വദൃഷ്ടിയും ദീർഘദൃഷ്ടിയും തമ്മിലുള്ള വ്യത്യാസം വിശദീകരിക്കുക.",
+    a: "ഹ്രസ്വദൃഷ്ടിയിൽ അടുത്തുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയും. എന്നാൽ അകലെയുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയില്ല. അകലെയുള്ള വസ്തുവിന്റെ പ്രതിബിംബം റെറ്റിനയ്ക്ക് മുന്നിൽ രൂപപ്പെടുന്നു. കോൺകേവ് ലെൻസ് ഉപയോഗിച്ച് ഇത് പരിഹരിക്കാം. ദീർഘദൃഷ്ടിയിൽ അകലെയുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയും. എന്നാൽ അടുത്തുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയില്ല. അടുത്തുള്ള വസ്തുവിന്റെ പ്രതിബിംബം റെറ്റിനയ്ക്ക് പിന്നിൽ രൂപപ്പെടുന്നു. കോൺവെക്സ് ലെൻസ് ഉപയോഗിച്ച് ഇത് പരിഹരിക്കാം.",
   },
   {
-    q: "What are the effects of light pollution? Write any four points.",
-    a: "Light pollution is the excessive and unwanted use of artificial light. Its effects include: 1. It makes astronomical observations difficult by brightening the night sky. 2. It can mislead migratory birds. 3. It affects the natural activities of nocturnal animals. 4. It can adversely affect human health. 5. It can cause difficulty during night driving.",
+    q: "അടുത്തുള്ള ഒരു വസ്തുവിനെ നോക്കുമ്പോൾ സിലിയറി പേശികൾ സങ്കോചിച്ചാൽ എന്തു സംഭവിക്കുന്നു?",
+    a: "സിലിയറി പേശികൾ സങ്കോചിക്കുമ്പോൾ കണ്ണിലെ ലെൻസിന്റെ വക്രത വർധിക്കുന്നു. അതിന്റെ ഫോക്കൽ ദൂരം കുറയുകയും പവർ കൂടുകയും ചെയ്യുന്നു. ഇതിലൂടെ അടുത്തുള്ള വസ്തുവിന്റെ പ്രതിബിംബം റെറ്റിനയിൽ വ്യക്തമായി രൂപപ്പെടുന്നു.",
+  },
+  {
+    q: "ആകാശം നീലനിറത്തിൽ കാണപ്പെടുന്നത് എന്തുകൊണ്ട്?",
+    a: "സൂര്യപ്രകാശം അന്തരീക്ഷത്തിലൂടെ കടന്നുപോകുമ്പോൾ അന്തരീക്ഷത്തിലെ ചെറിയ കണങ്ങളാൽ പ്രകീർണ്ണനത്തിന് വിധേയമാകുന്നു. വയലറ്റ്, ഇൻഡിഗോ, നീല തുടങ്ങിയ കുറഞ്ഞ തരംഗദൈർഘ്യമുള്ള നിറങ്ങൾ കൂടുതൽ പ്രകീർണ്ണനത്തിന് വിധേയമാകുന്നു. വിവിധ ദിശകളിൽനിന്നുള്ള പ്രകീർണ്ണിത നീലപ്രകാശം നമ്മുടെ കണ്ണുകളിൽ എത്തുന്നതിനാലാണ് ആകാശം നീലനിറത്തിൽ കാണപ്പെടുന്നത്.",
+  },
+  {
+    q: "ടിൻഡൽ പ്രഭാവം (Tyndall effect) എന്നാലെന്ത്?",
+    a: "പ്രകാശം ഒരു കൊളോയ്ഡൽ ദ്രാവകത്തിലൂടെയോ സസ്പെൻഷനിലൂടെയോ കടന്നുപോകുമ്പോൾ അതിലെ കണങ്ങൾ പ്രകാശത്തെ പ്രകീർണ്ണനം ചെയ്യുകയും പ്രകാശരശ്മിയുടെ പാത ദൃശ്യമാക്കുകയും ചെയ്യുന്നു. ഈ പ്രതിഭാസമാണ് ടിൻഡൽ പ്രഭാവം.",
   },
 ];
 
-const applicationQuestions = [
+const longQuestions: QA[] = [
   {
-    q: "A person can read a book clearly but cannot see the writing on a distant blackboard. Identify the defect and suggest a correction.",
-    a: "The person has myopia. It can be corrected using a concave lens of suitable power.",
+    q: "സൂര്യപ്രകാശം ഒരു സ്ഫടിക പ്രിസത്തിലൂടെ കടന്നുപോകുമ്പോൾ വർണ്ണരാജി രൂപപ്പെടുന്നത് വിശദീകരിക്കുക. വ്യത്യസ്ത നിറങ്ങൾ വ്യത്യസ്ത അളവിൽ വ്യതിചലിക്കുന്നത് എന്തുകൊണ്ട്?",
+    a: "വ്യത്യസ്ത നിറങ്ങൾ അടങ്ങിയ സംയുക്തപ്രകാശമാണ് സൂര്യപ്രകാശം. സൂര്യപ്രകാശത്തിന്റെ ഒരു നേർത്ത രശ്മി ചരിഞ്ഞ് സ്ഫടിക പ്രിസത്തിലൂടെ കടന്നുപോകുമ്പോൾ പ്രിസത്തിന്റെ രണ്ട് അപവർത്തനതലങ്ങളിലും അപവർത്തനം സംഭവിക്കുന്നു. വ്യത്യസ്ത നിറങ്ങൾക്ക് വ്യത്യസ്ത തരംഗദൈർഘ്യങ്ങളും സ്ഫടികത്തിലെ വ്യത്യസ്ത അപവർത്തനാങ്കങ്ങളുമാണുള്ളത്. അതിനാൽ അവ വ്യത്യസ്ത അളവിൽ വ്യതിചലിക്കുകയും വർണ്ണരാജിയായി വേർപിരിയുകയും ചെയ്യുന്നു. കുറഞ്ഞ തരംഗദൈർഘ്യമുള്ള വയലറ്റ് ഏറ്റവും കൂടുതൽ വ്യതിചലിക്കുന്നു. കൂടിയ തരംഗദൈർഘ്യമുള്ള ചുവപ്പ് ഏറ്റവും കുറവ് വ്യതിചലിക്കുന്നു. വർണ്ണരാജിയിലെ നിറങ്ങളുടെ ക്രമം വയലറ്റ്, ഇൻഡിഗോ, നീല, പച്ച, മഞ്ഞ, ഓറഞ്ച്, ചുവപ്പ് എന്നിങ്ങനെയാണ്.",
   },
   {
-    q: "A person can see distant objects clearly but finds it difficult to read a book held close to the eyes. Identify the defect and its correction.",
-    a: "The person has hypermetropia. It can be corrected using a convex lens of suitable power.",
+    q: "പ്രകാശത്തിന്റെ പ്രകീർണ്ണനവും ആകാശത്തിന്റെ നീലനിറവും വിശദീകരിക്കുക.",
+    a: "ഒരു മാധ്യമത്തിലെ കണങ്ങളുമായി പ്രകാശം ഇടപെടുമ്പോൾ പ്രകാശത്തിന്റെ ദിശയിൽ ക്രമരഹിതവും ഭാഗികവുമായ വ്യതിയാനം സംഭവിക്കുന്ന പ്രതിഭാസമാണ് പ്രകീർണ്ണനം. വളരെ ചെറിയ കണങ്ങളിൽ തട്ടുമ്പോൾ കുറഞ്ഞ തരംഗദൈർഘ്യമുള്ള നിറങ്ങൾ കൂടുതൽ പ്രകീർണ്ണനത്തിന് വിധേയമാകുന്നു. അന്തരീക്ഷത്തിൽ വയലറ്റ്, ഇൻഡിഗോ, നീല എന്നീ നിറങ്ങൾ കൂടുതൽ പ്രകീർണ്ണനത്തിന് വിധേയമാകുന്നു. വിവിധ ദിശകളിൽനിന്നുള്ള പ്രകീർണ്ണിത നീലപ്രകാശം നമ്മുടെ കണ്ണുകളിൽ എത്തുന്നതിനാൽ ആകാശം നീലനിറത്തിൽ കാണപ്പെടുന്നു.",
   },
   {
-    q: "A prism splits white light into seven colours. Which colour deviates most and which colour deviates least?",
-    a: "Violet deviates most and red deviates least.",
+    q: "സൂര്യോദയത്തിലും സൂര്യാസ്തമയത്തിലും സൂര്യൻ ചുവപ്പ്, ഓറഞ്ച് അല്ലെങ്കിൽ മഞ്ഞ നിറത്തിൽ കാണപ്പെടുന്നത് എന്തുകൊണ്ട്?",
+    a: "സൂര്യോദയത്തിലും സൂര്യാസ്തമയത്തിലും സൂര്യപ്രകാശം ഭൂമിയിൽ എത്തുന്നതിനുമുമ്പ് അന്തരീക്ഷത്തിലൂടെ കൂടുതൽ ദൂരം സഞ്ചരിക്കുന്നു. നീല, വയലറ്റ് തുടങ്ങിയ കുറഞ്ഞ തരംഗദൈർഘ്യമുള്ള നിറങ്ങൾ കൂടുതൽ പ്രകീർണ്ണനത്തിന് വിധേയമാകുകയും നേരിട്ടുള്ള പ്രകാശപാതയിൽനിന്ന് വ്യതിചലിക്കുകയും ചെയ്യുന്നു. ചുവപ്പ്, ഓറഞ്ച്, മഞ്ഞ എന്നീ നിറങ്ങൾ താരതമ്യേന കുറഞ്ഞ പ്രകീർണ്ണനത്തിന് വിധേയമാകുന്നതിനാൽ അവ കൂടുതൽ വ്യക്തമായി നമ്മുടെ കണ്ണുകളിൽ എത്തുന്നു. അതിനാലാണ് സൂര്യൻ ചുവപ്പ്, ഓറഞ്ച് അല്ലെങ്കിൽ മഞ്ഞ നിറത്തിൽ കാണപ്പെടുന്നത്.",
   },
   {
-    q: "Why is a rainbow always seen in the direction opposite to the Sun?",
-    a: "The water droplets producing the rainbow must be in the part of the sky opposite to the Sun so that the refracted, dispersed and internally reflected light from the droplets reaches the observer's eyes.",
+    q: "മനുഷ്യന്റെ കണ്ണിന്റെ പ്രവർത്തനവും ക്രമീകരണശേഷിയും വിശദീകരിക്കുക.",
+    a: "കണ്ണിലേക്ക് പ്രവേശിക്കുന്ന പ്രകാശം പ്രധാനമായും കോർണിയയിലും കണ്ണിലെ ലെൻസിലും അപവർത്തനത്തിന് വിധേയമാകുന്നു. ലെൻസ് റെറ്റിനയിൽ യഥാർത്ഥവും തലകീഴായതുമായ പ്രതിബിംബം രൂപപ്പെടുത്തുന്നു. റെറ്റിനയിലെ പ്രകാശസംവേദന കോശങ്ങൾ പ്രകാശത്തെ നാഡീസന്ദേശങ്ങളാക്കി മാറ്റുന്നു. ഈ സന്ദേശങ്ങൾ ദൃഷ്ടിനാഡി വഴി തലച്ചോറിലെത്തുന്നു. വ്യത്യസ്ത അകലങ്ങളിലുള്ള വസ്തുക്കളുടെ വ്യക്തമായ പ്രതിബിംബം റെറ്റിനയിൽ രൂപപ്പെടുന്നതിനായി സിലിയറി പേശികൾ കണ്ണിലെ ലെൻസിന്റെ വക്രതയും ഫോക്കൽ ദൂരവും മാറ്റുന്നു. ഈ കഴിവിനെയാണ് കണ്ണിന്റെ ക്രമീകരണശേഷി എന്നു പറയുന്നത്.",
   },
   {
-    q: "A red flower is viewed under green light. What colour will it appear? Why?",
-    a: "It appears dark because a red flower mainly reflects red light and absorbs most other colours. Green light falling on it does not provide red light to reflect.",
+    q: "ഹ്രസ്വദൃഷ്ടി, ദീർഘദൃഷ്ടി, പ്രെസ്ബയോപിയ എന്നിവ അവയുടെ പരിഹാരമാർഗങ്ങളോടൊപ്പം വിശദീകരിക്കുക.",
+    a: "ഹ്രസ്വദൃഷ്ടി എന്നത് അടുത്തുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണുകയും അകലെയുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയാതിരിക്കുകയും ചെയ്യുന്ന കാഴ്ചാവൈകല്യമാണ്. അകലെയുള്ള വസ്തുവിന്റെ പ്രതിബിംബം റെറ്റിനയ്ക്ക് മുന്നിൽ രൂപപ്പെടുന്നു. കോൺകേവ് ലെൻസ് ഉപയോഗിച്ച് ഇത് പരിഹരിക്കാം. ദീർഘദൃഷ്ടി എന്നത് അകലെയുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണുകയും അടുത്തുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയാതിരിക്കുകയും ചെയ്യുന്ന കാഴ്ചാവൈകല്യമാണ്. അടുത്തുള്ള വസ്തുവിന്റെ പ്രതിബിംബം റെറ്റിനയ്ക്ക് പിന്നിൽ രൂപപ്പെടുന്നു. കോൺവെക്സ് ലെൻസ് ഉപയോഗിച്ച് ഇത് പരിഹരിക്കാം. സിലിയറി പേശികളുടെ കാര്യക്ഷമത കുറയുകയും ക്രമീകരണശേഷി കുറയുകയും ചെയ്യുന്നതുമൂലം പ്രായം കൂടുന്നതിനനുസരിച്ച് ഉണ്ടാകുന്ന കാഴ്ചാവൈകല്യമാണ് പ്രെസ്ബയോപിയ. വ്യക്തിയുടെ കാഴ്ചാപ്രശ്നത്തിനനുസരിച്ച് അനുയോജ്യമായ തിരുത്തൽ ലെൻസുകൾ ഉപയോഗിക്കുന്നു.",
+  },
+  {
+    q: "പ്രകാശത്തിന്റെ നിറങ്ങളും ചായങ്ങളുടെ നിറങ്ങളും തമ്മിലുള്ള വ്യത്യാസം വിശദീകരിക്കുക.",
+    a: "പ്രകാശത്തിന്റെ പ്രാഥമിക വർണ്ണങ്ങൾ ചുവപ്പ്, പച്ച, നീല (RGB) എന്നിവയാണ്. ഈ നിറങ്ങൾ അനുയോജ്യമായ അളവിൽ ചേർത്താൽ മറ്റു നിറങ്ങൾ ലഭിക്കുന്നു. ചുവപ്പും പച്ചയും ചേർന്നാൽ മഞ്ഞയും പച്ചയും നീലയും ചേർന്നാൽ സയനും ചുവപ്പും നീലയും ചേർന്നാൽ മജന്തയും ലഭിക്കുന്നു. മൂന്ന് പ്രാഥമിക വർണ്ണങ്ങളും തുല്യ തീവ്രതയിൽ ചേർത്താൽ വെളുത്ത പ്രകാശം ലഭിക്കുന്നു. ചായങ്ങളുടെ കാര്യത്തിൽ സയൻ, മജന്ത, മഞ്ഞ (CMY) എന്നിവയാണ് പ്രാഥമിക വർണ്ണങ്ങൾ. ഇവയുടെ വിവിധ സംയോജനങ്ങൾ വെളുത്ത പ്രകാശത്തിലെ വ്യത്യസ്ത ഘടകവർണ്ണങ്ങളെ ആഗിരണം ചെയ്യുന്നു. അച്ചടിയിൽ കറുത്ത ചായവും ഉപയോഗിക്കുന്നു.",
+  },
+  {
+    q: "സുതാര്യമായ വർണ്ണ ഫിൽട്ടറുകൾ വ്യത്യസ്ത നിറങ്ങളിലുള്ള പ്രകാശത്തെ കടത്തിവിടുന്നത് എങ്ങനെയെന്ന് വിശദീകരിക്കുക.",
+    a: "ഒരു സുതാര്യമായ വർണ്ണ ഫിൽട്ടർ അതിന്റെ സ്വന്തം നിറത്തിലുള്ള പ്രകാശത്തെ കടത്തിവിടുകയും അതിന് രൂപം നൽകുന്ന ഘടകവർണ്ണങ്ങളെയും കടത്തിവിടുകയും ചെയ്യാം. ചുവപ്പ് ഫിൽട്ടർ ചുവപ്പ് പ്രകാശത്തെ കടത്തിവിടുകയും മറ്റു നിറങ്ങളിൽ ഭൂരിഭാഗവും ആഗിരണം ചെയ്യുകയും ചെയ്യുന്നു. മഞ്ഞ ഫിൽട്ടർ വെളുത്ത പ്രകാശത്തിലെ ചുവപ്പ്, പച്ച ഘടകങ്ങളെ കടത്തിവിടുന്നു. മജന്ത ഫിൽട്ടർ ചുവപ്പ്, നീല ഘടകങ്ങളെ കടത്തിവിടുന്നു. കടത്തിവിടാത്ത നിറങ്ങൾ ഫിൽട്ടർ ആഗിരണം ചെയ്യുന്നു.",
+  },
+  {
+    q: "പ്രകാശമലിനീകരണത്തിന്റെ ഫലങ്ങൾ എന്തെല്ലാമാണ്? ഏതെങ്കിലും നാല് പോയിന്റുകൾ എഴുതുക.",
+    a: "കൃത്രിമപ്രകാശത്തിന്റെ അമിതവും അനാവശ്യവുമായ ഉപയോഗമാണ് പ്രകാശമലിനീകരണം. ഇതിന്റെ ഫലങ്ങൾ: 1. രാത്രിയിലെ ആകാശത്തിന്റെ പ്രകാശം വർധിക്കുന്നതിനാൽ ജ്യോതിശാസ്ത്ര നിരീക്ഷണങ്ങൾ ബുദ്ധിമുട്ടിലാകുന്നു. 2. ദേശാടനപ്പക്ഷികളുടെ സഞ്ചാരദിശ തെറ്റാൻ ഇത് കാരണമാകുന്നു. 3. രാത്രിയിൽ സജീവമായ ജീവികളുടെ സ്വാഭാവിക പ്രവർത്തനങ്ങളെ ഇത് ബാധിക്കുന്നു. 4. മനുഷ്യരുടെ ആരോഗ്യത്തെ പ്രതികൂലമായി ബാധിക്കാം. 5. രാത്രികാല വാഹനയാത്രയിൽ ബുദ്ധിമുട്ടുകൾ ഉണ്ടാകാം.",
+  },
+];
+
+const applicationQuestions: QA[] = [
+  {
+    q: "ഒരു വ്യക്തിക്ക് പുസ്തകം വ്യക്തമായി വായിക്കാൻ കഴിയുന്നു. എന്നാൽ ദൂരെയുള്ള ബ്ലാക്ക്ബോർഡിലെ എഴുത്ത് വ്യക്തമായി കാണാൻ കഴിയുന്നില്ല. കാഴ്ചാവൈകല്യം തിരിച്ചറിഞ്ഞ് പരിഹാരമാർഗം നിർദേശിക്കുക.",
+    a: "ആ വ്യക്തിക്ക് ഹ്രസ്വദൃഷ്ടിയാണ്. അനുയോജ്യമായ പവറുള്ള കോൺകേവ് ലെൻസ് ഉപയോഗിച്ച് ഇത് പരിഹരിക്കാം.",
+  },
+  {
+    q: "ഒരു വ്യക്തിക്ക് അകലെയുള്ള വസ്തുക്കൾ വ്യക്തമായി കാണാൻ കഴിയുന്നു. എന്നാൽ കണ്ണിനോട് ചേർത്തുപിടിച്ച പുസ്തകം വായിക്കാൻ ബുദ്ധിമുട്ടുണ്ട്. കാഴ്ചാവൈകല്യം തിരിച്ചറിഞ്ഞ് പരിഹാരം എഴുതുക.",
+    a: "ആ വ്യക്തിക്ക് ദീർഘദൃഷ്ടിയാണ്. അനുയോജ്യമായ പവറുള്ള കോൺവെക്സ് ലെൻസ് ഉപയോഗിച്ച് ഇത് പരിഹരിക്കാം.",
+  },
+  {
+    q: "ഒരു പ്രിസം വെളുത്ത പ്രകാശത്തെ ഏഴ് നിറങ്ങളായി വേർപിരിക്കുന്നു. ഏറ്റവും കൂടുതൽ വ്യതിചലിക്കുന്ന നിറവും ഏറ്റവും കുറവ് വ്യതിചലിക്കുന്ന നിറവും ഏതെല്ലാമാണ്?",
+    a: "വയലറ്റ് ഏറ്റവും കൂടുതൽ വ്യതിചലിക്കുന്നു. ചുവപ്പ് ഏറ്റവും കുറവ് വ്യതിചലിക്കുന്നു.",
+  },
+  {
+    q: "മഴവില്ല് എപ്പോഴും സൂര്യന് എതിർദിശയിൽ കാണപ്പെടുന്നത് എന്തുകൊണ്ട്?",
+    a: "മഴവില്ല് രൂപപ്പെടുത്തുന്ന ജലകണങ്ങൾ സൂര്യന് എതിർവശത്തുള്ള ആകാശഭാഗത്തായിരിക്കണം. അപ്പോൾ ജലകണങ്ങളിൽ അപവർത്തനത്തിനും വർണ്ണവിക്ഷേപണത്തിനും ആന്തരിക പ്രതിഫലനത്തിനും വിധേയമായ പ്രകാശം നിരീക്ഷകന്റെ കണ്ണുകളിൽ എത്തുന്നു.",
+  },
+  {
+    q: "പച്ചപ്രകാശത്തിൽ ഒരു ചുവന്ന പൂവ് നോക്കിയാൽ അത് ഏത് നിറത്തിൽ കാണപ്പെടും? എന്തുകൊണ്ട്?",
+    a: "അത് ഇരുണ്ട നിറത്തിൽ കാണപ്പെടും. കാരണം, ചുവന്ന പൂവ് പ്രധാനമായും ചുവപ്പ് പ്രകാശത്തെ പ്രതിഫലിപ്പിക്കുകയും മറ്റു നിറങ്ങളിൽ ഭൂരിഭാഗവും ആഗിരണം ചെയ്യുകയും ചെയ്യുന്നു. അതിൽ പതിക്കുന്ന പച്ചപ്രകാശത്തിൽ പ്രതിഫലിപ്പിക്കാൻ ചുവപ്പ് പ്രകാശം ഇല്ല.",
   },
 ];
 
 const formulas = [
   {
-    name: "Speed of electromagnetic radiation in vacuum",
+    name: "ശൂന്യതയിലെ വൈദ്യുതകാന്തിക വികിരണത്തിന്റെ വേഗത",
     formula: "3 × 10⁸ m/s",
   },
   {
-    name: "Normal near point of a healthy eye",
+    name: "ആരോഗ്യമുള്ള കണ്ണിന്റെ സാധാരണ സമീപബിന്ദു",
     formula: "25 cm",
   },
   {
-    name: "Persistence of vision",
-    formula: "1/16 second",
+    name: "ദൃഷ്ടിസ്ഥായിത്വം",
+    formula: "1/16 സെക്കൻഡ്",
   },
 ];
 
 const quickFacts = [
-  "A prism deviates light towards its base.",
-  "Violet has the shortest wavelength and maximum deviation.",
-  "Red has the longest wavelength and minimum deviation.",
-  "The spectrum of sunlight contains seven visible colours.",
-  "Dispersion is the splitting of composite light into component colours.",
-  "A rainbow is formed by refraction, dispersion and internal reflection.",
-  "Red, Green and Blue are the primary colours of light.",
-  "Cyan, Magenta and Yellow are the primary dyes.",
-  "The normal near point of a healthy eye is 25 cm.",
-  "Myopia is corrected using a concave lens.",
-  "Hypermetropia is corrected using a convex lens.",
-  "The sky appears blue due to scattering of shorter wavelength light.",
+  "പ്രിസം പ്രകാശത്തെ അതിന്റെ പാദഭാഗത്തേക്ക് വ്യതിചലിപ്പിക്കുന്നു.",
+  "വയലറ്റിന് ഏറ്റവും കുറഞ്ഞ തരംഗദൈർഘ്യവും ഏറ്റവും കൂടിയ വ്യതിചലനവുമാണ്.",
+  "ചുവപ്പിന് ഏറ്റവും കൂടിയ തരംഗദൈർഘ്യവും ഏറ്റവും കുറഞ്ഞ വ്യതിചലനവുമാണ്.",
+  "സൂര്യപ്രകാശത്തിന്റെ വർണ്ണരാജിയിൽ ഏഴ് ദൃശ്യവർണ്ണങ്ങളുണ്ട്.",
+  "സംയുക്തപ്രകാശം ഘടകവർണ്ണങ്ങളായി വേർപിരിയുന്ന പ്രതിഭാസമാണ് വർണ്ണവിക്ഷേപണം.",
+  "അപവർത്തനം, വർണ്ണവിക്ഷേപണം, ആന്തരിക പ്രതിഫലനം എന്നിവയിലൂടെയാണ് മഴവില്ല് രൂപപ്പെടുന്നത്.",
+  "ചുവപ്പ്, പച്ച, നീല എന്നിവയാണ് പ്രകാശത്തിന്റെ പ്രാഥമിക വർണ്ണങ്ങൾ.",
+  "സയൻ, മജന്ത, മഞ്ഞ എന്നിവയാണ് ചായങ്ങളുടെ പ്രാഥമിക വർണ്ണങ്ങൾ.",
+  "ആരോഗ്യമുള്ള കണ്ണിന്റെ സാധാരണ സമീപബിന്ദു 25 സെന്റിമീറ്ററാണ്.",
+  "ഹ്രസ്വദൃഷ്ടി കോൺകേവ് ലെൻസ് ഉപയോഗിച്ച് പരിഹരിക്കുന്നു.",
+  "ദീർഘദൃഷ്ടി കോൺവെക്സ് ലെൻസ് ഉപയോഗിച്ച് പരിഹരിക്കുന്നു.",
+  "കുറഞ്ഞ തരംഗദൈർഘ്യമുള്ള പ്രകാശത്തിന്റെ പ്രകീർണ്ണനമാണ് ആകാശത്തിന് നീലനിറം നൽകുന്നത്.",
+];
+
+const definitions = [
+  {
+    term: "വർണ്ണരാജി (Spectrum)",
+    desc: "വെളുത്ത പ്രകാശത്തിലെ ഘടകവർണ്ണങ്ങൾ ക്രമമായി വിന്യസിച്ചിരിക്കുന്നതാണ് വർണ്ണരാജി.",
+  },
+  {
+    term: "വർണ്ണവിക്ഷേപണം (Dispersion)",
+    desc: "സംയുക്തപ്രകാശം അതിലെ ഘടകവർണ്ണങ്ങളായി വേർപിരിയുന്ന പ്രതിഭാസമാണ് വർണ്ണവിക്ഷേപണം.",
+  },
+  {
+    term: "വർണ്ണങ്ങളുടെ പുനഃസംയോജനം (Recombination)",
+    desc: "വേർപിരിഞ്ഞ ഘടകവർണ്ണങ്ങളെ വീണ്ടും സംയോജിപ്പിച്ച് വെളുത്ത പ്രകാശം ഉണ്ടാക്കുന്ന പ്രക്രിയയാണ് വർണ്ണങ്ങളുടെ പുനഃസംയോജനം.",
+  },
+  {
+    term: "വൈദ്യുതകാന്തിക വർണ്ണരാജി (Electromagnetic Spectrum)",
+    desc: "വൈദ്യുതകാന്തിക വികിരണങ്ങളുടെ ക്രമമായ വിന്യാസമാണ് വൈദ്യുതകാന്തിക വർണ്ണരാജി.",
+  },
+  {
+    term: "ദൃഷ്ടിസ്ഥായിത്വം (Persistence of Vision)",
+    desc: "ഒരു വസ്തുവിനെ കാഴ്ചാമണ്ഡലത്തിൽ നിന്ന് നീക്കം ചെയ്തതിനുശേഷവും അതിന്റെ ദൃശ്യാനുഭവം ഏകദേശം 1/16 സെക്കൻഡ് നേരം നിലനിൽക്കുന്ന പ്രതിഭാസമാണ് ദൃഷ്ടിസ്ഥായിത്വം.",
+  },
+  {
+    term: "പ്രകീർണ്ണനം (Scattering)",
+    desc: "ഒരു മാധ്യമത്തിലെ കണങ്ങളിൽ തട്ടുമ്പോൾ പ്രകാശത്തിന്റെ ദിശയിൽ ക്രമരഹിതവും ഭാഗികവുമായ വ്യതിയാനം സംഭവിക്കുന്ന പ്രതിഭാസമാണ് പ്രകീർണ്ണനം.",
+  },
+  {
+    term: "ടിൻഡൽ പ്രഭാവം (Tyndall Effect)",
+    desc: "കൊളോയ്ഡൽ ദ്രാവകത്തിലെയോ സസ്പെൻഷനിലെയോ കണങ്ങൾ പ്രകാശത്തെ പ്രകീർണ്ണനം ചെയ്ത് പ്രകാശരശ്മിയുടെ പാത ദൃശ്യമാക്കുന്ന പ്രതിഭാസമാണ് ടിൻഡൽ പ്രഭാവം.",
+  },
+  {
+    term: "ക്രമീകരണശേഷി (Power of Accommodation)",
+    desc: "വ്യത്യസ്ത അകലങ്ങളിലുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണുന്നതിനായി കണ്ണിലെ ലെൻസിന്റെ ഫോക്കൽ ദൂരം ക്രമീകരിക്കാനുള്ള കഴിവാണ് ക്രമീകരണശേഷി.",
+  },
+  {
+    term: "സമീപബിന്ദു (Near Point)",
+    desc: "ഒരു വസ്തുവിനെ വ്യക്തമായി കാണാൻ കഴിയുന്ന ഏറ്റവും അടുത്തുള്ള ബിന്ദുവാണ് സമീപബിന്ദു.",
+  },
+  {
+    term: "ദൂരബിന്ദു (Far Point)",
+    desc: "ഒരു വസ്തുവിനെ വ്യക്തമായി കാണാൻ കഴിയുന്ന ഏറ്റവും അകലെയുള്ള ബിന്ദുവാണ് ദൂരബിന്ദു. സാധാരണ കണ്ണിന് ഇത് അനന്തതയായി കണക്കാക്കുന്നു.",
+  },
+];
+
+const spectrum = [
+  "ഗാമാ കിരണങ്ങൾ",
+  "എക്സ്-കിരണങ്ങൾ",
+  "അൾട്രാവയലറ്റ് കിരണങ്ങൾ",
+  "ദൃശ്യപ്രകാശം",
+  "ഇൻഫ്രാറെഡ് കിരണങ്ങൾ",
+  "മൈക്രോവേവ്",
+  "റേഡിയോ തരംഗങ്ങൾ",
+];
+
+const colourCombinations = [
+  ["ചുവപ്പ് + പച്ച", "മഞ്ഞ"],
+  ["പച്ച + നീല", "സയൻ"],
+  ["ചുവപ്പ് + നീല", "മജന്ത"],
+  ["ചുവപ്പ് + പച്ച + നീല", "വെളുപ്പ്"],
+];
+
+const complementaryColours = [
+  ["മഞ്ഞ", "നീല"],
+  ["മജന്ത", "പച്ച"],
+  ["സയൻ", "ചുവപ്പ്"],
+];
+
+const differences = [
+  ["ഹ്രസ്വദൃഷ്ടി", "ദീർഘദൃഷ്ടി"],
+  ["അടുത്തുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാം", "അകലെയുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാം"],
+  ["അകലെയുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയില്ല", "അടുത്തുള്ള വസ്തുക്കളെ വ്യക്തമായി കാണാൻ കഴിയില്ല"],
+  ["പ്രതിബിംബം റെറ്റിനയ്ക്ക് മുന്നിൽ രൂപപ്പെടുന്നു", "പ്രതിബിംബം റെറ്റിനയ്ക്ക് പിന്നിൽ രൂപപ്പെടുന്നു"],
+  ["കോൺകേവ് ലെൻസ് ഉപയോഗിച്ച് പരിഹരിക്കുന്നു", "കോൺവെക്സ് ലെൻസ് ഉപയോഗിച്ച് പരിഹരിക്കുന്നു"],
+];
+
+const faqs: QA[] = [
+  {
+    q: "SSLC ഫിസിക്സ് മൂന്നാം അധ്യായത്തിന്റെ പേര് എന്താണ്?",
+    a: "നിറങ്ങളുടെ ലോകവും കാഴ്ചയും (The World of Colours and Vision).",
+  },
+  {
+    q: "ഏറ്റവും കൂടിയ തരംഗദൈർഘ്യമുള്ള നിറം ഏതാണ്?",
+    a: "ചുവപ്പ്.",
+  },
+  {
+    q: "ഹ്രസ്വദൃഷ്ടി പരിഹരിക്കാൻ ഏത് തരം ലെൻസാണ് ഉപയോഗിക്കുന്നത്?",
+    a: "കോൺകേവ് ലെൻസ്.",
+  },
+  {
+    q: "ആകാശത്തിന് നീലനിറം ലഭിക്കുന്നതിന് കാരണമെന്ത്?",
+    a: "അന്തരീക്ഷത്തിലെ കണങ്ങൾ സൂര്യപ്രകാശത്തിലെ കുറഞ്ഞ തരംഗദൈർഘ്യമുള്ള ഘടകവർണ്ണങ്ങളെ കൂടുതൽ പ്രകീർണ്ണനം ചെയ്യുന്നതാണ് കാരണം.",
+  },
+  {
+    q: "ആരോഗ്യമുള്ള കണ്ണിന്റെ സാധാരണ ദൂരബിന്ദു എത്രയാണ്?",
+    a: "അനന്തത (Infinity).",
+  },
+];
+
+const studyTips = [
+  "വർണ്ണരാജിയിലെ നിറങ്ങളുടെ ക്രമവും അവയുടെ വ്യതിചലനവും പഠിക്കുക.",
+  "മഴവില്ലിന്റെ രൂപീകരണവും പ്രിസത്തിലൂടെയുള്ള പ്രകാശത്തിന്റെ പാതയും പരിശീലിക്കുക.",
+  "പ്രാഥമിക വർണ്ണങ്ങൾ, ദ്വിതീയ വർണ്ണങ്ങൾ, പൂരകവർണ്ണങ്ങൾ എന്നിവ മനഃപാഠമാക്കുക.",
+  "പ്രകീർണ്ണനം, ടിൻഡൽ പ്രഭാവം, ആകാശത്തിന്റെയും സൂര്യന്റെയും നിറങ്ങൾക്ക് പിന്നിലെ കാരണങ്ങൾ എന്നിവ മനസ്സിലാക്കുക.",
+  "ഹ്രസ്വദൃഷ്ടി, ദീർഘദൃഷ്ടി എന്നിവയുമായി ബന്ധപ്പെട്ട രശ്മി രേഖാചിത്രങ്ങൾ പരിശീലിക്കുക.",
+];
+
+const topics = [
+  "വർണ്ണവിക്ഷേപണവും വർണ്ണരാജിയും",
+  "മഴവില്ലും വർണ്ണങ്ങളുടെ പുനഃസംയോജനവും",
+  "പ്രാഥമിക, ദ്വിതീയ വർണ്ണങ്ങൾ",
+  "പ്രകീർണ്ണനവും ടിൻഡൽ പ്രഭാവവും",
+  "കണ്ണും ക്രമീകരണശേഷിയും",
+  "ഹ്രസ്വദൃഷ്ടി, ദീർഘദൃഷ്ടി, പ്രെസ്ബയോപിയ",
+];
+
+const keyTopics = [
+  "പ്രിസത്തിലൂടെയുള്ള അപവർത്തനം",
+  "പ്രകാശത്തിന്റെ വർണ്ണവിക്ഷേപണം",
+  "മഴവില്ല്",
+  "വർണ്ണങ്ങളുടെ പുനഃസംയോജനം",
+  "വൈദ്യുതകാന്തിക വർണ്ണരാജി",
+  "പ്രാഥമിക, ദ്വിതീയ വർണ്ണങ്ങൾ",
+  "ദൃഷ്ടിസ്ഥായിത്വം",
+  "പ്രകീർണ്ണനവും ടിൻഡൽ പ്രഭാവവും",
+  "കാഴ്ചാവൈകല്യങ്ങളും പരിഹാരവും",
 ];
 
 const chapters = [
-  { title: "Chapter 1 – Sound Waves", href: "/sslc/physics/chapter-1" },
-  { title: "Chapter 2 – Lenses", href: "/sslc/physics/chapter-2" },
-  { title: "Chapter 3 – The World of Colours and Vision", href: "/sslc/physics/chapter-3" },
-  { title: "Chapter 4 – Coming Soon", href: "/sslc/physics" },
-  { title: "Chapter 5 – Coming Soon", href: "/sslc/physics" },
+  { title: "അധ്യായം 1 – ശബ്ദതരംഗങ്ങൾ", href: "/sslc/physics/chapter-1" },
+  { title: "അധ്യായം 2 – ലെൻസുകൾ", href: "/sslc/physics/chapter-2" },
+  {
+    title: "അധ്യായം 3 – നിറങ്ങളുടെ ലോകവും കാഴ്ചയും",
+    href: "/sslc/physics/chapter-3",
+  },
+  { title: "അധ്യായം 4 – ഉടൻ ലഭ്യമാകും", href: "/sslc/physics" },
+  { title: "അധ്യായം 5 – ഉടൻ ലഭ്യമാകും", href: "/sslc/physics" },
 ];
 
 const subjects = [
-  { title: "Physics", href: "/sslc/physics" },
-  { title: "Chemistry", href: "/sslc/chemistry" },
-  { title: "Biology", href: "/sslc/biology" },
-  { title: "Mathematics", href: "/sslc/maths" },
-  { title: "Social Science", href: "/sslc/social-science" },
-  { title: "English", href: "/sslc/english" },
-  { title: "Malayalam 1", href: "/sslc/malayalam-1" },
-  { title: "Malayalam 2", href: "/sslc/malayalam-2" },
-  { title: "Hindi", href: "/sslc/hindi" },
+  { title: "ഫിസിക്സ്", href: "/sslc/physics" },
+  { title: "കെമിസ്ട്രി", href: "/sslc/chemistry" },
+  { title: "ബയോളജി", href: "/sslc/biology" },
+  { title: "ഗണിതം", href: "/sslc/maths" },
+  { title: "സോഷ്യൽ സയൻസ്", href: "/sslc/social-science" },
+  { title: "ഇംഗ്ലീഷ്", href: "/sslc/english" },
+  { title: "മലയാളം 1", href: "/sslc/malayalam-1" },
+  { title: "മലയാളം 2", href: "/sslc/malayalam-2" },
+  { title: "ഹിന്ദി", href: "/sslc/hindi" },
 ];
 
 function QuestionSection({
   title,
-  subtitle,
   questions,
 }: {
   title: string;
-  subtitle: string;
-  questions: { q: string; a: string }[];
+  questions: QA[];
 }) {
   return (
-    <section className="mb-8 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-      <div className="border-b border-slate-200 bg-gradient-to-r from-indigo-50 to-blue-50 px-5 py-4">
-        <h2 className="text-lg font-extrabold text-slate-900">{title}</h2>
-        <p className="mt-1 text-sm text-slate-600">{subtitle}</p>
-      </div>
-      <div className="divide-y divide-slate-100">
-        {questions.map((item, index) => (
-          <details key={index} className="group px-5 py-4">
-            <summary className="flex cursor-pointer list-none items-start gap-3 font-semibold text-slate-800 marker:hidden">
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-xs font-bold text-indigo-700">
-                {index + 1}
-              </span>
-              <span className="flex-1 pt-1 text-sm leading-6">{item.q}</span>
-              <span className="mt-1 text-indigo-600 transition-transform group-open:rotate-180">
-                ▼
-              </span>
-            </summary>
-            <div className="ml-10 mt-3 rounded-xl border border-blue-100 bg-blue-50/70 p-4 text-sm leading-7 text-slate-700">
-              <span className="mb-1 block font-bold text-indigo-700">
-                Answer
-              </span>
-              {item.a}
-            </div>
-          </details>
-        ))}
-      </div>
+    <section className="space-y-2">
+      <h3 className="mb-2 rounded-lg bg-slate-100 px-3 py-2 text-sm font-extrabold text-slate-800 dark:bg-gray-800 dark:text-gray-100">
+        {title}
+      </h3>
+
+      {questions.map((item, index) => (
+        <details
+          key={index}
+          className="group rounded-xl border border-slate-200 bg-white dark:border-gray-700 dark:bg-gray-900"
+        >
+          <summary className="flex cursor-pointer list-none items-start gap-3 p-3.5 text-sm font-semibold text-slate-800 marker:hidden dark:text-gray-100">
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-blue-100 text-xs font-bold text-blue-700 dark:bg-blue-900/50 dark:text-blue-300">
+              {index + 1}
+            </span>
+
+            <span className="flex-1 leading-6">{item.q}</span>
+
+            <span className="mt-1 shrink-0 text-xs text-blue-600 transition-transform group-open:rotate-180 dark:text-blue-400">
+              ▼
+            </span>
+          </summary>
+
+          <div className="border-t border-slate-100 px-4 py-3 text-sm leading-7 text-slate-600 dark:border-gray-800 dark:text-gray-300">
+            <span className="font-bold text-blue-700 dark:text-blue-400">
+              ഉത്തരം:{" "}
+            </span>
+            {item.a}
+          </div>
+        </details>
+      ))}
     </section>
   );
 }
 
 export default function PhysicsChapter3Page() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
-      <div className="bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-3 text-sm text-slate-500">
-          <Link href="/" className="hover:text-indigo-600">
-            Home
+    <main className="min-h-screen bg-slate-50 px-3 py-5 text-slate-800 dark:bg-gray-950 dark:text-gray-100 sm:px-6 sm:py-7">
+      <div className="mx-auto max-w-6xl">
+        <div className="mb-4 text-xs text-slate-500 dark:text-gray-400 sm:text-sm">
+          <Link href="/" className="hover:text-blue-700">
+            ഹോം
           </Link>
           <span className="mx-2">/</span>
-          <Link href="/sslc" className="hover:text-indigo-600">
+          <Link href="/sslc" className="hover:text-blue-700">
             SSLC
           </Link>
           <span className="mx-2">/</span>
-          <Link href="/sslc/physics" className="hover:text-indigo-600">
-            Physics
+          <Link href="/sslc/physics" className="hover:text-blue-700">
+            ഫിസിക്സ്
           </Link>
           <span className="mx-2">/</span>
-          <span className="font-semibold text-indigo-700">Chapter 3</span>
+          <span className="font-semibold text-blue-700 dark:text-blue-400">
+            അധ്യായം 3
+          </span>
         </div>
-      </div>
 
-      <section className="relative overflow-hidden bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 text-white">
-        <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full bg-blue-400/20 blur-3xl" />
-        <div className="absolute -bottom-28 left-1/3 h-72 w-72 rounded-full bg-indigo-300/20 blur-3xl" />
-        <div className="relative mx-auto max-w-7xl px-4 py-12 md:py-16">
-          <div className="max-w-3xl">
-            <span className="inline-flex rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-blue-100">
-              Kerala SSLC Physics · Class 10
-            </span>
-            <h1 className="mt-5 text-3xl font-black leading-tight md:text-5xl">
-              The World of Colours and Vision
-            </h1>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-indigo-100 md:text-lg">
-              Chapter 3 Notes, Important Questions and Answers, Textbook
-              Resources and Quick Revision for Kerala State Syllabus SSLC
-              Physics.
-            </p>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href="#important-questions"
-                className="rounded-xl bg-white px-5 py-3 text-sm font-bold text-indigo-800 shadow-lg transition hover:-translate-y-0.5 hover:bg-blue-50"
-              >
-                Study Questions
-              </a>
-              <a
-                href="#quick-revision"
-                className="rounded-xl border border-white/40 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20"
-              >
-                Quick Revision
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-9 lg:grid-cols-[minmax(0,1fr)_310px]">
-        <article className="min-w-0">
-          <section className="mb-8 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm md:p-6">
-            <div className="mb-3 flex items-center gap-2">
-              <span className="h-7 w-1.5 rounded-full bg-indigo-600" />
-              <h2 className="text-xl font-extrabold text-slate-900">
-                About This Chapter
-              </h2>
-            </div>
-            <p className="text-sm leading-7 text-slate-600">
-              In this chapter, we explore the nature of colours, dispersion of
-              sunlight, formation of rainbows, electromagnetic radiation,
-              scattering of light and the science of human vision. You will
-              also learn about the structure and function of the eye, defects
-              of vision and their corrections.
-            </p>
-            <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              {[
-                "Dispersion and spectrum",
-                "Rainbow and recombination",
-                "Primary and secondary colours",
-                "Scattering and Tyndall effect",
-                "Eye and power of accommodation",
-                "Myopia, hypermetropia and presbyopia",
-              ].map((topic) => (
-                <div
-                  key={topic}
-                  className="flex items-center gap-2 rounded-xl bg-indigo-50 px-3 py-3 text-sm font-semibold text-indigo-800"
-                >
-                  <span className="text-indigo-500">✓</span>
-                  {topic}
-                </div>
-              ))}
-            </div>
-          </section>
-
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <div className="mb-4">
-              <h2 className="text-xl font-extrabold text-slate-900">
-                SSLC Physics Chapter 3 Textbook PDF
-              </h2>
-              <p className="mt-1 text-sm leading-6 text-slate-500">
-                Select your medium to access the Kerala State Syllabus Physics
-                textbook.
-              </p>
-            </div>
-            <div className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-2xl border border-indigo-100 bg-gradient-to-br from-indigo-50 to-white p-5">
-                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-600 text-xl text-white">
-                  📘
-                </div>
-                <h3 className="font-extrabold text-slate-900">
-                  English Medium
-                </h3>
-                <p className="mt-1 text-sm text-slate-500">
-                  Physics textbook – English
-                </p>
-                <a
-                  href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-ENG.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-indigo-700"
-                >
-                  View / Download PDF
-                </a>
+        <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
+          <div className="space-y-6 lg:col-span-8">
+            {/* Chapter Hero */}
+            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-950 via-blue-800 to-indigo-700 px-5 py-8 text-white shadow-lg sm:px-9 sm:py-10">
+              <div className="absolute -right-3 -top-5 text-8xl opacity-10 sm:text-9xl">
+                🔊
               </div>
-              <div className="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 to-white p-5">
-                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-xl text-white">
-                  📗
-                </div>
-                <h3 className="font-extrabold text-slate-900">
-                  Malayalam Medium
-                </h3>
-                <p className="mt-1 text-sm text-slate-500">
-                  Physics textbook – Malayalam
+
+              <div className="relative">
+                <span className="inline-flex rounded-full border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-blue-100">
+                  SSLC ഫിസിക്സ് · ക്ലാസ് 10
+                </span>
+
+                <h1 className="mt-4 max-w-2xl text-3xl font-extrabold leading-tight sm:text-4xl">
+                  അധ്യായം 3 – നിറങ്ങളുടെ ലോകവും കാഴ്ചയും
+                </h1>
+
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-blue-100 sm:text-base">
+                  വർണ്ണവിക്ഷേപണം, വർണ്ണരാജി, മഴവില്ല്, വൈദ്യുതകാന്തിക വികിരണം,
+                  പ്രകീർണ്ണനം, മനുഷ്യന്റെ കാഴ്ച എന്നിവ പ്രധാന ചോദ്യോത്തരങ്ങളിലൂടെ
+                  പഠിക്കാം.
                 </p>
-                <a
-                  href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-MAL.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-blue-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-blue-700"
-                >
-                  View / Download PDF
-                </a>
+
+                <div className="mt-6 flex flex-wrap gap-2">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    50 പ്രധാന ചോദ്യങ്ങൾ
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    മലയാളം & ഇംഗ്ലീഷ്
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    കേരള സംസ്ഥാന സിലബസ്
+                  </span>
+                </div>
               </div>
-            </div>
-            <p className="mt-3 text-xs leading-5 text-slate-400">
-              Textbook links are provided for study reference. If a PDF link
-              does not open, check the textbook source for the latest file.
-            </p>
-          </section>
+            </section>
 
-          <section id="important-questions" className="scroll-mt-5">
-            <div className="mb-5">
-              <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">
-                Exam Preparation
+            {/* Textbook PDF */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                SCERT ക്ലാസ് 10 പാഠപുസ്തകം
               </span>
-              <h2 className="mt-1 text-2xl font-black text-slate-900">
-                Important Questions and Answers
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                നിറങ്ങളുടെ ലോകവും കാഴ്ചയും – ഫിസിക്സ് പാഠപുസ്തക PDF
               </h2>
-              <p className="mt-2 text-sm leading-6 text-slate-500">
-                Practise these chapter-based questions to revise important
-                concepts for the SSLC Physics examination.
+
+              <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-gray-400">
+                കേരള സംസ്ഥാന സിലബസ് SSLC ഫിസിക്സ് പാഠപുസ്തകം കാണുന്നതിനും
+                ഡൗൺലോഡ് ചെയ്യുന്നതിനും മീഡിയം തിരഞ്ഞെടുക്കുക.
               </p>
-            </div>
 
-            <QuestionSection
-              title="1 Mark Questions and Answers"
-              subtitle="Definitions, basic concepts and direct questions"
-              questions={oneMark}
-            />
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-xl text-white">
+                    📘
+                  </div>
 
-            <QuestionSection
-              title="2 Mark Questions and Answers"
-              subtitle="Short explanations and concept-based questions"
-              questions={twoMark}
-            />
+                  <h3 className="mt-3 font-extrabold text-slate-900 dark:text-white">
+                    ഇംഗ്ലീഷ് മീഡിയം
+                  </h3>
 
-            <QuestionSection
-              title="3 Mark Questions and Answers"
-              subtitle="Important explanations and application of concepts"
-              questions={threeMark}
-            />
-
-            <QuestionSection
-              title="4 & 5 Mark Questions and Answers"
-              subtitle="Detailed answers for descriptive questions"
-              questions={longQuestions}
-            />
-
-            <QuestionSection
-              title="Application-Based Questions"
-              subtitle="Apply the concepts in real-life situations"
-              questions={applicationQuestions}
-            />
-          </section>
-
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <div className="mb-4">
-              <span className="text-xs font-bold uppercase tracking-widest text-blue-600">
-                Important Concepts
-              </span>
-              <h2 className="mt-1 text-xl font-extrabold text-slate-900">
-                Important Definitions
-              </h2>
-            </div>
-            <div className="space-y-3">
-              {[
-                {
-                  term: "Spectrum",
-                  desc: "The orderly arrangement of component colours in white light.",
-                },
-                {
-                  term: "Dispersion",
-                  desc: "The splitting up of composite light into its component colours.",
-                },
-                {
-                  term: "Recombination",
-                  desc: "The combination of dispersed component colours to produce white light.",
-                },
-                {
-                  term: "Electromagnetic Spectrum",
-                  desc: "The orderly distribution of electromagnetic radiations.",
-                },
-                {
-                  term: "Persistence of Vision",
-                  desc: "The visual experience of an object persists for about 1/16 of a second after it is removed from the field of vision.",
-                },
-                {
-                  term: "Scattering",
-                  desc: "The irregular and partial directional deviation of light when it encounters particles in a medium.",
-                },
-                {
-                  term: "Tyndall Effect",
-                  desc: "The scattering of light by particles in a colloidal liquid or suspension, making the path of light visible.",
-                },
-                {
-                  term: "Power of Accommodation",
-                  desc: "The ability of the eye to adjust the focal length of its lens to see objects at different distances clearly.",
-                },
-                {
-                  term: "Near Point",
-                  desc: "The nearest point at which an object can be seen clearly.",
-                },
-                {
-                  term: "Far Point",
-                  desc: "The farthest point at which an object can be seen clearly. For a normal eye, it is considered infinity.",
-                },
-              ].map((item) => (
-                <div
-                  key={item.term}
-                  className="rounded-xl border border-slate-100 bg-slate-50 p-4"
-                >
-                  <h3 className="font-bold text-indigo-800">{item.term}</h3>
-                  <p className="mt-1 text-sm leading-6 text-slate-600">
-                    {item.desc}
+                  <p className="mt-1 text-sm text-slate-500 dark:text-gray-400">
+                    ഫിസിക്സ് പാഠപുസ്തകം – ഇംഗ്ലീഷ്
                   </p>
-                </div>
-              ))}
-            </div>
-          </section>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Electromagnetic Spectrum
-            </h2>
-            <p className="mt-2 text-sm leading-7 text-slate-600">
-              The electromagnetic spectrum includes different types of
-              electromagnetic radiations arranged according to wavelength.
-              The order of increasing wavelength is:
-            </p>
-            <div className="mt-4 overflow-x-auto rounded-xl border border-indigo-100">
-              <div className="min-w-[520px]">
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-ENG.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-gray-600 dark:bg-gray-900 dark:text-blue-300"
+                    >
+                      PDF കാണുക
+                    </a>
+
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-ENG.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      download
+                      className="rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                    >
+                      ഡൗൺലോഡ്
+                    </a>
+                  </div>
+                </div>
+
+                <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-xl text-white">
+                    📗
+                  </div>
+
+                  <h3 className="mt-3 font-extrabold text-slate-900 dark:text-white">
+                    മലയാളം മീഡിയം
+                  </h3>
+
+                  <p className="mt-1 text-sm text-slate-500 dark:text-gray-400">
+                    ഫിസിക്സ് പാഠപുസ്തകം – മലയാളം
+                  </p>
+
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-MAL.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-gray-600 dark:bg-gray-900 dark:text-blue-300"
+                    >
+                      PDF കാണുക
+                    </a>
+
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-MAL.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      download
+                      className="rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                    >
+                      ഡൗൺലോഡ്
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <p className="mt-3 text-xs leading-5 text-slate-400">
+                പഠനാവശ്യത്തിനായി പാഠപുസ്തക ലിങ്കുകൾ നൽകിയിരിക്കുന്നു. PDF ലിങ്ക്
+                തുറക്കുന്നില്ലെങ്കിൽ ഏറ്റവും പുതിയ ഫയലിനായി പാഠപുസ്തകത്തിന്റെ
+                ഉറവിടം പരിശോധിക്കുക.
+              </p>
+            </section>
+
+            {/* Important Questions */}
+            <section
+              id="important-questions"
+              className="scroll-mt-5 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                അധ്യായം തിരിച്ചുള്ള പഠനസാമഗ്രികൾ
+              </span>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                നിറങ്ങളുടെ ലോകവും കാഴ്ചയും – പ്രധാന ചോദ്യങ്ങളും ഉത്തരങ്ങളും
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-gray-400">
+                SSLC ഫിസിക്സ് പരീക്ഷയ്ക്കായി പ്രധാന ആശയങ്ങൾ ആവർത്തിച്ച്
+                പഠിക്കുന്നതിന് ഈ അധ്യായത്തിലെ ചോദ്യങ്ങളും ഉത്തരങ്ങളും പരിശീലിക്കുക.
+              </p>
+
+              <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-5">
                 {[
-                  "Gamma rays",
-                  "X-rays",
-                  "Ultraviolet rays",
-                  "Visible light",
-                  "Infrared rays",
-                  "Microwaves",
-                  "Radio waves",
-                ].map((radiation, index) => (
+                  { number: "15", label: "1 മാർക്ക്" },
+                  { number: "12", label: "2 മാർക്ക്" },
+                  { number: "10", label: "3 മാർക്ക്" },
+                  { number: "8", label: "4 / 5 മാർക്ക്" },
+                  { number: "5", label: "പ്രയോഗാധിഷ്ഠിതം" },
+                ].map((item) => (
                   <div
-                    key={radiation}
-                    className={
-                      "flex items-center justify-between border-b border-indigo-100 px-4 py-3 last:border-0 " +
-                      (index % 2 === 0 ? "bg-indigo-50/70" : "bg-white")
-                    }
+                    key={item.label}
+                    className="rounded-xl bg-blue-50 p-3 text-center dark:bg-gray-800"
                   >
-                    <span className="text-sm font-semibold text-slate-800">
-                      {index + 1}. {radiation}
+                    <div className="text-2xl font-extrabold text-blue-800 dark:text-blue-300">
+                      {item.number}
+                    </div>
+                    <div className="mt-1 text-xs font-semibold text-slate-600 dark:text-gray-400">
+                      {item.label}
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-6 space-y-5">
+                <QuestionSection
+                  title="1 മാർക്ക് ചോദ്യങ്ങളും ഉത്തരങ്ങളും"
+                  questions={oneMark}
+                />
+
+                <QuestionSection
+                  title="2 മാർക്ക് ചോദ്യങ്ങളും ഉത്തരങ്ങളും"
+                  questions={twoMark}
+                />
+
+                <QuestionSection
+                  title="3 മാർക്ക് ചോദ്യങ്ങളും ഉത്തരങ്ങളും"
+                  questions={threeMark}
+                />
+
+                <QuestionSection
+                  title="4 & 5 മാർക്ക് ചോദ്യങ്ങളും ഉത്തരങ്ങളും"
+                  questions={longQuestions}
+                />
+
+                <QuestionSection
+                  title="പ്രയോഗാധിഷ്ഠിത ചോദ്യങ്ങൾ"
+                  questions={applicationQuestions}
+                />
+              </div>
+            </section>
+
+            {/* Chapter Overview */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                അധ്യായത്തിന്റെ സംഗ്രഹം
+              </span>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                SSLC ഫിസിക്സ് അധ്യായം 3 – നിറങ്ങളുടെ ലോകവും കാഴ്ചയും
+              </h2>
+
+              <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-gray-300">
+                ഈ അധ്യായത്തിൽ നിറങ്ങളുടെ സ്വഭാവം, സൂര്യപ്രകാശത്തിന്റെ
+                വർണ്ണവിക്ഷേപണം, മഴവില്ലിന്റെ രൂപീകരണം, വൈദ്യുതകാന്തിക വികിരണം,
+                പ്രകാശത്തിന്റെ പ്രകീർണ്ണനം എന്നിവയെക്കുറിച്ച് പഠിക്കുന്നു.
+                മനുഷ്യന്റെ കണ്ണിന്റെ ഘടനയും പ്രവർത്തനവും കാഴ്ചാവൈകല്യങ്ങളും
+                അവയുടെ പരിഹാരമാർഗങ്ങളും ഈ അധ്യായത്തിൽ ഉൾപ്പെടുന്നു.
+              </p>
+
+              <h3 className="mt-5 text-sm font-extrabold text-slate-900 dark:text-white">
+                പ്രധാന വിഷയങ്ങൾ
+              </h3>
+
+              <div className="mt-3 flex flex-wrap gap-2">
+                {topics.map((topic) => (
+                  <span
+                    key={topic}
+                    className="rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-800 dark:border-gray-700 dark:bg-gray-800 dark:text-blue-300"
+                  >
+                    {topic}
+                  </span>
+                ))}
+              </div>
+            </section>
+
+            {/* Important Definitions */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                പ്രധാന ആശയങ്ങൾ
+              </span>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
+                പ്രധാന നിർവചനങ്ങൾ
+              </h2>
+
+              <div className="mt-4 space-y-3">
+                {definitions.map((item) => (
+                  <div
+                    key={item.term}
+                    className="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-gray-700 dark:bg-gray-800"
+                  >
+                    <h3 className="font-bold text-blue-800 dark:text-blue-300">
+                      {item.term}
+                    </h3>
+                    <p className="mt-1 text-sm leading-6 text-slate-600 dark:text-gray-300">
+                      {item.desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Electromagnetic Spectrum */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                വൈദ്യുതകാന്തിക വർണ്ണരാജി
+              </h2>
+
+              <p className="mt-2 text-sm leading-7 text-slate-600 dark:text-gray-300">
+                തരംഗദൈർഘ്യത്തിന്റെ അടിസ്ഥാനത്തിൽ ക്രമീകരിച്ചിരിക്കുന്ന
+                വ്യത്യസ്തതരം വൈദ്യുതകാന്തിക വികിരണങ്ങൾ വൈദ്യുതകാന്തിക
+                വർണ്ണരാജിയിൽ ഉൾപ്പെടുന്നു. തരംഗദൈർഘ്യം കൂടിവരുന്ന ക്രമം:
+              </p>
+
+              <div className="mt-4 overflow-x-auto rounded-xl border border-blue-100 dark:border-gray-700">
+                <div className="min-w-[520px]">
+                  {spectrum.map((radiation, index) => (
+                    <div
+                      key={radiation}
+                      className={
+                        "flex items-center justify-between border-b border-blue-100 px-4 py-3 last:border-0 dark:border-gray-700 " +
+                        (index % 2 === 0
+                          ? "bg-blue-50/70 dark:bg-gray-800"
+                          : "bg-white dark:bg-gray-900")
+                      }
+                    >
+                      <span className="text-sm font-semibold text-slate-800 dark:text-gray-200">
+                        {index + 1}. {radiation}
+                      </span>
+
+                      <span className="text-xs font-medium text-slate-500 dark:text-gray-400">
+                        {index === 0
+                          ? "ഏറ്റവും കുറഞ്ഞ തരംഗദൈർഘ്യം"
+                          : index === 6
+                            ? "ഏറ്റവും കൂടിയ തരംഗദൈർഘ്യം"
+                            : ""}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <p className="mt-3 text-xs leading-5 text-slate-500 dark:text-gray-400">
+                തരംഗദൈർഘ്യം കൂടിവരുന്ന ക്രമത്തിലാണ് ഈ പട്ടിക ക്രമീകരിച്ചിരിക്കുന്നത്.
+              </p>
+            </section>
+
+            {/* Primary and Secondary Colours */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                പ്രാഥമിക വർണ്ണങ്ങളും ദ്വിതീയ വർണ്ണങ്ങളും
+              </h2>
+
+              <p className="mt-2 text-sm leading-7 text-slate-600 dark:text-gray-300">
+                ചുവപ്പ്, പച്ച, നീല എന്നിവയാണ് പ്രകാശത്തിന്റെ പ്രാഥമിക വർണ്ണങ്ങൾ.
+                രണ്ട് പ്രാഥമിക വർണ്ണങ്ങൾ ചേർന്നാണ് ദ്വിതീയ വർണ്ണങ്ങൾ
+                രൂപപ്പെടുന്നത്.
+              </p>
+
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full min-w-[400px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="bg-blue-700 text-white">
+                      <th className="p-3">വർണ്ണങ്ങളുടെ സംയോജനം</th>
+                      <th className="p-3">ലഭിക്കുന്ന നിറം</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {colourCombinations.map((item, index) => (
+                      <tr
+                        key={item[0]}
+                        className={
+                          index % 2 === 0
+                            ? "bg-blue-50 dark:bg-gray-800"
+                            : "bg-white dark:bg-gray-900"
+                        }
+                      >
+                        <td className="border-b border-slate-200 p-3 font-semibold dark:border-gray-700">
+                          {item[0]}
+                        </td>
+                        <td className="border-b border-slate-200 p-3 text-slate-700 dark:border-gray-700 dark:text-gray-300">
+                          {item[1]}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              <h3 className="mt-6 font-bold text-slate-900 dark:text-white">
+                പൂരകവർണ്ണങ്ങൾ
+              </h3>
+
+              <div className="mt-3 overflow-x-auto">
+                <table className="w-full min-w-[400px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="bg-blue-700 text-white">
+                      <th className="p-3">ദ്വിതീയ വർണ്ണം</th>
+                      <th className="p-3">പൂരകവർണ്ണം</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {complementaryColours.map((item, index) => (
+                      <tr
+                        key={item[0]}
+                        className={
+                          index % 2 === 0
+                            ? "bg-blue-50 dark:bg-gray-800"
+                            : "bg-white dark:bg-gray-900"
+                        }
+                      >
+                        <td className="border-b border-slate-200 p-3 font-semibold dark:border-gray-700">
+                          {item[0]}
+                        </td>
+                        <td className="border-b border-slate-200 p-3 dark:border-gray-700">
+                          {item[1]}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {/* Quick Revision */}
+            <section
+              id="quick-revision"
+              className="scroll-mt-5 rounded-2xl border border-blue-100 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                അവസാനവട്ട തയ്യാറെടുപ്പ്
+              </span>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
+                ദ്രുത ആവർത്തനം – അധ്യായം 3
+              </h2>
+
+              <div className="mt-4 space-y-2">
+                {quickFacts.map((fact, index) => (
+                  <div
+                    key={index}
+                    className="flex items-start gap-3 rounded-xl bg-slate-50 p-3 dark:bg-gray-800"
+                  >
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-blue-100 text-xs font-bold text-blue-700 dark:bg-blue-900/50 dark:text-blue-300">
+                      {index + 1}
                     </span>
-                    <span className="text-xs font-medium text-slate-500">
-                      {index === 0
-                        ? "Shortest wavelength"
-                        : index === 6
-                          ? "Longest wavelength"
-                          : ""}
+
+                    <p className="text-sm leading-6 text-slate-700 dark:text-gray-300">
+                      {fact}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Important Values */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                ഓർത്തിരിക്കേണ്ട പ്രധാന അളവുകൾ
+              </h2>
+
+              <div className="mt-4 space-y-3">
+                {formulas.map((item) => (
+                  <div
+                    key={item.name}
+                    className="flex flex-col justify-between gap-2 rounded-xl bg-slate-50 p-4 dark:bg-gray-800 sm:flex-row sm:items-center"
+                  >
+                    <span className="text-sm font-medium text-slate-700 dark:text-gray-300">
+                      {item.name}
+                    </span>
+
+                    <span className="rounded-lg bg-blue-100 px-3 py-2 text-sm font-extrabold text-blue-800 dark:bg-blue-900/50 dark:text-blue-300">
+                      {item.formula}
                     </span>
                   </div>
                 ))}
               </div>
-            </div>
-            <p className="mt-3 text-xs leading-5 text-slate-500">
-              This list is arranged in increasing order of wavelength.
-            </p>
-          </section>
+            </section>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Primary and Secondary Colours
-            </h2>
-            <p className="mt-2 text-sm leading-7 text-slate-600">
-              Red, green and blue are the primary colours of light. Combining
-              two primary colours produces a secondary colour.
-            </p>
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full min-w-[400px] border-collapse text-left text-sm">
-                <thead>
-                  <tr className="bg-indigo-700 text-white">
-                    <th className="p-3">Combination</th>
-                    <th className="p-3">Result</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    ["Red + Green", "Yellow"],
-                    ["Green + Blue", "Cyan"],
-                    ["Red + Blue", "Magenta"],
-                    ["Red + Green + Blue", "White"],
-                  ].map((item, index) => (
-                    <tr
-                      key={item[0]}
-                      className={index % 2 === 0 ? "bg-indigo-50" : "bg-white"}
-                    >
-                      <td className="border-b border-slate-200 p-3 font-semibold">
-                        {item[0]}
-                      </td>
-                      <td className="border-b border-slate-200 p-3 text-slate-700">
-                        {item[1]}
-                      </td>
+            {/* Important Differences */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                പ്രധാന വ്യത്യാസങ്ങൾ
+              </h2>
+
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full min-w-[520px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="bg-blue-700 text-white">
+                      <th className="p-3">ഹ്രസ്വദൃഷ്ടി</th>
+                      <th className="p-3">ദീർഘദൃഷ്ടി</th>
                     </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <h3 className="mt-6 font-bold text-slate-900">
-              Complementary Colours
-            </h3>
-            <div className="mt-3 overflow-x-auto">
-              <table className="w-full min-w-[400px] border-collapse text-left text-sm">
-                <thead>
-                  <tr className="bg-blue-700 text-white">
-                    <th className="p-3">Secondary Colour</th>
-                    <th className="p-3">Complementary Colour</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    ["Yellow", "Blue"],
-                    ["Magenta", "Green"],
-                    ["Cyan", "Red"],
-                  ].map((item, index) => (
-                    <tr
-                      key={item[0]}
-                      className={index % 2 === 0 ? "bg-blue-50" : "bg-white"}
-                    >
-                      <td className="border-b border-slate-200 p-3 font-semibold">
-                        {item[0]}
-                      </td>
-                      <td className="border-b border-slate-200 p-3">
-                        {item[1]}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
+                  </thead>
+                  <tbody>
+                    {differences.map((item, index) => (
+                      <tr
+                        key={index}
+                        className={
+                          index % 2 === 0
+                            ? "bg-blue-50 dark:bg-gray-800"
+                            : "bg-white dark:bg-gray-900"
+                        }
+                      >
+                        <td className="border-b border-slate-200 p-3 dark:border-gray-700">
+                          {item[0]}
+                        </td>
+                        <td className="border-b border-slate-200 p-3 dark:border-gray-700">
+                          {item[1]}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
 
-          <section
-            id="quick-revision"
-            className="mb-8 scroll-mt-5 rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-blue-50 p-5 shadow-sm md:p-6"
-          >
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">
-              Last Minute Preparation
-            </span>
-            <h2 className="mt-1 text-xl font-extrabold text-slate-900">
-              Quick Revision – Chapter 3
-            </h2>
-            <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              {quickFacts.map((fact, index) => (
-                <div
-                  key={index}
-                  className="flex items-start gap-3 rounded-xl border border-white bg-white/80 p-3"
-                >
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-xs font-bold text-indigo-700">
-                    {index + 1}
-                  </span>
-                  <p className="text-sm leading-6 text-slate-700">{fact}</p>
-                </div>
-              ))}
-            </div>
-          </section>
+            {/* FAQ */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ
+              </h2>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Important Values to Remember
-            </h2>
-            <div className="mt-4 space-y-3">
-              {formulas.map((item) => (
-                <div
-                  key={item.name}
-                  className="flex flex-col justify-between gap-2 rounded-xl bg-slate-50 p-4 sm:flex-row sm:items-center"
-                >
-                  <span className="text-sm font-medium text-slate-700">
-                    {item.name}
-                  </span>
-                  <span className="rounded-lg bg-indigo-100 px-3 py-2 text-sm font-extrabold text-indigo-800">
-                    {item.formula}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </section>
+              <div className="mt-4 space-y-2">
+                {faqs.map((item, index) => (
+                  <details
+                    key={index}
+                    className="group rounded-xl border border-slate-200 bg-white dark:border-gray-700 dark:bg-gray-900"
+                  >
+                    <summary className="flex cursor-pointer list-none items-start gap-3 p-3.5 text-sm font-semibold text-slate-800 dark:text-gray-100">
+                      <span className="flex-1 leading-6">{item.q}</span>
+                      <span className="mt-1 text-xs text-blue-600 transition-transform group-open:rotate-180 dark:text-blue-400">
+                        ▼
+                      </span>
+                    </summary>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Important Differences
-            </h2>
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full min-w-[520px] border-collapse text-left text-sm">
-                <thead>
-                  <tr className="bg-indigo-700 text-white">
-                    <th className="p-3">Myopia</th>
-                    <th className="p-3">Hypermetropia</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    [
-                      "Short-sightedness",
-                      "Long-sightedness",
-                    ],
-                    [
-                      "Nearby objects are seen clearly",
-                      "Distant objects are seen clearly",
-                    ],
-                    [
-                      "Distant objects are not seen clearly",
-                      "Nearby objects are not seen clearly",
-                    ],
-                    [
-                      "Image forms in front of the retina",
-                      "Image forms behind the retina",
-                    ],
-                    [
-                      "Corrected using a concave lens",
-                      "Corrected using a convex lens",
-                    ],
-                  ].map((item, index) => (
-                    <tr
-                      key={index}
-                      className={index % 2 === 0 ? "bg-indigo-50" : "bg-white"}
-                    >
-                      <td className="border-b border-slate-200 p-3">
-                        {item[0]}
-                      </td>
-                      <td className="border-b border-slate-200 p-3">
-                        {item[1]}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
+                    <div className="border-t border-slate-100 px-4 py-3 text-sm leading-7 text-slate-600 dark:border-gray-800 dark:text-gray-300">
+                      <span className="font-bold text-blue-700 dark:text-blue-400">
+                        ഉത്തരം:{" "}
+                      </span>
+                      {item.a}
+                    </div>
+                  </details>
+                ))}
+              </div>
+            </section>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Frequently Asked Questions
-            </h2>
-            <div className="mt-4 divide-y divide-slate-100">
-              {[
-                {
-                  q: "What is the title of SSLC Physics Chapter 3?",
-                  a: "The World of Colours and Vision.",
-                },
-                {
-                  q: "Which colour has the maximum wavelength?",
-                  a: "Red.",
-                },
-                {
-                  q: "Which type of lens is used to correct short-sightedness?",
-                  a: "Concave lens.",
-                },
-                {
-                  q: "What causes the blue colour of the sky?",
-                  a: "Scattering of shorter wavelength components of sunlight by particles in the atmosphere.",
-                },
-                {
-                  q: "What is the normal far point of a healthy eye?",
-                  a: "Infinity.",
-                },
-              ].map((item, index) => (
-                <details key={index} className="group py-4">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-slate-800">
-                    {item.q}
-                    <span className="text-indigo-600 group-open:rotate-180">
-                      ▼
+            {/* Study Tips */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                ഈ അധ്യായം പഠിക്കാനുള്ള നിർദേശങ്ങൾ
+              </h2>
+
+              <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-600 dark:text-gray-300">
+                {studyTips.map((tip) => (
+                  <li key={tip} className="flex gap-2">
+                    <span className="font-bold text-blue-600 dark:text-blue-400">
+                      ✓
                     </span>
-                  </summary>
-                  <p className="mt-3 rounded-xl bg-slate-50 p-4 text-sm leading-6 text-slate-600">
-                    {item.a}
-                  </p>
-                </details>
-              ))}
-            </div>
-          </section>
+                    {tip}
+                  </li>
+                ))}
+              </ul>
+            </section>
 
-          <section className="mb-8 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Study Tips for This Chapter
-            </h2>
-            <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-600">
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Learn the order of colours in the spectrum and their deviations.
-              </li>
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Practise the formation of a rainbow and the path of light through a prism.
-              </li>
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Memorise the primary colours, secondary colours and complementary colours.
-              </li>
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Understand scattering, the Tyndall effect and the reasons for the colours of the sky and Sun.
-              </li>
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Practise ray diagrams related to myopia and hypermetropia.
-              </li>
-            </ul>
-          </section>
+            {/* YouTube */}
+            <section className="rounded-2xl border border-red-200 bg-white p-5 text-center shadow-sm dark:border-red-900 dark:bg-gray-900 sm:p-6">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-2xl text-red-600 dark:bg-red-950">
+                ▶
+              </div>
 
-          <section className="mb-8 rounded-2xl border border-red-200 bg-gradient-to-r from-red-50 to-white p-6 text-center">
-            <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-2xl">
-              ▶
-            </div>
-            <h2 className="mt-3 text-xl font-extrabold text-slate-900">
-              Learn with Exam Focus Plus
-            </h2>
-            <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-600">
-              Watch SSLC study videos, chapter explanations and exam
-              preparation resources on our YouTube channel.
-            </p>
-            <a
-              href="https://www.youtube.com/@examfocusplus-hg7hb"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center justify-center rounded-xl border-2 border-red-500 px-6 py-3 text-sm font-extrabold text-red-600 transition hover:bg-red-600 hover:text-white"
-            >
-              Visit YouTube Channel
-            </a>
-          </section>
+              <h2 className="mt-3 text-xl font-extrabold text-slate-900 dark:text-white">
+                Exam Focus Plus-നൊപ്പം പഠിക്കാം
+              </h2>
 
-          <nav className="grid gap-3 sm:grid-cols-2">
-            <Link
-              href="/sslc/physics/chapter-2"
-              className="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-indigo-300 hover:bg-indigo-50"
-            >
-              <span className="block text-xs font-semibold text-slate-400">
-                Previous Chapter
-              </span>
-              <span className="mt-1 block font-bold text-indigo-800">
-                ← Chapter 2 – Lenses
-              </span>
-            </Link>
-            <Link
-              href="/sslc/physics"
-              className="rounded-xl border border-slate-200 bg-white p-4 text-right transition hover:border-indigo-300 hover:bg-indigo-50"
-            >
-              <span className="block text-xs font-semibold text-slate-400">
-                Physics Resources
-              </span>
-              <span className="mt-1 block font-bold text-indigo-800">
-                All Physics Chapters →
-              </span>
-            </Link>
-          </nav>
-        </article>
+              <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-600 dark:text-gray-300">
+                SSLC പഠനവീഡിയോകൾ, അധ്യായ വിശദീകരണങ്ങൾ, പരീക്ഷാ തയ്യാറെടുപ്പ്
+                വിഭവങ്ങൾ എന്നിവ ഞങ്ങളുടെ YouTube ചാനലിൽ കാണാം.
+              </p>
 
-        <aside className="space-y-6">
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900">
-              SSLC Physics Chapters
-            </h2>
-            <div className="mt-3 space-y-2">
-              {chapters.map((chapter, index) => (
-                <Link
-                  key={chapter.title}
-                  href={chapter.href}
-                  className={
-                    "block rounded-xl px-3 py-3 text-sm font-semibold transition " +
-                    (index === 2
-                      ? "bg-indigo-600 text-white shadow-sm"
-                      : "bg-slate-50 text-slate-700 hover:bg-indigo-50 hover:text-indigo-700")
-                  }
-                >
-                  {chapter.title}
-                </Link>
-              ))}
-            </div>
-          </section>
+              <a
+                href="https://www.youtube.com/@examfocusplus-hg7hb"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex items-center justify-center rounded-xl border-2 border-red-500 px-6 py-3 text-sm font-extrabold text-red-600 transition hover:bg-red-600 hover:text-white"
+              >
+                YouTube ചാനൽ സന്ദർശിക്കുക
+              </a>
+            </section>
 
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900">
-              SSLC Subject Resources
-            </h2>
-            <div className="mt-3 space-y-2">
-              {subjects.map((subject) => (
-                <Link
-                  key={subject.title}
-                  href={subject.href}
-                  className="flex items-center justify-between rounded-xl bg-slate-50 px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-700"
-                >
-                  {subject.title}
-                  <span className="text-indigo-500">→</span>
-                </Link>
-              ))}
-            </div>
-          </section>
+            {/* Chapter Navigation */}
+            <nav className="flex flex-wrap gap-3">
+              <Link
+                href="/sslc/physics/chapter-2"
+                className="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-blue-800 transition hover:border-blue-300 hover:bg-blue-50 dark:border-gray-700 dark:bg-gray-900 dark:text-blue-300"
+              >
+                ← അധ്യായം 2 – ലെൻസുകൾ
+              </Link>
 
-          <section className="overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 p-5 text-white shadow-lg">
-            <span className="text-xs font-bold uppercase tracking-widest text-blue-200">
-              Exam Focus Plus
-            </span>
-            <h2 className="mt-3 text-xl font-extrabold">
-              Prepare Better. Score Better.
-            </h2>
-            <p className="mt-2 text-sm leading-6 text-indigo-100">
-              Find study materials, question papers, answer keys and exam
-              updates for Kerala students.
-            </p>
-            <Link
-              href="/"
-              className="mt-5 inline-flex rounded-xl bg-white px-4 py-3 text-sm font-bold text-indigo-800 transition hover:bg-blue-50"
-            >
-              Explore Website →
-            </Link>
-          </section>
-
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
-              Chapter 3 – Key Topics
-            </h2>
-            <ul className="mt-3 space-y-2 text-sm leading-6 text-slate-600">
-              {[
-                "Refraction through a prism",
-                "Dispersion of light",
-                "Rainbow",
-                "Recombination of colours",
-                "Electromagnetic spectrum",
-                "Primary and secondary colours",
-                "Persistence of vision",
-                "Scattering and Tyndall effect",
-                "Eye defects and correction",
-              ].map((topic) => (
-                <li key={topic} className="flex gap-2">
-                  <span className="text-indigo-500">•</span>
-                  {topic}
-                </li>
-              ))}
-            </ul>
-          </section>
-        </aside>
-      </div>
-
-      <footer className="border-t border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-7 text-center text-sm text-slate-500 md:flex-row md:items-center md:justify-between md:text-left">
-          <p>
-            © {new Date().getFullYear()} Exam Focus Plus. All Rights Reserved.
-          </p>
-          <div className="flex justify-center gap-4">
-            <Link href="/" className="hover:text-indigo-600">
-              Home
-            </Link>
-            <Link href="/sslc" className="hover:text-indigo-600">
-              SSLC
-            </Link>
-            <Link href="/sslc/physics" className="hover:text-indigo-600">
-              Physics
-            </Link>
+              <Link
+                href="/sslc/physics"
+                className="flex-1 rounded-xl bg-blue-700 px-4 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+              >
+                എല്ലാ ഫിസിക്സ് അധ്യായങ്ങളും →
+              </Link>
+            </nav>
           </div>
+
+          {/* Sidebar */}
+          <aside className="space-y-5 lg:col-span-4">
+            {/* Chapter Resources */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900 dark:border-gray-800 dark:text-white">
+                അധ്യായത്തിലെ പഠനവിഭവങ്ങൾ
+              </h2>
+
+              <div className="mt-3 space-y-2">
+                <a
+                  href="#important-questions"
+                  className="block rounded-lg bg-blue-50 px-3 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-100 dark:bg-gray-800 dark:text-blue-300"
+                >
+                  പ്രധാന ചോദ്യങ്ങളും ഉത്തരങ്ങളും
+                </a>
+
+                <a
+                  href="#quick-revision"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  ദ്രുത ആവർത്തനക്കുറിപ്പുകൾ
+                </a>
+
+                <a
+                  href="#important-questions"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  അധ്യായം തിരിച്ചുള്ള ചോദ്യങ്ങൾ
+                </a>
+              </div>
+            </section>
+
+            {/* Physics Chapters */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900 dark:border-gray-800 dark:text-white">
+                SSLC ഫിസിക്സ് അധ്യായങ്ങൾ
+              </h2>
+
+              <div className="mt-3 space-y-2">
+                {chapters.map((chapter, index) => (
+                  <Link
+                    key={chapter.title}
+                    href={chapter.href}
+                    className={
+                      "block rounded-lg px-3 py-2.5 text-sm font-semibold transition " +
+                      (index === 2
+                        ? "bg-blue-700 text-white"
+                        : "bg-slate-50 text-slate-700 hover:bg-blue-50 hover:text-blue-700 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700")
+                    }
+                  >
+                    {chapter.title}
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {/* Other Subjects */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900 dark:border-gray-800 dark:text-white">
+                മറ്റ് SSLC വിഷയങ്ങൾ
+              </h2>
+
+              <div className="mt-3 space-y-2">
+                {subjects.map((subject) => (
+                  <Link
+                    key={subject.title}
+                    href={subject.href}
+                    className="flex items-center justify-between rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700 dark:text-gray-300 dark:hover:bg-gray-800"
+                  >
+                    {subject.title}
+                    <span className="text-blue-600 dark:text-blue-400">→</span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {/* Key Topics */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                അധ്യായം 3 – പ്രധാന വിഷയങ്ങൾ
+              </h2>
+
+              <ul className="mt-3 space-y-2 text-sm leading-6 text-slate-600 dark:text-gray-300">
+                {keyTopics.map((topic) => (
+                  <li key={topic} className="flex gap-2">
+                    <span className="text-blue-600 dark:text-blue-400">•</span>
+                    {topic}
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            {/* Exam Focus Plus Promo */}
+            <section className="overflow-hidden rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 p-5 text-white shadow-sm">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-200">
+                Exam Focus Plus
+              </span>
+
+              <h2 className="mt-3 text-xl font-extrabold">
+                മികച്ച തയ്യാറെടുപ്പ്. ഉയർന്ന വിജയം.
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-blue-100">
+                കേരളത്തിലെ വിദ്യാർത്ഥികൾക്കായി പഠനസാമഗ്രികൾ, ചോദ്യപേപ്പറുകൾ,
+                ഉത്തരസൂചികകൾ, പരീക്ഷാ അപ്‌ഡേറ്റുകൾ എന്നിവ കണ്ടെത്തുക.
+              </p>
+
+              <Link
+                href="/"
+                className="mt-5 inline-flex rounded-xl bg-white px-4 py-3 text-sm font-bold text-blue-800 transition hover:bg-blue-50"
+              >
+                വെബ്സൈറ്റ് സന്ദർശിക്കുക →
+              </Link>
+            </section>
+          </aside>
         </div>
-      </footer>
+      </div>
     </main>
   );
 }

@@ -251,66 +251,57 @@ const subjects = [
   { name: "ഹിന്ദി", href: "/sslc/hindi" },
 ];
 
+const topics = [
+  "കോൺവെക്സ് ലെൻസും കോൺകേവ് ലെൻസും",
+  "ലെൻസുമായി ബന്ധപ്പെട്ട പദങ്ങൾ",
+  "പ്രധാന ഫോക്കസും ഫോക്കൽ ദൂരവും",
+  "ലെൻസുകളിലെ പ്രതിബിംബ രൂപീകരണം",
+  "രശ്മി രേഖാചിത്രങ്ങൾ",
+  "ലെൻസ് സമവാക്യം",
+  "കാർട്ടീഷ്യൻ ചിഹ്നരീതി",
+  "ആവർധനവും പവറും",
+  "കോമ്പൗണ്ട് മൈക്രോസ്കോപ്പ്",
+  "റിഫ്രാക്ടിങ് ടെലിസ്കോപ്പ്",
+];
+
 function QuestionSection({
   title,
-  subtitle,
   questions,
   id,
 }: {
   title: string;
-  subtitle: string;
   questions: QA[];
   id: string;
 }) {
   return (
     <section id={id} className="scroll-mt-24">
-      <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <h3 className="text-xl font-extrabold text-slate-900 sm:text-2xl">
-            {title}
-          </h3>
-          <p className="mt-1 text-sm text-slate-500">{subtitle}</p>
-        </div>
-        <span className="w-fit rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">
-          {questions.length} ചോദ്യങ്ങൾ
-        </span>
-      </div>
+      <h3 className="mb-2 rounded-lg bg-slate-100 px-3 py-2 text-sm font-extrabold text-slate-800 dark:bg-gray-800 dark:text-gray-100">
+        {title}
+      </h3>
 
-      <div className="space-y-3">
+      <div className="space-y-2">
         {questions.map((item, index) => (
           <details
             key={item.q}
-            className="group overflow-hidden rounded-xl border border-slate-200 bg-white transition hover:border-blue-200 hover:shadow-sm"
+            className="group rounded-xl border border-slate-200 bg-white dark:border-gray-700 dark:bg-gray-900"
           >
-            <summary className="flex cursor-pointer list-none items-start gap-3 p-4 sm:p-5">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-sm font-extrabold text-blue-700">
+            <summary className="flex cursor-pointer list-none items-start gap-3 p-3.5 text-sm font-semibold text-slate-800 dark:text-gray-100">
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-blue-100 text-xs font-extrabold text-blue-800 dark:bg-blue-900 dark:text-blue-200">
                 {index + 1}
               </span>
-              <span className="flex-1 pt-1 text-sm font-bold leading-6 text-slate-800 sm:text-base">
-                {item.q}
-              </span>
-              <span className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition group-open:rotate-180">
-                <svg
-                  className="h-4 w-4"
-                  viewBox="0 0 20 20"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  <path
-                    fillRule="evenodd"
-                    d="M5.22 7.47a.75.75 0 011.06 0L10 11.19l3.72-3.72a.75.75 0 111.06 1.06l-4.25 4.25a.75.75 0 01-1.06 0L5.22 8.53a.75.75 0 010-1.06z"
-                    clipRule="evenodd"
-                  />
-                </svg>
+
+              <span className="flex-1 leading-6">{item.q}</span>
+
+              <span className="mt-1 shrink-0 text-xs text-blue-700 transition group-open:rotate-180 dark:text-blue-300">
+                ▼
               </span>
             </summary>
-            <div className="border-t border-slate-100 bg-blue-50/40 px-4 py-4 sm:px-5 sm:py-5">
-              <p className="mb-2 text-xs font-extrabold uppercase tracking-wider text-blue-700">
-                ഉത്തരം
-              </p>
-              <p className="whitespace-pre-line pl-0 text-sm leading-7 text-slate-700 sm:pl-11 sm:text-[15px]">
-                {item.a}
-              </p>
+
+            <div className="border-t border-slate-100 px-4 py-3 text-sm leading-7 text-slate-700 dark:border-gray-800 dark:text-gray-300">
+              <span className="font-extrabold text-blue-700 dark:text-blue-300">
+                ഉത്തരം:{" "}
+              </span>
+              <span className="whitespace-pre-line">{item.a}</span>
             </div>
           </details>
         ))}
@@ -328,517 +319,484 @@ export default function ChapterTwoMalayalamPage() {
     numericals.length;
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
-      {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-indigo-950 via-blue-900 to-blue-700">
-        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-blue-400/10 blur-3xl" />
-        <div className="absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-indigo-400/20 blur-3xl" />
+    <main className="min-h-screen bg-slate-50 px-3 py-5 text-slate-800 dark:bg-gray-950 dark:text-gray-100 sm:px-6 sm:py-7">
+      <div className="mx-auto max-w-6xl">
+        {/* Breadcrumb */}
+        <nav className="mb-4 flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500 sm:text-sm dark:text-gray-400">
+          <Link href="/" className="text-blue-700 hover:text-blue-900 dark:text-blue-300">
+            ഹോം
+          </Link>
+          <span>/</span>
+          <Link href="/sslc" className="text-blue-700 hover:text-blue-900 dark:text-blue-300">
+            SSLC
+          </Link>
+          <span>/</span>
+          <Link
+            href="/sslc/physics"
+            className="text-blue-700 hover:text-blue-900 dark:text-blue-300"
+          >
+            ഫിസിക്സ്
+          </Link>
+          <span>/</span>
+          <span className="font-semibold text-slate-700 dark:text-gray-200">
+            അധ്യായം 2 – ലെൻസുകൾ
+          </span>
+        </nav>
 
-        <div className="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-          <div className="mb-6 flex flex-wrap items-center gap-2 text-xs font-medium text-blue-100 sm:text-sm">
-            <Link href="/" className="transition hover:text-white">
-              ഹോം
-            </Link>
-            <span>/</span>
-            <Link href="/sslc" className="transition hover:text-white">
-              SSLC
-            </Link>
-            <span>/</span>
-            <Link href="/sslc/physics" className="transition hover:text-white">
-              ഫിസിക്സ്
-            </Link>
-            <span>/</span>
-            <span className="text-white">അധ്യായം 2</span>
-          </div>
+        <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
+          <div className="space-y-6 lg:col-span-8">
+            {/* Hero */}
+            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-950 via-blue-800 to-indigo-700 px-5 py-8 text-white shadow-lg sm:px-9 sm:py-10">
+              <div className="absolute -right-3 -top-5 text-8xl opacity-10 sm:text-9xl">
+                🔊
+              </div>
 
-          <div className="max-w-3xl">
-            <span className="inline-flex rounded-full border border-blue-300/30 bg-white/10 px-4 py-1.5 text-xs font-bold tracking-wider text-blue-100">
-              കേരള സംസ്ഥാന സിലബസ് • പത്താം ക്ലാസ്
-            </span>
+              <div className="relative">
+                <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold tracking-widest text-blue-100">
+                  SSLC PHYSICS · CLASS 10
+                </span>
 
-            <h1 className="mt-5 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
-              SSLC ഫിസിക്സ് അധ്യായം 2
-              <span className="mt-2 block text-blue-200">ലെൻസുകൾ</span>
-            </h1>
+                <h1 className="mt-4 max-w-2xl text-3xl font-extrabold leading-tight sm:text-4xl">
+                  അധ്യായം 2 – ലെൻസുകൾ
+                </h1>
 
-            <p className="mt-5 max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
-              അധ്യായം 2 – ലെൻസുകൾ എന്ന പാഠത്തിലെ പ്രധാന ചോദ്യോത്തരങ്ങൾ,
-              വിശദീകരണങ്ങൾ, ലെൻസ് സമവാക്യങ്ങൾ, സംഖ്യാ പ്രശ്നങ്ങൾ, റിവിഷൻ
-              പഠനസാമഗ്രികൾ എന്നിവ മലയാളത്തിൽ പഠിക്കാം.
-            </p>
-
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href="#important-questions"
-                className="rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-blue-900 shadow-lg transition hover:-translate-y-0.5 hover:bg-blue-50"
-              >
-                പ്രധാന ചോദ്യോത്തരങ്ങൾ
-              </a>
-              <a
-                href="#textbook"
-                className="rounded-xl border border-white/30 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20"
-              >
-                പാഠപുസ്തകം PDF
-              </a>
-            </div>
-
-            <div className="mt-9 grid max-w-xl grid-cols-3 gap-3">
-              <div className="rounded-xl border border-white/10 bg-white/10 p-3">
-                <p className="text-2xl font-black text-white">
-                  {totalQuestions}
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-blue-100 sm:text-base">
+                  ലെൻസുകൾ എന്ന പാഠത്തിലെ പ്രധാന ആശയങ്ങൾ, മലയാളം മീഡിയം
+                  ചോദ്യോത്തരങ്ങൾ, ലെൻസ് സമവാക്യങ്ങൾ, സംഖ്യാ പ്രശ്നങ്ങൾ എന്നിവ
+                  പഠിച്ച് പരീക്ഷയ്ക്ക് തയ്യാറെടുക്കാം.
                 </p>
-                <p className="mt-1 text-xs text-blue-100">പ്രധാന ചോദ്യങ്ങൾ</p>
-              </div>
-              <div className="rounded-xl border border-white/10 bg-white/10 p-3">
-                <p className="text-2xl font-black text-white">5</p>
-                <p className="mt-1 text-xs text-blue-100">ചോദ്യ വിഭാഗങ്ങൾ</p>
-              </div>
-              <div className="rounded-xl border border-white/10 bg-white/10 p-3">
-                <p className="text-2xl font-black text-white">10</p>
-                <p className="mt-1 text-xs text-blue-100">പഠന വിഷയങ്ങൾ</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      {/* Main Content */}
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-7 px-4 py-8 sm:px-6 lg:grid-cols-12 lg:px-8">
-        <div className="space-y-8 lg:col-span-8">
-          {/* Chapter Introduction */}
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
-            <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-50 text-xl">
-                🔍
-              </div>
-              <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-indigo-600">
-                  ഫിസിക്സ് • അധ്യായം 2
-                </p>
-                <h2 className="text-xl font-extrabold text-slate-900">
-                  ഈ അധ്യായത്തെക്കുറിച്ച്
-                </h2>
-              </div>
-            </div>
-
-            <p className="mt-5 text-sm leading-7 text-slate-600">
-              പ്രകാശത്തെ അപവർത്തനം ചെയ്യുന്ന സുതാര്യമായ പ്രകാശിക ഉപകരണങ്ങളാണ്
-              ലെൻസുകൾ. ഈ അധ്യായത്തിൽ കോൺവെക്സ്, കോൺകേവ് ലെൻസുകൾ, അവയുടെ
-              സവിശേഷതകൾ, പ്രധാന ഫോക്കസ്, ഫോക്കൽ ദൂരം, പ്രതിബിംബ രൂപീകരണം
-              എന്നിവ പഠിക്കുന്നു. കൂടാതെ ലെൻസ് സമവാക്യം, ആവർധനം, ലെൻസിന്റെ
-              പവർ, കോമ്പൗണ്ട് മൈക്രോസ്കോപ്പ്, റിഫ്രാക്ടിങ് ടെലിസ്കോപ്പ്
-              തുടങ്ങിയ പ്രകാശിക ഉപകരണങ്ങളുടെ പ്രവർത്തനവും പരിചയപ്പെടുന്നു.
-            </p>
-
-            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {[
-                "കോൺവെക്സ് ലെൻസും കോൺകേവ് ലെൻസും",
-                "ലെൻസുമായി ബന്ധപ്പെട്ട പദങ്ങൾ",
-                "പ്രധാന ഫോക്കസും ഫോക്കൽ ദൂരവും",
-                "ലെൻസുകളിലെ പ്രതിബിംബ രൂപീകരണം",
-                "രശ്മി രേഖാചിത്രങ്ങൾ",
-                "ലെൻസ് സമവാക്യം",
-                "കാർട്ടീഷ്യൻ ചിഹ്നരീതി",
-                "ആവർധനവും പവറും",
-                "കോമ്പൗണ്ട് മൈക്രോസ്കോപ്പ്",
-                "റിഫ്രാക്ടിങ് ടെലിസ്കോപ്പ്",
-              ].map((topic, index) => (
-                <div
-                  key={topic}
-                  className="flex items-center gap-3 rounded-xl bg-slate-50 px-4 py-3"
-                >
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-xs font-extrabold text-blue-700">
-                    {index + 1}
+                <div className="mt-6 flex flex-wrap gap-2">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    {totalQuestions} പ്രധാന ചോദ്യങ്ങൾ
                   </span>
-                  <span className="text-sm font-semibold text-slate-700">
-                    {topic}
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    മലയാളം മീഡിയം
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    കേരള സംസ്ഥാന സിലബസ്
                   </span>
                 </div>
-              ))}
-            </div>
-          </section>
+              </div>
+            </section>
 
-          {/* Textbook Resources */}
-          <section
-            id="textbook"
-            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
-          >
-            <div className="mb-5">
-              <p className="text-xs font-bold uppercase tracking-wider text-blue-600">
-                പഠനത്തിനുള്ള റഫറൻസ്
+            {/* Textbook PDF */}
+            <section
+              id="textbook"
+              className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <p className="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-300">
+                SCERT Class 10 Textbook
               </p>
-              <h2 className="mt-1 text-xl font-extrabold text-slate-900">
-                SSLC ഫിസിക്സ് പാഠപുസ്തകം
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                ലെൻസുകൾ – ഫിസിക്സ് പാഠപുസ്തകം PDF
               </h2>
-              <p className="mt-2 text-sm leading-6 text-slate-500">
-                പത്താം ക്ലാസ് ഫിസിക്സ് പാഠപുസ്തകം നിങ്ങളുടെ ഇഷ്ടമുള്ള
-                മീഡിയത്തിൽ വായിക്കുകയോ ഡൗൺലോഡ് ചെയ്യുകയോ ചെയ്യാം.
-              </p>
-            </div>
 
-            <div className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-xl border border-blue-100 bg-blue-50/70 p-4">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-100 text-lg">
-                    📘
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-gray-400">
+                പത്താം ക്ലാസ് ഫിസിക്സ് പാഠപുസ്തകം ഇംഗ്ലീഷ്, മലയാളം മീഡിയങ്ങളിൽ
+                വായിക്കാനും ഡൗൺലോഡ് ചെയ്യാനും താഴെയുള്ള ലിങ്കുകൾ ഉപയോഗിക്കുക.
+              </p>
+
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-white text-xl dark:bg-gray-900">
+                      📘
+                    </div>
+                    <div>
+                      <h3 className="font-extrabold text-slate-800 dark:text-gray-100">
+                        English Medium
+                      </h3>
+                      <p className="text-xs text-slate-500 dark:text-gray-400">
+                        Physics Part 1
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-extrabold text-slate-800">
-                      ഇംഗ്ലീഷ് മീഡിയം
-                    </h3>
-                    <p className="text-xs text-slate-500">ഫിസിക്സ് പാർട്ട് 1</p>
+
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-gray-600 dark:bg-gray-900 dark:text-blue-300"
+                    >
+                      PDF കാണുക
+                    </a>
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                    >
+                      ഡൗൺലോഡ്
+                    </a>
                   </div>
                 </div>
-                <div className="mt-4 flex gap-2">
-                  <a
-                    href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 rounded-lg bg-blue-700 px-3 py-2.5 text-center text-xs font-bold text-white transition hover:bg-blue-800"
-                  >
-                    PDF കാണുക
-                  </a>
-                  <a
-                    href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
-                    download
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-blue-700 transition hover:bg-blue-100"
-                  >
-                    ഡൗൺലോഡ്
-                  </a>
+
+                <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-white text-xl dark:bg-gray-900">
+                      📗
+                    </div>
+                    <div>
+                      <h3 className="font-extrabold text-slate-800 dark:text-gray-100">
+                        മലയാളം മീഡിയം
+                      </h3>
+                      <p className="text-xs text-slate-500 dark:text-gray-400">
+                        ഫിസിക്സ് പാർട്ട് 1
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-gray-600 dark:bg-gray-900 dark:text-blue-300"
+                    >
+                      PDF കാണുക
+                    </a>
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                    >
+                      ഡൗൺലോഡ്
+                    </a>
+                  </div>
                 </div>
               </div>
+            </section>
 
-              <div className="rounded-xl border border-indigo-100 bg-indigo-50/70 p-4">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-lg">
-                    📗
-                  </div>
-                  <div>
-                    <h3 className="font-extrabold text-slate-800">
-                      മലയാളം മീഡിയം
-                    </h3>
-                    <p className="text-xs text-slate-500">ഫിസിക്സ് പാർട്ട് 1</p>
-                  </div>
-                </div>
-                <div className="mt-4 flex gap-2">
-                  <a
-                    href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 rounded-lg bg-indigo-700 px-3 py-2.5 text-center text-xs font-bold text-white transition hover:bg-indigo-800"
-                  >
-                    PDF കാണുക
-                  </a>
-                  <a
-                    href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
-                    download
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 rounded-lg border border-indigo-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-indigo-700 transition hover:bg-indigo-100"
-                  >
-                    ഡൗൺലോഡ്
-                  </a>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Important Questions */}
-          <section
-            id="important-questions"
-            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
-          >
-            <div className="mb-7">
-              <span className="rounded-full bg-red-50 px-3 py-1 text-xs font-bold text-red-600">
-                പരീക്ഷാ തയ്യാറെടുപ്പ്
-              </span>
-              <h2 className="mt-3 text-2xl font-black text-slate-900">
-                അധ്യായം 2 – പ്രധാന ചോദ്യങ്ങളും ഉത്തരങ്ങളും
-              </h2>
-              <p className="mt-2 text-sm leading-7 text-slate-500">
-                ലെൻസുകൾ എന്ന അധ്യായത്തിലെ പ്രധാന ചോദ്യങ്ങൾ. ഓരോ ചോദ്യത്തിലും
-                ക്ലിക്ക് ചെയ്ത് ഉത്തരം കാണാം. മാർക്കിന്റെ അടിസ്ഥാനത്തിലും
-                സംഖ്യാ പ്രശ്നങ്ങളായും ചോദ്യങ്ങൾ ക്രമീകരിച്ചിരിക്കുന്നു.
+            {/* Important Questions */}
+            <section
+              id="important-questions"
+              className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <p className="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-300">
+                Chapter-wise Study Material
               </p>
-            </div>
 
-            <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-5">
-              {[
-                { label: "1 മാർക്ക്", count: oneMark.length, href: "#one-mark" },
-                { label: "2 മാർക്ക്", count: twoMarks.length, href: "#two-marks" },
-                { label: "3 മാർക്ക്", count: threeMarks.length, href: "#three-marks" },
-                {
-                  label: "4 / 5 മാർക്ക്",
-                  count: fourFiveMarks.length,
-                  href: "#four-five-marks",
-                },
-                {
-                  label: "സംഖ്യാ പ്രശ്നങ്ങൾ",
-                  count: numericals.length,
-                  href: "#numericals",
-                },
-              ].map((item) => (
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                ലെൻസുകൾ – പ്രധാന ചോദ്യങ്ങളും ഉത്തരങ്ങളും
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-gray-400">
+                പരീക്ഷയ്ക്ക് തയ്യാറെടുക്കുന്നതിനായി മാർക്കിന്റെ അടിസ്ഥാനത്തിൽ
+                ക്രമീകരിച്ച ചോദ്യങ്ങളും ഉത്തരങ്ങളും. ഓരോ ചോദ്യത്തിലും ക്ലിക്ക്
+                ചെയ്ത് ഉത്തരം കാണാം.
+              </p>
+
+              <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {[
+                  { label: "1 മാർക്ക്", count: oneMark.length, href: "#one-mark" },
+                  { label: "2 മാർക്ക്", count: twoMarks.length, href: "#two-marks" },
+                  { label: "3 മാർക്ക്", count: threeMarks.length, href: "#three-marks" },
+                  {
+                    label: "4 / 5 മാർക്ക്",
+                    count: fourFiveMarks.length,
+                    href: "#four-five-marks",
+                  },
+                ].map((item) => (
+                  <a
+                    key={item.label}
+                    href={item.href}
+                    className="rounded-xl bg-blue-50 p-3 text-center transition hover:bg-blue-100 dark:bg-gray-800 dark:hover:bg-gray-700"
+                  >
+                    <p className="text-2xl font-black text-blue-800 dark:text-blue-300">
+                      {item.count}
+                    </p>
+                    <p className="mt-1 text-xs font-semibold text-slate-600 dark:text-gray-300">
+                      {item.label}
+                    </p>
+                  </a>
+                ))}
+              </div>
+
+              <div className="mt-3 grid grid-cols-2 gap-3">
                 <a
-                  key={item.label}
-                  href={item.href}
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-center transition hover:border-blue-300 hover:bg-blue-50"
+                  href="#numericals"
+                  className="rounded-xl bg-blue-50 p-3 text-center transition hover:bg-blue-100 dark:bg-gray-800 dark:hover:bg-gray-700"
                 >
-                  <p className="text-2xl font-black text-blue-700">
-                    {item.count}
+                  <p className="text-2xl font-black text-blue-800 dark:text-blue-300">
+                    {numericals.length}
                   </p>
-                  <p className="mt-1 text-[11px] font-bold text-slate-600 sm:text-xs">
-                    {item.label}
+                  <p className="mt-1 text-xs font-semibold text-slate-600 dark:text-gray-300">
+                    സംഖ്യാ പ്രശ്നങ്ങൾ
                   </p>
                 </a>
-              ))}
-            </div>
-
-            <div className="space-y-10">
-              <QuestionSection
-                id="one-mark"
-                title="1 മാർക്ക് ചോദ്യങ്ങൾ"
-                subtitle="ഒറ്റവാക്കിലോ ചെറിയ വാക്യത്തിലോ ഉത്തരം എഴുതുക"
-                questions={oneMark}
-              />
-
-              <div className="border-t border-slate-100" />
-
-              <QuestionSection
-                id="two-marks"
-                title="2 മാർക്ക് ചോദ്യങ്ങൾ"
-                subtitle="ഹ്രസ്വ ഉത്തര ചോദ്യങ്ങൾ"
-                questions={twoMarks}
-              />
-
-              <div className="border-t border-slate-100" />
-
-              <QuestionSection
-                id="three-marks"
-                title="3 മാർക്ക് ചോദ്യങ്ങൾ"
-                subtitle="ചെറിയ വിശദീകരണ ചോദ്യങ്ങൾ"
-                questions={threeMarks}
-              />
-
-              <div className="border-t border-slate-100" />
-
-              <QuestionSection
-                id="four-five-marks"
-                title="4 / 5 മാർക്ക് ചോദ്യങ്ങൾ"
-                subtitle="വിശദമായി ഉത്തരം എഴുതേണ്ട ചോദ്യങ്ങൾ"
-                questions={fourFiveMarks}
-              />
-
-              <div className="border-t border-slate-100" />
-
-              <QuestionSection
-                id="numericals"
-                title="സംഖ്യാ പ്രശ്നങ്ങൾ"
-                subtitle="ലെൻസ് സമവാക്യം, ആവർധനം, പവർ എന്നിവയെ അടിസ്ഥാനമാക്കിയുള്ള പ്രശ്നങ്ങൾ"
-                questions={numericals}
-              />
-            </div>
-          </section>
-
-          {/* Quick Revision */}
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
-            <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-xl">
-                📝
+                <div className="rounded-xl bg-blue-50 p-3 text-center dark:bg-gray-800">
+                  <p className="text-2xl font-black text-blue-800 dark:text-blue-300">
+                    {totalQuestions}
+                  </p>
+                  <p className="mt-1 text-xs font-semibold text-slate-600 dark:text-gray-300">
+                    ആകെ ചോദ്യങ്ങൾ
+                  </p>
+                </div>
               </div>
-              <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-amber-600">
-                  അവസാനവട്ട റിവിഷൻ
-                </p>
-                <h2 className="text-xl font-extrabold text-slate-900">
-                  പ്രധാന സമവാക്യങ്ങൾ
-                </h2>
+
+              <div className="mt-5 space-y-4">
+                <QuestionSection
+                  id="one-mark"
+                  title="1 മാർക്ക് ചോദ്യങ്ങൾ"
+                  questions={oneMark}
+                />
+
+                <QuestionSection
+                  id="two-marks"
+                  title="2 മാർക്ക് ചോദ്യങ്ങൾ"
+                  questions={twoMarks}
+                />
+
+                <QuestionSection
+                  id="three-marks"
+                  title="3 മാർക്ക് ചോദ്യങ്ങൾ"
+                  questions={threeMarks}
+                />
+
+                <QuestionSection
+                  id="four-five-marks"
+                  title="4 / 5 മാർക്ക് ചോദ്യങ്ങൾ"
+                  questions={fourFiveMarks}
+                />
+
+                <QuestionSection
+                  id="numericals"
+                  title="സംഖ്യാ പ്രശ്നങ്ങൾ"
+                  questions={numericals}
+                />
               </div>
-            </div>
+            </section>
 
-            <div className="mt-5 space-y-3">
-              <div className="rounded-xl bg-slate-50 p-4">
-                <p className="text-sm font-bold text-slate-700">
-                  ലെൻസ് സമവാക്യം
-                </p>
-                <p className="mt-2 text-lg font-black text-blue-800">
-                  1/f = 1/v − 1/u
-                </p>
+            {/* Chapter Overview */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                SSLC ഫിസിക്സ് അധ്യായം 2 – ലെൻസുകളെക്കുറിച്ച്
+              </h2>
+
+              <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-gray-400">
+                പ്രകാശത്തെ അപവർത്തനം ചെയ്യുന്ന സുതാര്യമായ പ്രകാശിക ഉപകരണങ്ങളാണ്
+                ലെൻസുകൾ. ഈ അധ്യായത്തിൽ കോൺവെക്സ്, കോൺകേവ് ലെൻസുകൾ, അവയുടെ
+                സവിശേഷതകൾ, പ്രധാന ഫോക്കസ്, ഫോക്കൽ ദൂരം, പ്രതിബിംബ രൂപീകരണം
+                എന്നിവ പഠിക്കുന്നു. കൂടാതെ ലെൻസ് സമവാക്യം, ആവർധനം, ലെൻസിന്റെ
+                പവർ, കോമ്പൗണ്ട് മൈക്രോസ്കോപ്പ്, റിഫ്രാക്ടിങ് ടെലിസ്കോപ്പ്
+                തുടങ്ങിയ പ്രകാശിക ഉപകരണങ്ങളുടെ പ്രവർത്തനവും പരിചയപ്പെടുന്നു.
+              </p>
+
+              <h3 className="mt-5 text-sm font-extrabold text-slate-800 dark:text-gray-200">
+                ഈ അധ്യായത്തിലെ പ്രധാന പഠനവിഷയങ്ങൾ
+              </h3>
+
+              <div className="mt-3 flex flex-wrap gap-2">
+                {topics.map((topic) => (
+                  <span
+                    key={topic}
+                    className="rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-800 dark:border-gray-700 dark:bg-gray-800 dark:text-blue-300"
+                  >
+                    {topic}
+                  </span>
+                ))}
               </div>
-              <div className="rounded-xl bg-slate-50 p-4">
-                <p className="text-sm font-bold text-slate-700">ആവർധനം</p>
-                <p className="mt-2 text-lg font-black text-blue-800">
-                  m = hi/ho = v/u
-                </p>
+            </section>
+
+            {/* Quick Revision Equations */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <p className="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-300">
+                Quick Revision
+              </p>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                പ്രധാന സമവാക്യങ്ങൾ
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-gray-400">
+                പരീക്ഷയ്ക്ക് മുമ്പ് ഓർത്തിരിക്കേണ്ട ലെൻസുമായി ബന്ധപ്പെട്ട
+                പ്രധാന സമവാക്യങ്ങൾ.
+              </p>
+
+              <div className="mt-4 space-y-3">
+                <div className="rounded-xl bg-slate-50 p-4 dark:bg-gray-800">
+                  <p className="text-sm font-bold text-slate-700 dark:text-gray-200">
+                    ലെൻസ് സമവാക്യം
+                  </p>
+                  <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
+                    1/f = 1/v − 1/u
+                  </p>
+                </div>
+
+                <div className="rounded-xl bg-slate-50 p-4 dark:bg-gray-800">
+                  <p className="text-sm font-bold text-slate-700 dark:text-gray-200">
+                    ആവർധനം
+                  </p>
+                  <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
+                    m = hi/ho = v/u
+                  </p>
+                </div>
+
+                <div className="rounded-xl bg-slate-50 p-4 dark:bg-gray-800">
+                  <p className="text-sm font-bold text-slate-700 dark:text-gray-200">
+                    ലെൻസിന്റെ പവർ
+                  </p>
+                  <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
+                    P = 1/f
+                  </p>
+                  <p className="mt-1 text-xs leading-6 text-slate-500 dark:text-gray-400">
+                    ഫോക്കൽ ദൂരം മീറ്ററിൽ നൽകണം. SI യൂണിറ്റ്: ഡയോപ്റ്റർ (D).
+                  </p>
+                </div>
               </div>
-              <div className="rounded-xl bg-slate-50 p-4">
-                <p className="text-sm font-bold text-slate-700">
-                  ലെൻസിന്റെ പവർ
-                </p>
-                <p className="mt-2 text-lg font-black text-blue-800">
-                  P = 1/f
-                </p>
-                <p className="mt-1 text-xs text-slate-500">
-                  ഫോക്കൽ ദൂരം മീറ്ററിൽ നൽകണം. SI യൂണിറ്റ്: ഡയോപ്റ്റർ (D).
-                </p>
-              </div>
-            </div>
-          </section>
+            </section>
 
-          {/* Navigation */}
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <Link
-              href="/sslc/physics/chapter-1-mm"
-              className="rounded-xl border border-slate-200 bg-white px-5 py-3 text-center text-sm font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50"
-            >
-              ← മുൻ അധ്യായം: ശബ്ദതരംഗങ്ങൾ
-            </Link>
-            <Link
-              href="/sslc/physics"
-              className="rounded-xl bg-blue-700 px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800"
-            >
-              എല്ലാ ഫിസിക്സ് അധ്യായങ്ങളും
-            </Link>
-          </div>
-        </div>
-
-        {/* Sidebar */}
-        <aside className="space-y-6 lg:col-span-4">
-          {/* Chapter Resources */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
-              അധ്യായത്തിലെ പഠനസാമഗ്രികൾ
-            </h2>
-            <p className="mt-1 text-xs text-slate-500">
-              ആവശ്യമായ പഠനവിഭവങ്ങളിലേക്ക് എളുപ്പത്തിൽ എത്താം
-            </p>
-
-            <div className="mt-5 space-y-2">
-              <a
-                href="#textbook"
-                className="flex items-center justify-between rounded-xl bg-blue-50 px-4 py-3 text-sm font-bold text-blue-800 transition hover:bg-blue-100"
-              >
-                <span>പാഠപുസ്തകം PDF</span>
-                <span>→</span>
-              </a>
-              <a
-                href="#important-questions"
-                className="flex items-center justify-between rounded-xl bg-indigo-50 px-4 py-3 text-sm font-bold text-indigo-800 transition hover:bg-indigo-100"
-              >
-                <span>പ്രധാന ചോദ്യോത്തരങ്ങൾ</span>
-                <span>→</span>
-              </a>
-              <a
-                href="#numericals"
-                className="flex items-center justify-between rounded-xl bg-purple-50 px-4 py-3 text-sm font-bold text-purple-800 transition hover:bg-purple-100"
-              >
-                <span>സംഖ്യാ പ്രശ്നങ്ങൾ</span>
-                <span>→</span>
-              </a>
-              <a
-                href="#important-questions"
-                className="flex items-center justify-between rounded-xl bg-amber-50 px-4 py-3 text-sm font-bold text-amber-800 transition hover:bg-amber-100"
-              >
-                <span>അധ്യായത്തിന്റെ റിവിഷൻ</span>
-                <span>→</span>
-              </a>
-            </div>
-          </div>
-
-          {/* Other Subjects */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
-              മറ്റ് SSLC വിഷയങ്ങൾ
-            </h2>
-            <p className="mt-1 text-xs text-slate-500">
-              വിഷയാടിസ്ഥാനത്തിലുള്ള പഠനസാമഗ്രികൾ
-            </p>
-
-            <div className="mt-4 grid grid-cols-2 gap-2">
-              {subjects.map((subject) => (
-                <Link
-                  key={subject.name}
-                  href={subject.href}
-                  className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-center text-xs font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-800"
-                >
-                  {subject.name}
-                </Link>
-              ))}
-            </div>
-          </div>
-
-          {/* Physics Chapters */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
-              SSLC ഫിസിക്സ് അധ്യായങ്ങൾ
-            </h2>
-            <div className="mt-4 space-y-2">
+            {/* Navigation */}
+            <div className="flex flex-wrap items-center justify-between gap-3">
               <Link
                 href="/sslc/physics/chapter-1-mm"
-                className="flex items-center gap-3 rounded-xl bg-slate-50 p-3 transition hover:bg-blue-50"
+                className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-slate-700 transition hover:bg-blue-50 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200"
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100 text-xs font-black text-blue-700">
-                  01
-                </span>
-                <span className="text-sm font-bold text-slate-700">
-                  ശബ്ദതരംഗങ്ങൾ
-                </span>
+                ← മുൻ അധ്യായം: ശബ്ദതരംഗങ്ങൾ
               </Link>
-              <div className="flex items-center gap-3 rounded-xl border border-blue-200 bg-blue-50 p-3">
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-700 text-xs font-black text-white">
-                  02
-                </span>
-                <span className="text-sm font-extrabold text-blue-800">
-                  ലെൻസുകൾ
-                </span>
-                <span className="ml-auto text-[10px] font-bold text-blue-600">
-                  നിലവിലെ അധ്യായം
-                </span>
+
+              <Link
+                href="/sslc/physics"
+                className="rounded-xl bg-blue-700 px-4 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
+              >
+                എല്ലാ ഫിസിക്സ് അധ്യായങ്ങളും →
+              </Link>
+            </div>
+          </div>
+
+          {/* Sidebar */}
+          <aside className="space-y-5 lg:col-span-4">
+            {/* Chapter Resources */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                അധ്യായത്തിലെ പഠനസാമഗ്രികൾ
+              </h2>
+
+              <div className="mt-4 space-y-2">
+                <a
+                  href="#textbook"
+                  className="block rounded-lg bg-blue-50 px-3 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-100 dark:bg-gray-800 dark:text-blue-300"
+                >
+                  പാഠപുസ്തകം PDF →
+                </a>
+                <a
+                  href="#important-questions"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  പ്രധാന ചോദ്യോത്തരങ്ങൾ →
+                </a>
+                <a
+                  href="#numericals"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  സംഖ്യാ പ്രശ്നങ്ങൾ →
+                </a>
+                <a
+                  href="#important-questions"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  അധ്യായത്തിന്റെ റിവിഷൻ →
+                </a>
               </div>
             </div>
-            <Link
-              href="/sslc/physics"
-              className="mt-4 block text-center text-xs font-extrabold text-blue-700 hover:text-blue-900"
-            >
-              എല്ലാ ഫിസിക്സ് പഠനസാമഗ്രികളും →
-            </Link>
-          </div>
 
-          {/* Exam Focus Plus Promo */}
-          <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 via-blue-900 to-blue-700 p-5 text-white shadow-lg">
-            <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[10px] font-extrabold tracking-wider text-blue-100">
-              EXAM FOCUS PLUS
-            </span>
-            <h2 className="mt-4 text-xl font-black leading-snug">
-              മികച്ച തയ്യാറെടുപ്പ്.
-              <br />
-              ഉയർന്ന വിജയം.
-            </h2>
-            <p className="mt-3 text-sm leading-6 text-blue-100">
-              കേരള സിലബസ് പഠനസാമഗ്രികൾ, പ്രധാന ചോദ്യങ്ങൾ, ചോദ്യപേപ്പറുകൾ,
-              വീഡിയോ ക്ലാസുകൾ എന്നിവ ഒരിടത്ത് ലഭ്യമാക്കുന്നു.
-            </p>
-            <Link
-              href="/"
-              className="mt-5 block rounded-xl bg-white px-4 py-3 text-center text-sm font-extrabold text-blue-900 transition hover:bg-blue-50"
-            >
-              Exam Focus Plus സന്ദർശിക്കുക →
-            </Link>
-          </div>
-        </aside>
-      </div>
+            {/* Other SSLC Subjects */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                മറ്റ് SSLC വിഷയങ്ങൾ
+              </h2>
 
-      {/* Footer Note */}
-      <section className="border-t border-slate-200 bg-white">
-        <div className="mx-auto max-w-6xl px-4 py-6 text-center sm:px-6 lg:px-8">
-          <p className="text-xs leading-6 text-slate-500">
+              <div className="mt-4 space-y-1">
+                {subjects.map((subject) => (
+                  <Link
+                    key={subject.name}
+                    href={subject.href}
+                    className="block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-800 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-blue-300"
+                  >
+                    {subject.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {/* Physics Chapters */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                SSLC ഫിസിക്സ് അധ്യായങ്ങൾ
+              </h2>
+
+              <div className="mt-4 space-y-2">
+                <Link
+                  href="/sslc/physics/chapter-1-mm"
+                  className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  <span className="flex h-7 w-7 items-center justify-center rounded-md bg-blue-100 text-xs font-extrabold text-blue-800 dark:bg-gray-700 dark:text-blue-300">
+                    01
+                  </span>
+                  ശബ്ദതരംഗങ്ങൾ
+                </Link>
+
+                <div className="flex items-center gap-3 rounded-lg bg-blue-50 px-3 py-2.5 text-sm font-bold text-blue-800 dark:bg-gray-800 dark:text-blue-300">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-md bg-blue-700 text-xs font-extrabold text-white">
+                    02
+                  </span>
+                  ലെൻസുകൾ
+                  <span className="ml-auto text-[10px] font-bold">
+                    നിലവിലെ അധ്യായം
+                  </span>
+                </div>
+              </div>
+
+              <Link
+                href="/sslc/physics"
+                className="mt-3 block rounded-lg px-3 py-2.5 text-sm font-bold text-blue-700 transition hover:bg-blue-50 dark:text-blue-300 dark:hover:bg-gray-800"
+              >
+                എല്ലാ ഫിസിക്സ് പഠനസാമഗ്രികളും →
+              </Link>
+            </div>
+
+            {/* Exam Focus Plus Promo */}
+            <div className="rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 p-5 text-white shadow-sm">
+              <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[10px] font-extrabold tracking-wider text-blue-100">
+                EXAM FOCUS PLUS
+              </span>
+
+              <h2 className="mt-4 text-xl font-black leading-snug">
+                മികച്ച തയ്യാറെടുപ്പ്.
+                <br />
+                ഉയർന്ന വിജയം.
+              </h2>
+
+              <p className="mt-3 text-sm leading-6 text-blue-100">
+                കേരള സിലബസ് പഠനസാമഗ്രികൾ, പ്രധാന ചോദ്യങ്ങൾ, ചോദ്യപേപ്പറുകൾ,
+                വീഡിയോ ക്ലാസുകൾ എന്നിവ ഒരിടത്ത് ലഭ്യമാക്കുന്നു.
+              </p>
+
+              <Link
+                href="/"
+                className="mt-5 block rounded-lg bg-white px-4 py-3 text-center text-sm font-extrabold text-blue-900 transition hover:bg-blue-50"
+              >
+                Exam Focus Plus സന്ദർശിക്കുക →
+              </Link>
+            </div>
+          </aside>
+        </div>
+
+        {/* Footer Note */}
+        <section className="mt-6 border-t border-slate-200 pt-5 dark:border-gray-800">
+          <p className="text-center text-xs leading-6 text-slate-500 dark:text-gray-400">
             Exam Focus Plus – SSLC ഫിസിക്സ് അധ്യായം 2 ലെൻസുകൾ മലയാളം മീഡിയം
             പഠനസാമഗ്രികൾ, പ്രധാന ചോദ്യോത്തരങ്ങൾ, പത്താം ക്ലാസ് വിദ്യാർത്ഥികൾക്കുള്ള
             പരീക്ഷാ തയ്യാറെടുപ്പ്.
           </p>
-        </div>
-      </section>
+        </section>
+      </div>
     </main>
   );
 }

@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -22,9 +21,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://examfocusplus.in/sslc/physics/chapter-3",
   },
+  openGraph: {
+    title:
+      "SSLC Physics Chapter 3 The World of Colours and Vision Notes & Questions Answers",
+    description:
+      "Study Chapter 3 – The World of Colours and Vision with important questions, answers and revision materials for Kerala SSLC Physics.",
+    url: "https://examfocusplus.in/sslc/physics/chapter-3",
+    siteName: "Exam Focus Plus",
+    type: "article",
+  },
 };
 
-const oneMark = [
+type QA = {
+  q: string;
+  a: string;
+};
+
+const oneMark: QA[] = [
   {
     q: "What is the orderly arrangement of component colours in white light called?",
     a: "It is called the spectrum.",
@@ -87,7 +100,7 @@ const oneMark = [
   },
 ];
 
-const twoMark = [
+const twoMark: QA[] = [
   {
     q: "Why does a light ray deviate towards the base of a prism?",
     a: "When a light ray enters and leaves a prism, it undergoes refraction at the two refracting faces. Due to these refractions, the ray deviates towards the base of the prism.",
@@ -138,7 +151,7 @@ const twoMark = [
   },
 ];
 
-const threeMark = [
+const threeMark: QA[] = [
   {
     q: "Explain the dispersion of sunlight through a glass prism.",
     a: "When a narrow beam of sunlight passes obliquely through a glass prism, it undergoes refraction at both refracting faces. Different colours have different wavelengths and refractive indices in glass. Hence, they undergo different deviations and separate into seven colours. This phenomenon is called dispersion.",
@@ -181,7 +194,7 @@ const threeMark = [
   },
 ];
 
-const longQuestions = [
+const longQuestions: QA[] = [
   {
     q: "Explain the formation of a spectrum when sunlight passes through a glass prism. Why do different colours undergo different deviations?",
     a: "Sunlight is composite light containing different colours. When a narrow beam of sunlight passes obliquely through a glass prism, it undergoes refraction at both refracting faces. The different colours have different wavelengths and refractive indices in glass. Therefore, they undergo different deviations and separate into a spectrum. Violet undergoes maximum deviation because of its shorter wavelength, while red undergoes minimum deviation because of its longer wavelength. The order is Violet, Indigo, Blue, Green, Yellow, Orange and Red.",
@@ -216,7 +229,7 @@ const longQuestions = [
   },
 ];
 
-const applicationQuestions = [
+const applicationQuestions: QA[] = [
   {
     q: "A person can read a book clearly but cannot see the writing on a distant blackboard. Identify the defect and suggest a correction.",
     a: "The person has myopia. It can be corrected using a concave lens of suitable power.",
@@ -269,10 +282,139 @@ const quickFacts = [
   "The sky appears blue due to scattering of shorter wavelength light.",
 ];
 
+const definitions = [
+  {
+    term: "Spectrum",
+    desc: "The orderly arrangement of component colours in white light.",
+  },
+  {
+    term: "Dispersion",
+    desc: "The splitting up of composite light into its component colours.",
+  },
+  {
+    term: "Recombination",
+    desc: "The combination of dispersed component colours to produce white light.",
+  },
+  {
+    term: "Electromagnetic Spectrum",
+    desc: "The orderly distribution of electromagnetic radiations.",
+  },
+  {
+    term: "Persistence of Vision",
+    desc: "The visual experience of an object persists for about 1/16 of a second after it is removed from the field of vision.",
+  },
+  {
+    term: "Scattering",
+    desc: "The irregular and partial directional deviation of light when it encounters particles in a medium.",
+  },
+  {
+    term: "Tyndall Effect",
+    desc: "The scattering of light by particles in a colloidal liquid or suspension, making the path of light visible.",
+  },
+  {
+    term: "Power of Accommodation",
+    desc: "The ability of the eye to adjust the focal length of its lens to see objects at different distances clearly.",
+  },
+  {
+    term: "Near Point",
+    desc: "The nearest point at which an object can be seen clearly.",
+  },
+  {
+    term: "Far Point",
+    desc: "The farthest point at which an object can be seen clearly. For a normal eye, it is considered infinity.",
+  },
+];
+
+const spectrum = [
+  "Gamma rays",
+  "X-rays",
+  "Ultraviolet rays",
+  "Visible light",
+  "Infrared rays",
+  "Microwaves",
+  "Radio waves",
+];
+
+const colourCombinations = [
+  ["Red + Green", "Yellow"],
+  ["Green + Blue", "Cyan"],
+  ["Red + Blue", "Magenta"],
+  ["Red + Green + Blue", "White"],
+];
+
+const complementaryColours = [
+  ["Yellow", "Blue"],
+  ["Magenta", "Green"],
+  ["Cyan", "Red"],
+];
+
+const differences = [
+  ["Short-sightedness", "Long-sightedness"],
+  ["Nearby objects are seen clearly", "Distant objects are seen clearly"],
+  ["Distant objects are not seen clearly", "Nearby objects are not seen clearly"],
+  ["Image forms in front of the retina", "Image forms behind the retina"],
+  ["Corrected using a concave lens", "Corrected using a convex lens"],
+];
+
+const faqs: QA[] = [
+  {
+    q: "What is the title of SSLC Physics Chapter 3?",
+    a: "The World of Colours and Vision.",
+  },
+  {
+    q: "Which colour has the maximum wavelength?",
+    a: "Red.",
+  },
+  {
+    q: "Which type of lens is used to correct short-sightedness?",
+    a: "Concave lens.",
+  },
+  {
+    q: "What causes the blue colour of the sky?",
+    a: "Scattering of shorter wavelength components of sunlight by particles in the atmosphere.",
+  },
+  {
+    q: "What is the normal far point of a healthy eye?",
+    a: "Infinity.",
+  },
+];
+
+const studyTips = [
+  "Learn the order of colours in the spectrum and their deviations.",
+  "Practise the formation of a rainbow and the path of light through a prism.",
+  "Memorise the primary colours, secondary colours and complementary colours.",
+  "Understand scattering, the Tyndall effect and the reasons for the colours of the sky and Sun.",
+  "Practise ray diagrams related to myopia and hypermetropia.",
+];
+
+const topics = [
+  "Dispersion and spectrum",
+  "Rainbow and recombination",
+  "Primary and secondary colours",
+  "Scattering and Tyndall effect",
+  "Eye and power of accommodation",
+  "Myopia, hypermetropia and presbyopia",
+];
+
+const keyTopics = [
+  "Refraction through a prism",
+  "Dispersion of light",
+  "Rainbow",
+  "Recombination of colours",
+  "Electromagnetic spectrum",
+  "Primary and secondary colours",
+  "Persistence of vision",
+  "Scattering and Tyndall effect",
+  "Eye defects and correction",
+];
+
 const chapters = [
   { title: "Chapter 1 – Sound Waves", href: "/sslc/physics/chapter-1" },
   { title: "Chapter 2 – Lenses", href: "/sslc/physics/chapter-2" },
-  { title: "Chapter 3 – The World of Colours and Vision", href: "/sslc/physics/chapter-3" },
+  {
+    title: "Chapter 3 – The World of Colours and Vision",
+    href: "/sslc/physics/chapter-3",
+  },
   { title: "Chapter 4 – Coming Soon", href: "/sslc/physics" },
   { title: "Chapter 5 – Coming Soon", href: "/sslc/physics" },
 ];
@@ -291,738 +433,749 @@ const subjects = [
 
 function QuestionSection({
   title,
-  subtitle,
   questions,
 }: {
   title: string;
-  subtitle: string;
-  questions: { q: string; a: string }[];
+  questions: QA[];
 }) {
   return (
-    <section className="mb-8 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-      <div className="border-b border-slate-200 bg-gradient-to-r from-indigo-50 to-blue-50 px-5 py-4">
-        <h2 className="text-lg font-extrabold text-slate-900">{title}</h2>
-        <p className="mt-1 text-sm text-slate-600">{subtitle}</p>
-      </div>
-      <div className="divide-y divide-slate-100">
-        {questions.map((item, index) => (
-          <details key={index} className="group px-5 py-4">
-            <summary className="flex cursor-pointer list-none items-start gap-3 font-semibold text-slate-800 marker:hidden">
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-xs font-bold text-indigo-700">
-                {index + 1}
-              </span>
-              <span className="flex-1 pt-1 text-sm leading-6">{item.q}</span>
-              <span className="mt-1 text-indigo-600 transition-transform group-open:rotate-180">
-                ▼
-              </span>
-            </summary>
-            <div className="ml-10 mt-3 rounded-xl border border-blue-100 bg-blue-50/70 p-4 text-sm leading-7 text-slate-700">
-              <span className="mb-1 block font-bold text-indigo-700">
-                Answer
-              </span>
-              {item.a}
-            </div>
-          </details>
-        ))}
-      </div>
+    <section className="space-y-2">
+      <h3 className="mb-2 rounded-lg bg-slate-100 px-3 py-2 text-sm font-extrabold text-slate-800 dark:bg-gray-800 dark:text-gray-100">
+        {title}
+      </h3>
+
+      {questions.map((item, index) => (
+        <details
+          key={index}
+          className="group rounded-xl border border-slate-200 bg-white dark:border-gray-700 dark:bg-gray-900"
+        >
+          <summary className="flex cursor-pointer list-none items-start gap-3 p-3.5 text-sm font-semibold text-slate-800 marker:hidden dark:text-gray-100">
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-blue-100 text-xs font-bold text-blue-700 dark:bg-blue-900/50 dark:text-blue-300">
+              {index + 1}
+            </span>
+
+            <span className="flex-1 leading-6">{item.q}</span>
+
+            <span className="mt-1 shrink-0 text-xs text-blue-600 transition-transform group-open:rotate-180 dark:text-blue-400">
+              ▼
+            </span>
+          </summary>
+
+          <div className="border-t border-slate-100 px-4 py-3 text-sm leading-7 text-slate-600 dark:border-gray-800 dark:text-gray-300">
+            <span className="font-bold text-blue-700 dark:text-blue-400">
+              Answer:{" "}
+            </span>
+            {item.a}
+          </div>
+        </details>
+      ))}
     </section>
   );
 }
 
 export default function PhysicsChapter3Page() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
-      <div className="bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-3 text-sm text-slate-500">
-          <Link href="/" className="hover:text-indigo-600">
+    <main className="min-h-screen bg-slate-50 px-3 py-5 text-slate-800 dark:bg-gray-950 dark:text-gray-100 sm:px-6 sm:py-7">
+      <div className="mx-auto max-w-6xl">
+        <div className="mb-4 text-xs text-slate-500 dark:text-gray-400 sm:text-sm">
+          <Link href="/" className="hover:text-blue-700">
             Home
           </Link>
           <span className="mx-2">/</span>
-          <Link href="/sslc" className="hover:text-indigo-600">
+          <Link href="/sslc" className="hover:text-blue-700">
             SSLC
           </Link>
           <span className="mx-2">/</span>
-          <Link href="/sslc/physics" className="hover:text-indigo-600">
+          <Link href="/sslc/physics" className="hover:text-blue-700">
             Physics
           </Link>
           <span className="mx-2">/</span>
-          <span className="font-semibold text-indigo-700">Chapter 3</span>
+          <span className="font-semibold text-blue-700 dark:text-blue-400">
+            Chapter 3
+          </span>
         </div>
-      </div>
 
-      <section className="relative overflow-hidden bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 text-white">
-        <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full bg-blue-400/20 blur-3xl" />
-        <div className="absolute -bottom-28 left-1/3 h-72 w-72 rounded-full bg-indigo-300/20 blur-3xl" />
-        <div className="relative mx-auto max-w-7xl px-4 py-12 md:py-16">
-          <div className="max-w-3xl">
-            <span className="inline-flex rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-blue-100">
-              Kerala SSLC Physics · Class 10
-            </span>
-            <h1 className="mt-5 text-3xl font-black leading-tight md:text-5xl">
-              The World of Colours and Vision
-            </h1>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-indigo-100 md:text-lg">
-              Chapter 3 Notes, Important Questions and Answers, Textbook
-              Resources and Quick Revision for Kerala State Syllabus SSLC
-              Physics.
-            </p>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href="#important-questions"
-                className="rounded-xl bg-white px-5 py-3 text-sm font-bold text-indigo-800 shadow-lg transition hover:-translate-y-0.5 hover:bg-blue-50"
-              >
-                Study Questions
-              </a>
-              <a
-                href="#quick-revision"
-                className="rounded-xl border border-white/40 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20"
-              >
-                Quick Revision
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-9 lg:grid-cols-[minmax(0,1fr)_310px]">
-        <article className="min-w-0">
-          <section className="mb-8 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm md:p-6">
-            <div className="mb-3 flex items-center gap-2">
-              <span className="h-7 w-1.5 rounded-full bg-indigo-600" />
-              <h2 className="text-xl font-extrabold text-slate-900">
-                About This Chapter
-              </h2>
-            </div>
-            <p className="text-sm leading-7 text-slate-600">
-              In this chapter, we explore the nature of colours, dispersion of
-              sunlight, formation of rainbows, electromagnetic radiation,
-              scattering of light and the science of human vision. You will
-              also learn about the structure and function of the eye, defects
-              of vision and their corrections.
-            </p>
-            <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              {[
-                "Dispersion and spectrum",
-                "Rainbow and recombination",
-                "Primary and secondary colours",
-                "Scattering and Tyndall effect",
-                "Eye and power of accommodation",
-                "Myopia, hypermetropia and presbyopia",
-              ].map((topic) => (
-                <div
-                  key={topic}
-                  className="flex items-center gap-2 rounded-xl bg-indigo-50 px-3 py-3 text-sm font-semibold text-indigo-800"
-                >
-                  <span className="text-indigo-500">✓</span>
-                  {topic}
-                </div>
-              ))}
-            </div>
-          </section>
-
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <div className="mb-4">
-              <h2 className="text-xl font-extrabold text-slate-900">
-                SSLC Physics Chapter 3 Textbook PDF
-              </h2>
-              <p className="mt-1 text-sm leading-6 text-slate-500">
-                Select your medium to access the Kerala State Syllabus Physics
-                textbook.
-              </p>
-            </div>
-            <div className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-2xl border border-indigo-100 bg-gradient-to-br from-indigo-50 to-white p-5">
-                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-600 text-xl text-white">
-                  📘
-                </div>
-                <h3 className="font-extrabold text-slate-900">
-                  English Medium
-                </h3>
-                <p className="mt-1 text-sm text-slate-500">
-                  Physics textbook – English
-                </p>
-                <a
-                  href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-ENG.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-indigo-700"
-                >
-                  View / Download PDF
-                </a>
+        <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
+          <div className="space-y-6 lg:col-span-8">
+            {/* Chapter Hero */}
+            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-950 via-blue-800 to-indigo-700 px-5 py-8 text-white shadow-lg sm:px-9 sm:py-10">
+              <div className="absolute -right-3 -top-5 text-8xl opacity-10 sm:text-9xl">
+                🔊
               </div>
-              <div className="rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 to-white p-5">
-                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-xl text-white">
-                  📗
-                </div>
-                <h3 className="font-extrabold text-slate-900">
-                  Malayalam Medium
-                </h3>
-                <p className="mt-1 text-sm text-slate-500">
-                  Physics textbook – Malayalam
-                </p>
-                <a
-                  href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-MAL.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-blue-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-blue-700"
-                >
-                  View / Download PDF
-                </a>
-              </div>
-            </div>
-            <p className="mt-3 text-xs leading-5 text-slate-400">
-              Textbook links are provided for study reference. If a PDF link
-              does not open, check the textbook source for the latest file.
-            </p>
-          </section>
 
-          <section id="important-questions" className="scroll-mt-5">
-            <div className="mb-5">
-              <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">
-                Exam Preparation
+              <div className="relative">
+                <span className="inline-flex rounded-full border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-blue-100">
+                  SSLC PHYSICS · CLASS 10
+                </span>
+
+                <h1 className="mt-4 max-w-2xl text-3xl font-extrabold leading-tight sm:text-4xl">
+                  Chapter 3 – The World of Colours and Vision
+                </h1>
+
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-blue-100 sm:text-base">
+                  Study dispersion, spectrum, rainbow, electromagnetic
+                  radiation, scattering and human vision with important
+                  questions and answers for Kerala SSLC Physics.
+                </p>
+
+                <div className="mt-6 flex flex-wrap gap-2">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    50 Important Questions
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    English & Malayalam
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    Kerala State Syllabus
+                  </span>
+                </div>
+              </div>
+            </section>
+
+            {/* Textbook PDF */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                SCERT Class 10 Textbook
               </span>
-              <h2 className="mt-1 text-2xl font-black text-slate-900">
-                Important Questions and Answers
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                The World of Colours and Vision – Physics Textbook PDF
               </h2>
-              <p className="mt-2 text-sm leading-6 text-slate-500">
-                Practise these chapter-based questions to revise important
-                concepts for the SSLC Physics examination.
+
+              <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-gray-400">
+                Select your medium to view or download the Kerala State
+                Syllabus SSLC Physics textbook.
               </p>
-            </div>
 
-            <QuestionSection
-              title="1 Mark Questions and Answers"
-              subtitle="Definitions, basic concepts and direct questions"
-              questions={oneMark}
-            />
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-xl text-white">
+                    📘
+                  </div>
 
-            <QuestionSection
-              title="2 Mark Questions and Answers"
-              subtitle="Short explanations and concept-based questions"
-              questions={twoMark}
-            />
+                  <h3 className="mt-3 font-extrabold text-slate-900 dark:text-white">
+                    English Medium
+                  </h3>
 
-            <QuestionSection
-              title="3 Mark Questions and Answers"
-              subtitle="Important explanations and application of concepts"
-              questions={threeMark}
-            />
+                  <p className="mt-1 text-sm text-slate-500 dark:text-gray-400">
+                    Physics textbook – English
+                  </p>
 
-            <QuestionSection
-              title="4 & 5 Mark Questions and Answers"
-              subtitle="Detailed answers for descriptive questions"
-              questions={longQuestions}
-            />
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-ENG.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-gray-600 dark:bg-gray-900 dark:text-blue-300"
+                    >
+                      View PDF
+                    </a>
 
-            <QuestionSection
-              title="Application-Based Questions"
-              subtitle="Apply the concepts in real-life situations"
-              questions={applicationQuestions}
-            />
-          </section>
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-ENG.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      download
+                      className="rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                    >
+                      Download
+                    </a>
+                  </div>
+                </div>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <div className="mb-4">
-              <span className="text-xs font-bold uppercase tracking-widest text-blue-600">
+                <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-xl text-white">
+                    📗
+                  </div>
+
+                  <h3 className="mt-3 font-extrabold text-slate-900 dark:text-white">
+                    Malayalam Medium
+                  </h3>
+
+                  <p className="mt-1 text-sm text-slate-500 dark:text-gray-400">
+                    Physics textbook – Malayalam
+                  </p>
+
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-MAL.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-gray-600 dark:bg-gray-900 dark:text-blue-300"
+                    >
+                      View PDF
+                    </a>
+
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-2-MAL.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      download
+                      className="rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                    >
+                      Download
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <p className="mt-3 text-xs leading-5 text-slate-400">
+                Textbook links are provided for study reference. If a PDF link
+                does not open, check the textbook source for the latest file.
+              </p>
+            </section>
+
+            {/* Important Questions */}
+            <section
+              id="important-questions"
+              className="scroll-mt-5 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                Chapter-wise Study Material
+              </span>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                The World of Colours and Vision – Important Questions and
+                Answers
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-gray-400">
+                Practise these chapter-based questions and answers to revise
+                important concepts for the SSLC Physics examination.
+              </p>
+
+              <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-5">
+                {[
+                  { number: "15", label: "1 Mark" },
+                  { number: "12", label: "2 Marks" },
+                  { number: "10", label: "3 Marks" },
+                  { number: "8", label: "4 / 5 Marks" },
+                  { number: "5", label: "Application" },
+                ].map((item) => (
+                  <div
+                    key={item.label}
+                    className="rounded-xl bg-blue-50 p-3 text-center dark:bg-gray-800"
+                  >
+                    <div className="text-2xl font-extrabold text-blue-800 dark:text-blue-300">
+                      {item.number}
+                    </div>
+                    <div className="mt-1 text-xs font-semibold text-slate-600 dark:text-gray-400">
+                      {item.label}
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-6 space-y-5">
+                <QuestionSection
+                  title="1 Mark Questions and Answers"
+                  questions={oneMark}
+                />
+
+                <QuestionSection
+                  title="2 Mark Questions and Answers"
+                  questions={twoMark}
+                />
+
+                <QuestionSection
+                  title="3 Mark Questions and Answers"
+                  questions={threeMark}
+                />
+
+                <QuestionSection
+                  title="4 & 5 Mark Questions and Answers"
+                  questions={longQuestions}
+                />
+
+                <QuestionSection
+                  title="Application-Based Questions"
+                  questions={applicationQuestions}
+                />
+              </div>
+            </section>
+
+            {/* Chapter Overview */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                Chapter Overview
+              </span>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                About SSLC Physics Chapter 3 – The World of Colours and Vision
+              </h2>
+
+              <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-gray-300">
+                In this chapter, we explore the nature of colours, dispersion
+                of sunlight, formation of rainbows, electromagnetic radiation,
+                scattering of light and the science of human vision. You will
+                also learn about the structure and function of the eye, defects
+                of vision and their corrections.
+              </p>
+
+              <h3 className="mt-5 text-sm font-extrabold text-slate-900 dark:text-white">
+                Important Topics
+              </h3>
+
+              <div className="mt-3 flex flex-wrap gap-2">
+                {topics.map((topic) => (
+                  <span
+                    key={topic}
+                    className="rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-800 dark:border-gray-700 dark:bg-gray-800 dark:text-blue-300"
+                  >
+                    {topic}
+                  </span>
+                ))}
+              </div>
+            </section>
+
+            {/* Important Definitions */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
                 Important Concepts
               </span>
-              <h2 className="mt-1 text-xl font-extrabold text-slate-900">
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
                 Important Definitions
               </h2>
-            </div>
-            <div className="space-y-3">
-              {[
-                {
-                  term: "Spectrum",
-                  desc: "The orderly arrangement of component colours in white light.",
-                },
-                {
-                  term: "Dispersion",
-                  desc: "The splitting up of composite light into its component colours.",
-                },
-                {
-                  term: "Recombination",
-                  desc: "The combination of dispersed component colours to produce white light.",
-                },
-                {
-                  term: "Electromagnetic Spectrum",
-                  desc: "The orderly distribution of electromagnetic radiations.",
-                },
-                {
-                  term: "Persistence of Vision",
-                  desc: "The visual experience of an object persists for about 1/16 of a second after it is removed from the field of vision.",
-                },
-                {
-                  term: "Scattering",
-                  desc: "The irregular and partial directional deviation of light when it encounters particles in a medium.",
-                },
-                {
-                  term: "Tyndall Effect",
-                  desc: "The scattering of light by particles in a colloidal liquid or suspension, making the path of light visible.",
-                },
-                {
-                  term: "Power of Accommodation",
-                  desc: "The ability of the eye to adjust the focal length of its lens to see objects at different distances clearly.",
-                },
-                {
-                  term: "Near Point",
-                  desc: "The nearest point at which an object can be seen clearly.",
-                },
-                {
-                  term: "Far Point",
-                  desc: "The farthest point at which an object can be seen clearly. For a normal eye, it is considered infinity.",
-                },
-              ].map((item) => (
-                <div
-                  key={item.term}
-                  className="rounded-xl border border-slate-100 bg-slate-50 p-4"
-                >
-                  <h3 className="font-bold text-indigo-800">{item.term}</h3>
-                  <p className="mt-1 text-sm leading-6 text-slate-600">
-                    {item.desc}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Electromagnetic Spectrum
-            </h2>
-            <p className="mt-2 text-sm leading-7 text-slate-600">
-              The electromagnetic spectrum includes different types of
-              electromagnetic radiations arranged according to wavelength.
-              The order of increasing wavelength is:
-            </p>
-            <div className="mt-4 overflow-x-auto rounded-xl border border-indigo-100">
-              <div className="min-w-[520px]">
-                {[
-                  "Gamma rays",
-                  "X-rays",
-                  "Ultraviolet rays",
-                  "Visible light",
-                  "Infrared rays",
-                  "Microwaves",
-                  "Radio waves",
-                ].map((radiation, index) => (
+              <div className="mt-4 space-y-3">
+                {definitions.map((item) => (
                   <div
-                    key={radiation}
-                    className={
-                      "flex items-center justify-between border-b border-indigo-100 px-4 py-3 last:border-0 " +
-                      (index % 2 === 0 ? "bg-indigo-50/70" : "bg-white")
-                    }
+                    key={item.term}
+                    className="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-gray-700 dark:bg-gray-800"
                   >
-                    <span className="text-sm font-semibold text-slate-800">
-                      {index + 1}. {radiation}
+                    <h3 className="font-bold text-blue-800 dark:text-blue-300">
+                      {item.term}
+                    </h3>
+                    <p className="mt-1 text-sm leading-6 text-slate-600 dark:text-gray-300">
+                      {item.desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Electromagnetic Spectrum */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                Electromagnetic Spectrum
+              </h2>
+
+              <p className="mt-2 text-sm leading-7 text-slate-600 dark:text-gray-300">
+                The electromagnetic spectrum includes different types of
+                electromagnetic radiations arranged according to wavelength.
+                The order of increasing wavelength is:
+              </p>
+
+              <div className="mt-4 overflow-x-auto rounded-xl border border-blue-100 dark:border-gray-700">
+                <div className="min-w-[520px]">
+                  {spectrum.map((radiation, index) => (
+                    <div
+                      key={radiation}
+                      className={
+                        "flex items-center justify-between border-b border-blue-100 px-4 py-3 last:border-0 dark:border-gray-700 " +
+                        (index % 2 === 0
+                          ? "bg-blue-50/70 dark:bg-gray-800"
+                          : "bg-white dark:bg-gray-900")
+                      }
+                    >
+                      <span className="text-sm font-semibold text-slate-800 dark:text-gray-200">
+                        {index + 1}. {radiation}
+                      </span>
+
+                      <span className="text-xs font-medium text-slate-500 dark:text-gray-400">
+                        {index === 0
+                          ? "Shortest wavelength"
+                          : index === 6
+                            ? "Longest wavelength"
+                            : ""}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <p className="mt-3 text-xs leading-5 text-slate-500 dark:text-gray-400">
+                This list is arranged in increasing order of wavelength.
+              </p>
+            </section>
+
+            {/* Primary and Secondary Colours */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                Primary and Secondary Colours
+              </h2>
+
+              <p className="mt-2 text-sm leading-7 text-slate-600 dark:text-gray-300">
+                Red, green and blue are the primary colours of light. Combining
+                two primary colours produces a secondary colour.
+              </p>
+
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full min-w-[400px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="bg-blue-700 text-white">
+                      <th className="p-3">Combination</th>
+                      <th className="p-3">Result</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {colourCombinations.map((item, index) => (
+                      <tr
+                        key={item[0]}
+                        className={
+                          index % 2 === 0
+                            ? "bg-blue-50 dark:bg-gray-800"
+                            : "bg-white dark:bg-gray-900"
+                        }
+                      >
+                        <td className="border-b border-slate-200 p-3 font-semibold dark:border-gray-700">
+                          {item[0]}
+                        </td>
+                        <td className="border-b border-slate-200 p-3 text-slate-700 dark:border-gray-700 dark:text-gray-300">
+                          {item[1]}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              <h3 className="mt-6 font-bold text-slate-900 dark:text-white">
+                Complementary Colours
+              </h3>
+
+              <div className="mt-3 overflow-x-auto">
+                <table className="w-full min-w-[400px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="bg-blue-700 text-white">
+                      <th className="p-3">Secondary Colour</th>
+                      <th className="p-3">Complementary Colour</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {complementaryColours.map((item, index) => (
+                      <tr
+                        key={item[0]}
+                        className={
+                          index % 2 === 0
+                            ? "bg-blue-50 dark:bg-gray-800"
+                            : "bg-white dark:bg-gray-900"
+                        }
+                      >
+                        <td className="border-b border-slate-200 p-3 font-semibold dark:border-gray-700">
+                          {item[0]}
+                        </td>
+                        <td className="border-b border-slate-200 p-3 dark:border-gray-700">
+                          {item[1]}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {/* Quick Revision */}
+            <section
+              id="quick-revision"
+              className="scroll-mt-5 rounded-2xl border border-blue-100 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                Last Minute Preparation
+              </span>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
+                Quick Revision – Chapter 3
+              </h2>
+
+              <div className="mt-4 space-y-2">
+                {quickFacts.map((fact, index) => (
+                  <div
+                    key={index}
+                    className="flex items-start gap-3 rounded-xl bg-slate-50 p-3 dark:bg-gray-800"
+                  >
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-blue-100 text-xs font-bold text-blue-700 dark:bg-blue-900/50 dark:text-blue-300">
+                      {index + 1}
                     </span>
-                    <span className="text-xs font-medium text-slate-500">
-                      {index === 0
-                        ? "Shortest wavelength"
-                        : index === 6
-                          ? "Longest wavelength"
-                          : ""}
+
+                    <p className="text-sm leading-6 text-slate-700 dark:text-gray-300">
+                      {fact}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Important Values */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                Important Values to Remember
+              </h2>
+
+              <div className="mt-4 space-y-3">
+                {formulas.map((item) => (
+                  <div
+                    key={item.name}
+                    className="flex flex-col justify-between gap-2 rounded-xl bg-slate-50 p-4 dark:bg-gray-800 sm:flex-row sm:items-center"
+                  >
+                    <span className="text-sm font-medium text-slate-700 dark:text-gray-300">
+                      {item.name}
+                    </span>
+
+                    <span className="rounded-lg bg-blue-100 px-3 py-2 text-sm font-extrabold text-blue-800 dark:bg-blue-900/50 dark:text-blue-300">
+                      {item.formula}
                     </span>
                   </div>
                 ))}
               </div>
-            </div>
-            <p className="mt-3 text-xs leading-5 text-slate-500">
-              This list is arranged in increasing order of wavelength.
-            </p>
-          </section>
+            </section>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Primary and Secondary Colours
-            </h2>
-            <p className="mt-2 text-sm leading-7 text-slate-600">
-              Red, green and blue are the primary colours of light. Combining
-              two primary colours produces a secondary colour.
-            </p>
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full min-w-[400px] border-collapse text-left text-sm">
-                <thead>
-                  <tr className="bg-indigo-700 text-white">
-                    <th className="p-3">Combination</th>
-                    <th className="p-3">Result</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    ["Red + Green", "Yellow"],
-                    ["Green + Blue", "Cyan"],
-                    ["Red + Blue", "Magenta"],
-                    ["Red + Green + Blue", "White"],
-                  ].map((item, index) => (
-                    <tr
-                      key={item[0]}
-                      className={index % 2 === 0 ? "bg-indigo-50" : "bg-white"}
-                    >
-                      <td className="border-b border-slate-200 p-3 font-semibold">
-                        {item[0]}
-                      </td>
-                      <td className="border-b border-slate-200 p-3 text-slate-700">
-                        {item[1]}
-                      </td>
+            {/* Important Differences */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                Important Differences
+              </h2>
+
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full min-w-[520px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr className="bg-blue-700 text-white">
+                      <th className="p-3">Myopia</th>
+                      <th className="p-3">Hypermetropia</th>
                     </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <h3 className="mt-6 font-bold text-slate-900">
-              Complementary Colours
-            </h3>
-            <div className="mt-3 overflow-x-auto">
-              <table className="w-full min-w-[400px] border-collapse text-left text-sm">
-                <thead>
-                  <tr className="bg-blue-700 text-white">
-                    <th className="p-3">Secondary Colour</th>
-                    <th className="p-3">Complementary Colour</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    ["Yellow", "Blue"],
-                    ["Magenta", "Green"],
-                    ["Cyan", "Red"],
-                  ].map((item, index) => (
-                    <tr
-                      key={item[0]}
-                      className={index % 2 === 0 ? "bg-blue-50" : "bg-white"}
-                    >
-                      <td className="border-b border-slate-200 p-3 font-semibold">
-                        {item[0]}
-                      </td>
-                      <td className="border-b border-slate-200 p-3">
-                        {item[1]}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
+                  </thead>
+                  <tbody>
+                    {differences.map((item, index) => (
+                      <tr
+                        key={index}
+                        className={
+                          index % 2 === 0
+                            ? "bg-blue-50 dark:bg-gray-800"
+                            : "bg-white dark:bg-gray-900"
+                        }
+                      >
+                        <td className="border-b border-slate-200 p-3 dark:border-gray-700">
+                          {item[0]}
+                        </td>
+                        <td className="border-b border-slate-200 p-3 dark:border-gray-700">
+                          {item[1]}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
 
-          <section
-            id="quick-revision"
-            className="mb-8 scroll-mt-5 rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-blue-50 p-5 shadow-sm md:p-6"
-          >
-            <span className="text-xs font-bold uppercase tracking-widest text-indigo-600">
-              Last Minute Preparation
-            </span>
-            <h2 className="mt-1 text-xl font-extrabold text-slate-900">
-              Quick Revision – Chapter 3
-            </h2>
-            <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              {quickFacts.map((fact, index) => (
-                <div
-                  key={index}
-                  className="flex items-start gap-3 rounded-xl border border-white bg-white/80 p-3"
-                >
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-xs font-bold text-indigo-700">
-                    {index + 1}
-                  </span>
-                  <p className="text-sm leading-6 text-slate-700">{fact}</p>
-                </div>
-              ))}
-            </div>
-          </section>
+            {/* FAQ */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                Frequently Asked Questions
+              </h2>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Important Values to Remember
-            </h2>
-            <div className="mt-4 space-y-3">
-              {formulas.map((item) => (
-                <div
-                  key={item.name}
-                  className="flex flex-col justify-between gap-2 rounded-xl bg-slate-50 p-4 sm:flex-row sm:items-center"
-                >
-                  <span className="text-sm font-medium text-slate-700">
-                    {item.name}
-                  </span>
-                  <span className="rounded-lg bg-indigo-100 px-3 py-2 text-sm font-extrabold text-indigo-800">
-                    {item.formula}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </section>
+              <div className="mt-4 space-y-2">
+                {faqs.map((item, index) => (
+                  <details
+                    key={index}
+                    className="group rounded-xl border border-slate-200 bg-white dark:border-gray-700 dark:bg-gray-900"
+                  >
+                    <summary className="flex cursor-pointer list-none items-start gap-3 p-3.5 text-sm font-semibold text-slate-800 dark:text-gray-100">
+                      <span className="flex-1 leading-6">{item.q}</span>
+                      <span className="mt-1 text-xs text-blue-600 transition-transform group-open:rotate-180 dark:text-blue-400">
+                        ▼
+                      </span>
+                    </summary>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Important Differences
-            </h2>
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full min-w-[520px] border-collapse text-left text-sm">
-                <thead>
-                  <tr className="bg-indigo-700 text-white">
-                    <th className="p-3">Myopia</th>
-                    <th className="p-3">Hypermetropia</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    [
-                      "Short-sightedness",
-                      "Long-sightedness",
-                    ],
-                    [
-                      "Nearby objects are seen clearly",
-                      "Distant objects are seen clearly",
-                    ],
-                    [
-                      "Distant objects are not seen clearly",
-                      "Nearby objects are not seen clearly",
-                    ],
-                    [
-                      "Image forms in front of the retina",
-                      "Image forms behind the retina",
-                    ],
-                    [
-                      "Corrected using a concave lens",
-                      "Corrected using a convex lens",
-                    ],
-                  ].map((item, index) => (
-                    <tr
-                      key={index}
-                      className={index % 2 === 0 ? "bg-indigo-50" : "bg-white"}
-                    >
-                      <td className="border-b border-slate-200 p-3">
-                        {item[0]}
-                      </td>
-                      <td className="border-b border-slate-200 p-3">
-                        {item[1]}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
+                    <div className="border-t border-slate-100 px-4 py-3 text-sm leading-7 text-slate-600 dark:border-gray-800 dark:text-gray-300">
+                      <span className="font-bold text-blue-700 dark:text-blue-400">
+                        Answer:{" "}
+                      </span>
+                      {item.a}
+                    </div>
+                  </details>
+                ))}
+              </div>
+            </section>
 
-          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Frequently Asked Questions
-            </h2>
-            <div className="mt-4 divide-y divide-slate-100">
-              {[
-                {
-                  q: "What is the title of SSLC Physics Chapter 3?",
-                  a: "The World of Colours and Vision.",
-                },
-                {
-                  q: "Which colour has the maximum wavelength?",
-                  a: "Red.",
-                },
-                {
-                  q: "Which type of lens is used to correct short-sightedness?",
-                  a: "Concave lens.",
-                },
-                {
-                  q: "What causes the blue colour of the sky?",
-                  a: "Scattering of shorter wavelength components of sunlight by particles in the atmosphere.",
-                },
-                {
-                  q: "What is the normal far point of a healthy eye?",
-                  a: "Infinity.",
-                },
-              ].map((item, index) => (
-                <details key={index} className="group py-4">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-slate-800">
-                    {item.q}
-                    <span className="text-indigo-600 group-open:rotate-180">
-                      ▼
+            {/* Study Tips */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                Study Tips for This Chapter
+              </h2>
+
+              <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-600 dark:text-gray-300">
+                {studyTips.map((tip) => (
+                  <li key={tip} className="flex gap-2">
+                    <span className="font-bold text-blue-600 dark:text-blue-400">
+                      ✓
                     </span>
-                  </summary>
-                  <p className="mt-3 rounded-xl bg-slate-50 p-4 text-sm leading-6 text-slate-600">
-                    {item.a}
-                  </p>
-                </details>
-              ))}
-            </div>
-          </section>
+                    {tip}
+                  </li>
+                ))}
+              </ul>
+            </section>
 
-          <section className="mb-8 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm md:p-6">
-            <h2 className="text-xl font-extrabold text-slate-900">
-              Study Tips for This Chapter
-            </h2>
-            <ul className="mt-4 space-y-3 text-sm leading-6 text-slate-600">
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Learn the order of colours in the spectrum and their deviations.
-              </li>
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Practise the formation of a rainbow and the path of light through a prism.
-              </li>
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Memorise the primary colours, secondary colours and complementary colours.
-              </li>
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Understand scattering, the Tyndall effect and the reasons for the colours of the sky and Sun.
-              </li>
-              <li className="flex gap-2">
-                <span className="font-bold text-indigo-600">✓</span>
-                Practise ray diagrams related to myopia and hypermetropia.
-              </li>
-            </ul>
-          </section>
+            {/* YouTube */}
+            <section className="rounded-2xl border border-red-200 bg-white p-5 text-center shadow-sm dark:border-red-900 dark:bg-gray-900 sm:p-6">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-2xl text-red-600 dark:bg-red-950">
+                ▶
+              </div>
 
-          <section className="mb-8 rounded-2xl border border-red-200 bg-gradient-to-r from-red-50 to-white p-6 text-center">
-            <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-red-100 text-2xl">
-              ▶
-            </div>
-            <h2 className="mt-3 text-xl font-extrabold text-slate-900">
-              Learn with Exam Focus Plus
-            </h2>
-            <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-600">
-              Watch SSLC study videos, chapter explanations and exam
-              preparation resources on our YouTube channel.
-            </p>
-            <a
-              href="https://www.youtube.com/@examfocusplus-hg7hb"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center justify-center rounded-xl border-2 border-red-500 px-6 py-3 text-sm font-extrabold text-red-600 transition hover:bg-red-600 hover:text-white"
-            >
-              Visit YouTube Channel
-            </a>
-          </section>
+              <h2 className="mt-3 text-xl font-extrabold text-slate-900 dark:text-white">
+                Learn with Exam Focus Plus
+              </h2>
 
-          <nav className="grid gap-3 sm:grid-cols-2">
-            <Link
-              href="/sslc/physics/chapter-2"
-              className="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-indigo-300 hover:bg-indigo-50"
-            >
-              <span className="block text-xs font-semibold text-slate-400">
-                Previous Chapter
-              </span>
-              <span className="mt-1 block font-bold text-indigo-800">
+              <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-600 dark:text-gray-300">
+                Watch SSLC study videos, chapter explanations and exam
+                preparation resources on our YouTube channel.
+              </p>
+
+              <a
+                href="https://www.youtube.com/@examfocusplus-hg7hb"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex items-center justify-center rounded-xl border-2 border-red-500 px-6 py-3 text-sm font-extrabold text-red-600 transition hover:bg-red-600 hover:text-white"
+              >
+                Visit YouTube Channel
+              </a>
+            </section>
+
+            {/* Chapter Navigation */}
+            <nav className="flex flex-wrap gap-3">
+              <Link
+                href="/sslc/physics/chapter-2"
+                className="flex-1 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-blue-800 transition hover:border-blue-300 hover:bg-blue-50 dark:border-gray-700 dark:bg-gray-900 dark:text-blue-300"
+              >
                 ← Chapter 2 – Lenses
-              </span>
-            </Link>
-            <Link
-              href="/sslc/physics"
-              className="rounded-xl border border-slate-200 bg-white p-4 text-right transition hover:border-indigo-300 hover:bg-indigo-50"
-            >
-              <span className="block text-xs font-semibold text-slate-400">
-                Physics Resources
-              </span>
-              <span className="mt-1 block font-bold text-indigo-800">
+              </Link>
+
+              <Link
+                href="/sslc/physics"
+                className="flex-1 rounded-xl bg-blue-700 px-4 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+              >
                 All Physics Chapters →
-              </span>
-            </Link>
-          </nav>
-        </article>
-
-        <aside className="space-y-6">
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900">
-              SSLC Physics Chapters
-            </h2>
-            <div className="mt-3 space-y-2">
-              {chapters.map((chapter, index) => (
-                <Link
-                  key={chapter.title}
-                  href={chapter.href}
-                  className={
-                    "block rounded-xl px-3 py-3 text-sm font-semibold transition " +
-                    (index === 2
-                      ? "bg-indigo-600 text-white shadow-sm"
-                      : "bg-slate-50 text-slate-700 hover:bg-indigo-50 hover:text-indigo-700")
-                  }
-                >
-                  {chapter.title}
-                </Link>
-              ))}
-            </div>
-          </section>
-
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900">
-              SSLC Subject Resources
-            </h2>
-            <div className="mt-3 space-y-2">
-              {subjects.map((subject) => (
-                <Link
-                  key={subject.title}
-                  href={subject.href}
-                  className="flex items-center justify-between rounded-xl bg-slate-50 px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-700"
-                >
-                  {subject.title}
-                  <span className="text-indigo-500">→</span>
-                </Link>
-              ))}
-            </div>
-          </section>
-
-          <section className="overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 p-5 text-white shadow-lg">
-            <span className="text-xs font-bold uppercase tracking-widest text-blue-200">
-              Exam Focus Plus
-            </span>
-            <h2 className="mt-3 text-xl font-extrabold">
-              Prepare Better. Score Better.
-            </h2>
-            <p className="mt-2 text-sm leading-6 text-indigo-100">
-              Find study materials, question papers, answer keys and exam
-              updates for Kerala students.
-            </p>
-            <Link
-              href="/"
-              className="mt-5 inline-flex rounded-xl bg-white px-4 py-3 text-sm font-bold text-indigo-800 transition hover:bg-blue-50"
-            >
-              Explore Website →
-            </Link>
-          </section>
-
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
-              Chapter 3 – Key Topics
-            </h2>
-            <ul className="mt-3 space-y-2 text-sm leading-6 text-slate-600">
-              {[
-                "Refraction through a prism",
-                "Dispersion of light",
-                "Rainbow",
-                "Recombination of colours",
-                "Electromagnetic spectrum",
-                "Primary and secondary colours",
-                "Persistence of vision",
-                "Scattering and Tyndall effect",
-                "Eye defects and correction",
-              ].map((topic) => (
-                <li key={topic} className="flex gap-2">
-                  <span className="text-indigo-500">•</span>
-                  {topic}
-                </li>
-              ))}
-            </ul>
-          </section>
-        </aside>
-      </div>
-
-      <footer className="border-t border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-7 text-center text-sm text-slate-500 md:flex-row md:items-center md:justify-between md:text-left">
-          <p>
-            © {new Date().getFullYear()} Exam Focus Plus. All Rights Reserved.
-          </p>
-          <div className="flex justify-center gap-4">
-            <Link href="/" className="hover:text-indigo-600">
-              Home
-            </Link>
-            <Link href="/sslc" className="hover:text-indigo-600">
-              SSLC
-            </Link>
-            <Link href="/sslc/physics" className="hover:text-indigo-600">
-              Physics
-            </Link>
+              </Link>
+            </nav>
           </div>
+
+          {/* Sidebar */}
+          <aside className="space-y-5 lg:col-span-4">
+            {/* Chapter Resources */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900 dark:border-gray-800 dark:text-white">
+                Chapter Resources
+              </h2>
+
+              <div className="mt-3 space-y-2">
+                <a
+                  href="#important-questions"
+                  className="block rounded-lg bg-blue-50 px-3 py-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-100 dark:bg-gray-800 dark:text-blue-300"
+                >
+                  Important Questions and Answers
+                </a>
+
+                <a
+                  href="#quick-revision"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  Quick Revision Notes
+                </a>
+
+                <a
+                  href="#important-questions"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  Chapter-wise Questions
+                </a>
+              </div>
+            </section>
+
+            {/* Physics Chapters */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900 dark:border-gray-800 dark:text-white">
+                SSLC Physics Chapters
+              </h2>
+
+              <div className="mt-3 space-y-2">
+                {chapters.map((chapter, index) => (
+                  <Link
+                    key={chapter.title}
+                    href={chapter.href}
+                    className={
+                      "block rounded-lg px-3 py-2.5 text-sm font-semibold transition " +
+                      (index === 2
+                        ? "bg-blue-700 text-white"
+                        : "bg-slate-50 text-slate-700 hover:bg-blue-50 hover:text-blue-700 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700")
+                    }
+                  >
+                    {chapter.title}
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {/* Other Subjects */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="border-b border-slate-100 pb-3 text-lg font-extrabold text-slate-900 dark:border-gray-800 dark:text-white">
+                Other SSLC Subjects
+              </h2>
+
+              <div className="mt-3 space-y-2">
+                {subjects.map((subject) => (
+                  <Link
+                    key={subject.title}
+                    href={subject.href}
+                    className="flex items-center justify-between rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-700 dark:text-gray-300 dark:hover:bg-gray-800"
+                  >
+                    {subject.title}
+                    <span className="text-blue-600 dark:text-blue-400">→</span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {/* Key Topics */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                Chapter 3 – Key Topics
+              </h2>
+
+              <ul className="mt-3 space-y-2 text-sm leading-6 text-slate-600 dark:text-gray-300">
+                {keyTopics.map((topic) => (
+                  <li key={topic} className="flex gap-2">
+                    <span className="text-blue-600 dark:text-blue-400">•</span>
+                    {topic}
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            {/* Exam Focus Plus Promo */}
+            <section className="overflow-hidden rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 p-5 text-white shadow-sm">
+              <span className="text-xs font-bold uppercase tracking-widest text-blue-200">
+                Exam Focus Plus
+              </span>
+
+              <h2 className="mt-3 text-xl font-extrabold">
+                Prepare Better. Score Higher.
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-blue-100">
+                Find study materials, question papers, answer keys and exam
+                updates for Kerala students.
+              </p>
+
+              <Link
+                href="/"
+                className="mt-5 inline-flex rounded-xl bg-white px-4 py-3 text-sm font-bold text-blue-800 transition hover:bg-blue-50"
+              >
+                Explore Website →
+              </Link>
+            </section>
+          </aside>
         </div>
-      </footer>
+      </div>
     </main>
   );
 }
