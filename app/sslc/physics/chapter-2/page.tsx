@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -253,6 +252,19 @@ const subjects = [
   { name: "Hindi", href: "/sslc/hindi" },
 ];
 
+const topics = [
+  "Convex Lens and Concave Lens",
+  "Terms Related to Lenses",
+  "Principal Focus and Focal Length",
+  "Image Formation by Lenses",
+  "Ray Diagrams",
+  "Lens Equation",
+  "Cartesian Sign Convention",
+  "Magnification and Power",
+  "Compound Microscope",
+  "Refracting Telescope",
+];
+
 function QuestionSection({
   title,
   subtitle,
@@ -266,14 +278,16 @@ function QuestionSection({
 }) {
   return (
     <section id={id} className="scroll-mt-24">
-      <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+      <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h3 className="text-xl font-extrabold text-slate-900 sm:text-2xl">
+          <h3 className="text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
             {title}
           </h3>
-          <p className="mt-1 text-sm text-slate-500">{subtitle}</p>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            {subtitle}
+          </p>
         </div>
-        <span className="w-fit rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700">
+        <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700 dark:bg-blue-950 dark:text-blue-300">
           {questions.length} Questions
         </span>
       </div>
@@ -282,16 +296,18 @@ function QuestionSection({
         {questions.map((item, index) => (
           <details
             key={item.q}
-            className="group overflow-hidden rounded-xl border border-slate-200 bg-white transition hover:border-blue-200 hover:shadow-sm"
+            className="group overflow-hidden rounded-xl border border-slate-200 bg-white transition hover:border-blue-300 hover:shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:hover:border-blue-700"
           >
             <summary className="flex cursor-pointer list-none items-start gap-3 p-4 sm:p-5">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-sm font-extrabold text-blue-700">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-sm font-extrabold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
                 {index + 1}
               </span>
-              <span className="flex-1 pt-1 text-sm font-bold leading-6 text-slate-800 sm:text-base">
+
+              <span className="flex-1 pt-1 text-sm font-bold leading-6 text-slate-800 dark:text-slate-100 sm:text-base">
                 {item.q}
               </span>
-              <span className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition group-open:rotate-180">
+
+              <span className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition group-open:rotate-180 dark:bg-slate-800 dark:text-slate-300">
                 <svg
                   className="h-4 w-4"
                   viewBox="0 0 20 20"
@@ -306,11 +322,12 @@ function QuestionSection({
                 </svg>
               </span>
             </summary>
-            <div className="border-t border-slate-100 bg-blue-50/40 px-4 py-4 sm:px-5 sm:py-5">
-              <p className="mb-2 text-xs font-extrabold uppercase tracking-wider text-blue-700">
+
+            <div className="border-t border-slate-100 bg-blue-50/50 px-4 py-4 dark:border-slate-700 dark:bg-blue-950/30 sm:px-5 sm:py-5">
+              <p className="mb-2 text-xs font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
                 Answer
               </p>
-              <p className="whitespace-pre-line pl-0 text-sm leading-7 text-slate-700 sm:pl-11 sm:text-[15px]">
+              <p className="whitespace-pre-line text-sm leading-7 text-slate-700 dark:text-slate-300 sm:pl-11 sm:text-[15px]">
                 {item.a}
               </p>
             </div>
@@ -330,14 +347,14 @@ export default function ChapterTwoPage() {
     numericals.length;
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
-      {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-indigo-950 via-blue-900 to-blue-700">
-        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-blue-400/10 blur-3xl" />
-        <div className="absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-indigo-400/20 blur-3xl" />
+    <main className="min-h-screen bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100">
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700">
+        <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/10 blur-3xl" />
+        <div className="absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-indigo-300/20 blur-3xl" />
 
-        <div className="relative mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-          <div className="mb-6 flex flex-wrap items-center gap-2 text-xs font-medium text-blue-100 sm:text-sm">
+        <div className="relative mx-auto max-w-6xl px-4 py-9 sm:px-6 sm:py-12 lg:px-8">
+          <nav className="mb-5 flex flex-wrap items-center gap-2 text-xs font-semibold text-blue-100 sm:text-sm">
             <Link href="/" className="transition hover:text-white">
               Home
             </Link>
@@ -351,53 +368,61 @@ export default function ChapterTwoPage() {
             </Link>
             <span>/</span>
             <span className="text-white">Chapter 2</span>
-          </div>
+          </nav>
 
-          <div className="max-w-3xl">
-            <span className="inline-flex rounded-full border border-blue-300/30 bg-white/10 px-4 py-1.5 text-xs font-bold tracking-wider text-blue-100">
-              KERALA STATE SYLLABUS • STANDARD 10
-            </span>
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+            <div className="max-w-3xl">
+              <span className="inline-flex rounded-full border border-blue-200/30 bg-white/10 px-3 py-1 text-[11px] font-extrabold tracking-wider text-blue-100">
+                KERALA STATE SYLLABUS • STANDARD 10
+              </span>
 
-            <h1 className="mt-5 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
-              SSLC Physics Chapter 2
-              <span className="mt-2 block text-blue-200">Lenses</span>
-            </h1>
+              <h1 className="mt-4 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
+                SSLC Physics Chapter 2
+                <span className="mt-1 block text-blue-200">Lenses</span>
+              </h1>
 
-            <p className="mt-5 max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
-              Study Chapter 2 – Lenses with important questions and answers,
-              explanations, lens equations, numerical problems and revision
-              materials for Kerala SSLC Physics.
-            </p>
+              <p className="mt-4 max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
+                Study Chapter 2 – Lenses with important questions and answers,
+                explanations, lens equations, numerical problems and revision
+                materials for Kerala SSLC Physics.
+              </p>
 
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href="#important-questions"
-                className="rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-blue-900 shadow-lg transition hover:-translate-y-0.5 hover:bg-blue-50"
-              >
-                Explore Important Q&A
-              </a>
-              <a
-                href="#textbook"
-                className="rounded-xl border border-white/30 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20"
-              >
-                Textbook PDF
-              </a>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a
+                  href="#important-questions"
+                  className="rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-blue-900 shadow-md transition hover:bg-blue-50"
+                >
+                  Important Questions
+                </a>
+                <a
+                  href="#textbook"
+                  className="rounded-xl border border-white/30 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20"
+                >
+                  Textbook PDF
+                </a>
+              </div>
             </div>
 
-            <div className="mt-9 grid max-w-xl grid-cols-3 gap-3">
-              <div className="rounded-xl border border-white/10 bg-white/10 p-3">
+            <div className="grid w-full grid-cols-3 gap-2 sm:max-w-xs">
+              <div className="rounded-xl border border-white/15 bg-white/10 p-3 text-center">
                 <p className="text-2xl font-black text-white">
                   {totalQuestions}
                 </p>
-                <p className="mt-1 text-xs text-blue-100">Important Q&A</p>
+                <p className="mt-1 text-[10px] font-semibold text-blue-100 sm:text-xs">
+                  Questions
+                </p>
               </div>
-              <div className="rounded-xl border border-white/10 bg-white/10 p-3">
+              <div className="rounded-xl border border-white/15 bg-white/10 p-3 text-center">
                 <p className="text-2xl font-black text-white">5</p>
-                <p className="mt-1 text-xs text-blue-100">Question Groups</p>
+                <p className="mt-1 text-[10px] font-semibold text-blue-100 sm:text-xs">
+                  Groups
+                </p>
               </div>
-              <div className="rounded-xl border border-white/10 bg-white/10 p-3">
+              <div className="rounded-xl border border-white/15 bg-white/10 p-3 text-center">
                 <p className="text-2xl font-black text-white">10</p>
-                <p className="mt-1 text-xs text-blue-100">Study Topics</p>
+                <p className="mt-1 text-[10px] font-semibold text-blue-100 sm:text-xs">
+                  Topics
+                </p>
               </div>
             </div>
           </div>
@@ -405,25 +430,25 @@ export default function ChapterTwoPage() {
       </section>
 
       {/* Main Content */}
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-7 px-4 py-8 sm:px-6 lg:grid-cols-12 lg:px-8">
-        <div className="space-y-8 lg:col-span-8">
-          {/* Chapter Introduction */}
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 py-7 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div className="space-y-6 lg:col-span-8">
+          {/* Chapter Overview */}
+          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-50 text-xl">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-100 text-xl dark:bg-blue-950">
                 🔍
               </div>
               <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-indigo-600">
+                <p className="text-[11px] font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
                   Physics • Chapter 2
                 </p>
-                <h2 className="text-xl font-extrabold text-slate-900">
+                <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
                   About This Chapter
                 </h2>
               </div>
             </div>
 
-            <p className="mt-5 text-sm leading-7 text-slate-600">
+            <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-slate-300">
               Lenses are transparent optical devices that refract light. In
               this chapter, you will learn about convex and concave lenses,
               their characteristics, principal focus, focal length and image
@@ -433,27 +458,16 @@ export default function ChapterTwoPage() {
               telescopes.
             </p>
 
-            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {[
-                "Convex Lens and Concave Lens",
-                "Terms Related to Lenses",
-                "Principal Focus and Focal Length",
-                "Image Formation by Lenses",
-                "Ray Diagrams",
-                "Lens Equation",
-                "Cartesian Sign Convention",
-                "Magnification and Power",
-                "Compound Microscope",
-                "Refracting Telescope",
-              ].map((topic, index) => (
+            <div className="mt-5 grid gap-2 sm:grid-cols-2">
+              {topics.map((topic, index) => (
                 <div
                   key={topic}
-                  className="flex items-center gap-3 rounded-xl bg-slate-50 px-4 py-3"
+                  className="flex items-center gap-3 rounded-xl bg-slate-50 px-3 py-3 dark:bg-slate-800"
                 >
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-xs font-extrabold text-blue-700">
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-xs font-extrabold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
                     {index + 1}
                   </span>
-                  <span className="text-sm font-semibold text-slate-700">
+                  <span className="text-sm font-semibold text-slate-700 dark:text-slate-200">
                     {topic}
                   </span>
                 </div>
@@ -461,35 +475,36 @@ export default function ChapterTwoPage() {
             </div>
           </section>
 
-          {/* Textbook Resources */}
+          {/* Textbook PDF */}
           <section
             id="textbook"
-            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
+            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6"
           >
             <div className="mb-5">
-              <p className="text-xs font-bold uppercase tracking-wider text-blue-600">
-                Official Study Reference
+              <p className="text-[11px] font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
+                Study Reference
               </p>
-              <h2 className="mt-1 text-xl font-extrabold text-slate-900">
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
                 SSLC Physics Textbook
               </h2>
-              <p className="mt-2 text-sm leading-6 text-slate-500">
-                View or download the complete Standard 10 Physics textbook in
-                your preferred medium.
+              <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">
+                View or download the complete Standard 10 Physics textbook.
               </p>
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-xl border border-blue-100 bg-blue-50/70 p-4">
+            <div className="grid gap-3 sm:grid-cols-2">
+              <div className="rounded-xl border border-blue-100 bg-blue-50/70 p-4 dark:border-blue-900 dark:bg-blue-950/30">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-100 text-lg">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-100 text-lg dark:bg-blue-900">
                     📘
                   </div>
                   <div>
-                    <h3 className="font-extrabold text-slate-800">
+                    <h3 className="font-extrabold text-slate-800 dark:text-white">
                       English Medium
                     </h3>
-                    <p className="text-xs text-slate-500">Physics Part 1</p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      Physics Part 1
+                    </p>
                   </div>
                 </div>
                 <div className="mt-4 flex gap-2">
@@ -506,23 +521,25 @@ export default function ChapterTwoPage() {
                     download
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-blue-700 transition hover:bg-blue-100"
+                    className="flex-1 rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-blue-700 transition hover:bg-blue-100 dark:border-blue-800 dark:bg-slate-900 dark:text-blue-300"
                   >
                     Download
                   </a>
                 </div>
               </div>
 
-              <div className="rounded-xl border border-indigo-100 bg-indigo-50/70 p-4">
+              <div className="rounded-xl border border-indigo-100 bg-indigo-50/70 p-4 dark:border-indigo-900 dark:bg-indigo-950/30">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-lg">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-lg dark:bg-indigo-900">
                     📗
                   </div>
                   <div>
-                    <h3 className="font-extrabold text-slate-800">
+                    <h3 className="font-extrabold text-slate-800 dark:text-white">
                       Malayalam Medium
                     </h3>
-                    <p className="text-xs text-slate-500">Physics Part 1</p>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      Physics Part 1
+                    </p>
                   </div>
                 </div>
                 <div className="mt-4 flex gap-2">
@@ -539,7 +556,7 @@ export default function ChapterTwoPage() {
                     download
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 rounded-lg border border-indigo-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-indigo-700 transition hover:bg-indigo-100"
+                    className="flex-1 rounded-lg border border-indigo-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-indigo-700 transition hover:bg-indigo-100 dark:border-indigo-800 dark:bg-slate-900 dark:text-indigo-300"
                   >
                     Download
                   </a>
@@ -551,56 +568,58 @@ export default function ChapterTwoPage() {
           {/* Important Questions */}
           <section
             id="important-questions"
-            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
+            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6"
           >
-            <div className="mb-7">
-              <span className="rounded-full bg-red-50 px-3 py-1 text-xs font-bold text-red-600">
+            <div className="mb-6">
+              <span className="rounded-full bg-red-50 px-3 py-1 text-[11px] font-extrabold tracking-wide text-red-600 dark:bg-red-950 dark:text-red-300">
                 EXAM PREPARATION
               </span>
-              <h2 className="mt-3 text-2xl font-black text-slate-900">
+              <h2 className="mt-3 text-2xl font-black text-slate-900 dark:text-white">
                 Chapter 2 – Important Questions and Answers
               </h2>
-              <p className="mt-2 text-sm leading-7 text-slate-500">
+              <p className="mt-2 text-sm leading-7 text-slate-500 dark:text-slate-400">
                 Important questions from the chapter Lenses. Select each
                 question to view its answer. Questions are arranged according
                 to marks and numerical problems.
               </p>
             </div>
 
-            <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-5">
+            <div className="mb-7 grid grid-cols-2 gap-2 sm:grid-cols-5">
               {[
-                { label: "1 Mark", count: oneMark.length },
-                { label: "2 Marks", count: twoMarks.length },
-                { label: "3 Marks", count: threeMarks.length },
-                { label: "4 / 5 Marks", count: fourFiveMarks.length },
-                { label: "Numericals", count: numericals.length },
+                { label: "1 Mark", count: oneMark.length, href: "#one-mark" },
+                { label: "2 Marks", count: twoMarks.length, href: "#two-marks" },
+                {
+                  label: "3 Marks",
+                  count: threeMarks.length,
+                  href: "#three-marks",
+                },
+                {
+                  label: "4 / 5 Marks",
+                  count: fourFiveMarks.length,
+                  href: "#four-five-marks",
+                },
+                {
+                  label: "Numericals",
+                  count: numericals.length,
+                  href: "#numericals",
+                },
               ].map((item) => (
                 <a
                   key={item.label}
-                  href={
-                    item.label === "1 Mark"
-                      ? "#one-mark"
-                      : item.label === "2 Marks"
-                        ? "#two-marks"
-                        : item.label === "3 Marks"
-                          ? "#three-marks"
-                          : item.label === "4 / 5 Marks"
-                            ? "#four-five-marks"
-                            : "#numericals"
-                  }
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-center transition hover:border-blue-300 hover:bg-blue-50"
+                  href={item.href}
+                  className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-center transition hover:border-blue-300 hover:bg-blue-50 dark:border-slate-700 dark:bg-slate-800 dark:hover:border-blue-700 dark:hover:bg-blue-950/40"
                 >
-                  <p className="text-2xl font-black text-blue-700">
+                  <p className="text-2xl font-black text-blue-700 dark:text-blue-300">
                     {item.count}
                   </p>
-                  <p className="mt-1 text-[11px] font-bold text-slate-600 sm:text-xs">
+                  <p className="mt-1 text-[11px] font-bold text-slate-600 dark:text-slate-300 sm:text-xs">
                     {item.label}
                   </p>
                 </a>
               ))}
             </div>
 
-            <div className="space-y-10">
+            <div className="space-y-8">
               <QuestionSection
                 id="one-mark"
                 title="1 Mark Questions"
@@ -608,7 +627,7 @@ export default function ChapterTwoPage() {
                 questions={oneMark}
               />
 
-              <div className="border-t border-slate-100" />
+              <div className="border-t border-slate-100 dark:border-slate-800" />
 
               <QuestionSection
                 id="two-marks"
@@ -617,7 +636,7 @@ export default function ChapterTwoPage() {
                 questions={twoMarks}
               />
 
-              <div className="border-t border-slate-100" />
+              <div className="border-t border-slate-100 dark:border-slate-800" />
 
               <QuestionSection
                 id="three-marks"
@@ -626,7 +645,7 @@ export default function ChapterTwoPage() {
                 questions={threeMarks}
               />
 
-              <div className="border-t border-slate-100" />
+              <div className="border-t border-slate-100 dark:border-slate-800" />
 
               <QuestionSection
                 id="four-five-marks"
@@ -635,7 +654,7 @@ export default function ChapterTwoPage() {
                 questions={fourFiveMarks}
               />
 
-              <div className="border-t border-slate-100" />
+              <div className="border-t border-slate-100 dark:border-slate-800" />
 
               <QuestionSection
                 id="numericals"
@@ -647,46 +666,48 @@ export default function ChapterTwoPage() {
           </section>
 
           {/* Quick Revision */}
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
+          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-xl">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-xl dark:bg-amber-950">
                 📝
               </div>
               <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-amber-600">
+                <p className="text-[11px] font-extrabold uppercase tracking-wider text-amber-600 dark:text-amber-400">
                   Last Minute Revision
                 </p>
-                <h2 className="text-xl font-extrabold text-slate-900">
+                <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
                   Important Formulae
                 </h2>
               </div>
             </div>
 
-            <div className="mt-5 space-y-3">
-              <div className="rounded-xl bg-slate-50 p-4">
-                <p className="text-sm font-bold text-slate-700">
+            <div className="mt-5 grid gap-3 sm:grid-cols-3">
+              <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
+                <p className="text-sm font-bold text-slate-700 dark:text-slate-200">
                   Lens Equation
                 </p>
-                <p className="mt-2 text-lg font-black text-blue-800">
+                <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
                   1/f = 1/v − 1/u
                 </p>
               </div>
-              <div className="rounded-xl bg-slate-50 p-4">
-                <p className="text-sm font-bold text-slate-700">
+
+              <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
+                <p className="text-sm font-bold text-slate-700 dark:text-slate-200">
                   Magnification
                 </p>
-                <p className="mt-2 text-lg font-black text-blue-800">
+                <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
                   m = hi/ho = v/u
                 </p>
               </div>
-              <div className="rounded-xl bg-slate-50 p-4">
-                <p className="text-sm font-bold text-slate-700">
+
+              <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
+                <p className="text-sm font-bold text-slate-700 dark:text-slate-200">
                   Power of Lens
                 </p>
-                <p className="mt-2 text-lg font-black text-blue-800">
+                <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
                   P = 1/f
                 </p>
-                <p className="mt-1 text-xs text-slate-500">
+                <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
                   Focal length must be expressed in metres. SI unit: dioptre
                   (D).
                 </p>
@@ -694,59 +715,63 @@ export default function ChapterTwoPage() {
             </div>
           </section>
 
-          {/* Navigation */}
+          {/* Chapter Navigation */}
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <Link
               href="/sslc/physics/chapter-1"
-              className="rounded-xl border border-slate-200 bg-white px-5 py-3 text-center text-sm font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50"
+              className="rounded-xl border border-slate-200 bg-white px-5 py-3 text-center text-sm font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-blue-950"
             >
               ← Previous Chapter: Sound Waves
             </Link>
+
             <Link
               href="/sslc/physics"
               className="rounded-xl bg-blue-700 px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800"
             >
-              All Physics Chapters
+              All Physics Chapters →
             </Link>
           </div>
         </div>
 
         {/* Sidebar */}
-        <aside className="space-y-6 lg:col-span-4">
+        <aside className="space-y-5 lg:col-span-4">
           {/* Chapter Resources */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
               Chapter Resources
             </h2>
-            <p className="mt-1 text-xs text-slate-500">
+            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
               Quick access to study materials
             </p>
 
-            <div className="mt-5 space-y-2">
+            <div className="mt-4 space-y-2">
               <a
                 href="#textbook"
-                className="flex items-center justify-between rounded-xl bg-blue-50 px-4 py-3 text-sm font-bold text-blue-800 transition hover:bg-blue-100"
+                className="flex items-center justify-between rounded-xl bg-blue-50 px-4 py-3 text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:bg-blue-950/50 dark:text-blue-300 dark:hover:bg-blue-950"
               >
                 <span>Textbook PDF</span>
                 <span>→</span>
               </a>
+
               <a
                 href="#important-questions"
-                className="flex items-center justify-between rounded-xl bg-indigo-50 px-4 py-3 text-sm font-bold text-indigo-800 transition hover:bg-indigo-100"
+                className="flex items-center justify-between rounded-xl bg-indigo-50 px-4 py-3 text-sm font-bold text-indigo-800 transition hover:bg-indigo-100 dark:bg-indigo-950/50 dark:text-indigo-300 dark:hover:bg-indigo-950"
               >
                 <span>Important Questions & Answers</span>
                 <span>→</span>
               </a>
+
               <a
                 href="#numericals"
-                className="flex items-center justify-between rounded-xl bg-purple-50 px-4 py-3 text-sm font-bold text-purple-800 transition hover:bg-purple-100"
+                className="flex items-center justify-between rounded-xl bg-purple-50 px-4 py-3 text-sm font-bold text-purple-800 transition hover:bg-purple-100 dark:bg-purple-950/50 dark:text-purple-300 dark:hover:bg-purple-950"
               >
                 <span>Numerical Problems</span>
                 <span>→</span>
               </a>
+
               <a
                 href="#important-questions"
-                className="flex items-center justify-between rounded-xl bg-amber-50 px-4 py-3 text-sm font-bold text-amber-800 transition hover:bg-amber-100"
+                className="flex items-center justify-between rounded-xl bg-amber-50 px-4 py-3 text-sm font-bold text-amber-800 transition hover:bg-amber-100 dark:bg-amber-950/50 dark:text-amber-300 dark:hover:bg-amber-950"
               >
                 <span>Chapter Revision</span>
                 <span>→</span>
@@ -755,11 +780,11 @@ export default function ChapterTwoPage() {
           </div>
 
           {/* Other Subjects */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
               Other SSLC Subjects
             </h2>
-            <p className="mt-1 text-xs text-slate-500">
+            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
               Explore subject-wise study materials
             </p>
 
@@ -768,7 +793,7 @@ export default function ChapterTwoPage() {
                 <Link
                   key={subject.name}
                   href={subject.href}
-                  className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-center text-xs font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-800"
+                  className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-center text-xs font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-blue-700 dark:hover:bg-blue-950"
                 >
                   {subject.name}
                 </Link>
@@ -777,56 +802,62 @@ export default function ChapterTwoPage() {
           </div>
 
           {/* Physics Chapters */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
               SSLC Physics Chapters
             </h2>
+
             <div className="mt-4 space-y-2">
               <Link
                 href="/sslc/physics/chapter-1"
-                className="flex items-center gap-3 rounded-xl bg-slate-50 p-3 transition hover:bg-blue-50"
+                className="flex items-center gap-3 rounded-xl bg-slate-50 p-3 transition hover:bg-blue-50 dark:bg-slate-800 dark:hover:bg-blue-950"
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100 text-xs font-black text-blue-700">
+                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100 text-xs font-black text-blue-700 dark:bg-blue-950 dark:text-blue-300">
                   01
                 </span>
-                <span className="text-sm font-bold text-slate-700">
+                <span className="text-sm font-bold text-slate-700 dark:text-slate-200">
                   Sound Waves
                 </span>
               </Link>
-              <div className="flex items-center gap-3 rounded-xl border border-blue-200 bg-blue-50 p-3">
+
+              <div className="flex items-center gap-3 rounded-xl border border-blue-200 bg-blue-50 p-3 dark:border-blue-800 dark:bg-blue-950/50">
                 <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-700 text-xs font-black text-white">
                   02
                 </span>
-                <span className="text-sm font-extrabold text-blue-800">
+                <span className="text-sm font-extrabold text-blue-800 dark:text-blue-300">
                   Lenses
                 </span>
-                <span className="ml-auto text-[10px] font-bold text-blue-600">
+                <span className="ml-auto text-[10px] font-bold text-blue-600 dark:text-blue-400">
                   Current
                 </span>
               </div>
             </div>
+
             <Link
               href="/sslc/physics"
-              className="mt-4 block text-center text-xs font-extrabold text-blue-700 hover:text-blue-900"
+              className="mt-4 block text-center text-xs font-extrabold text-blue-700 hover:text-blue-900 dark:text-blue-300"
             >
               View All Physics Resources →
             </Link>
           </div>
 
-          {/* Exam Focus Plus Promo */}
-          <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 via-blue-900 to-blue-700 p-5 text-white shadow-lg">
+          {/* Exam Focus Plus */}
+          <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 p-5 text-white shadow-lg">
             <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[10px] font-extrabold tracking-wider text-blue-100">
               EXAM FOCUS PLUS
             </span>
+
             <h2 className="mt-4 text-xl font-black leading-snug">
               Prepare Better.
               <br />
               Score Higher.
             </h2>
+
             <p className="mt-3 text-sm leading-6 text-blue-100">
               Access Kerala syllabus study materials, important questions,
               question papers and video classes.
             </p>
+
             <Link
               href="/"
               className="mt-5 block rounded-xl bg-white px-4 py-3 text-center text-sm font-extrabold text-blue-900 transition hover:bg-blue-50"
@@ -837,16 +868,16 @@ export default function ChapterTwoPage() {
         </aside>
       </div>
 
-      {/* Footer Note */}
-      <section className="border-t border-slate-200 bg-white">
+      {/* Footer */}
+      <footer className="border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
         <div className="mx-auto max-w-6xl px-4 py-6 text-center sm:px-6 lg:px-8">
-          <p className="text-xs leading-6 text-slate-500">
+          <p className="text-xs leading-6 text-slate-500 dark:text-slate-400">
             Exam Focus Plus – Kerala SSLC Physics Chapter 2 Lenses study
             materials, important questions and answers for Standard 10
             students.
           </p>
         </div>
-      </section>
+      </footer>
     </main>
   );
 }
