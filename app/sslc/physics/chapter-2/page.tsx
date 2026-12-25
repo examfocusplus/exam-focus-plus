@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -278,58 +279,39 @@ function QuestionSection({
 }) {
   return (
     <section id={id} className="scroll-mt-24">
-      <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h3 className="text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
-            {title}
-          </h3>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-            {subtitle}
-          </p>
-        </div>
-        <span className="rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-blue-700 dark:bg-blue-950 dark:text-blue-300">
-          {questions.length} Questions
-        </span>
+      <div className="mb-2 rounded-lg bg-slate-100 px-3 py-2 text-sm font-extrabold text-slate-800 dark:bg-gray-800 dark:text-gray-100">
+        {title}
       </div>
 
-      <div className="space-y-3">
+      <p className="mb-3 text-xs text-slate-500 dark:text-slate-400">
+        {subtitle}
+      </p>
+
+      <div className="space-y-2">
         {questions.map((item, index) => (
           <details
             key={item.q}
-            className="group overflow-hidden rounded-xl border border-slate-200 bg-white transition hover:border-blue-300 hover:shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:hover:border-blue-700"
+            className="group rounded-xl border border-slate-200 bg-white dark:border-gray-700 dark:bg-gray-900"
           >
-            <summary className="flex cursor-pointer list-none items-start gap-3 p-4 sm:p-5">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-sm font-extrabold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
+            <summary className="flex cursor-pointer list-none items-start gap-3 p-3.5 text-sm font-semibold text-slate-800 dark:text-gray-100">
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-blue-100 text-xs font-extrabold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
                 {index + 1}
               </span>
 
-              <span className="flex-1 pt-1 text-sm font-bold leading-6 text-slate-800 dark:text-slate-100 sm:text-base">
+              <span className="flex-1 leading-6">
                 {item.q}
               </span>
 
-              <span className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 transition group-open:rotate-180 dark:bg-slate-800 dark:text-slate-300">
-                <svg
-                  className="h-4 w-4"
-                  viewBox="0 0 20 20"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  <path
-                    fillRule="evenodd"
-                    d="M5.22 7.47a.75.75 0 011.06 0L10 11.19l3.72-3.72a.75.75 0 111.06 1.06l-4.25 4.25a.75.75 0 01-1.06 0L5.22 8.53a.75.75 0 010-1.06z"
-                    clipRule="evenodd"
-                  />
-                </svg>
+              <span className="shrink-0 text-blue-600 transition group-open:rotate-180 dark:text-blue-400">
+                ▼
               </span>
             </summary>
 
-            <div className="border-t border-slate-100 bg-blue-50/50 px-4 py-4 dark:border-slate-700 dark:bg-blue-950/30 sm:px-5 sm:py-5">
-              <p className="mb-2 text-xs font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
-                Answer
-              </p>
-              <p className="whitespace-pre-line text-sm leading-7 text-slate-700 dark:text-slate-300 sm:pl-11 sm:text-[15px]">
-                {item.a}
-              </p>
+            <div className="border-t border-slate-100 px-4 py-3 text-sm leading-7 text-slate-700 dark:border-gray-800 dark:text-gray-300">
+              <span className="font-extrabold text-blue-700 dark:text-blue-300">
+                Answer:
+              </span>{" "}
+              <span className="whitespace-pre-line">{item.a}</span>
             </div>
           </details>
         ))}
@@ -347,534 +329,477 @@ export default function ChapterTwoPage() {
     numericals.length;
 
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100">
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700">
-        <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/10 blur-3xl" />
-        <div className="absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-indigo-300/20 blur-3xl" />
+    <main className="min-h-screen bg-slate-50 px-3 py-5 text-slate-800 dark:bg-gray-950 dark:text-gray-100 sm:px-6 sm:py-7">
+      <div className="mx-auto max-w-6xl">
+        {/* Breadcrumb */}
+        <nav className="mb-4 flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
+          <Link href="/" className="text-blue-700 hover:text-blue-900 dark:text-blue-300">
+            Home
+          </Link>
+          <span>/</span>
+          <Link href="/sslc" className="text-blue-700 hover:text-blue-900 dark:text-blue-300">
+            SSLC
+          </Link>
+          <span>/</span>
+          <Link href="/sslc/physics" className="text-blue-700 hover:text-blue-900 dark:text-blue-300">
+            Physics
+          </Link>
+          <span>/</span>
+          <span className="text-slate-700 dark:text-gray-200">Chapter 2 – Lenses</span>
+        </nav>
 
-        <div className="relative mx-auto max-w-6xl px-4 py-9 sm:px-6 sm:py-12 lg:px-8">
-          <nav className="mb-5 flex flex-wrap items-center gap-2 text-xs font-semibold text-blue-100 sm:text-sm">
-            <Link href="/" className="transition hover:text-white">
-              Home
-            </Link>
-            <span>/</span>
-            <Link href="/sslc" className="transition hover:text-white">
-              SSLC
-            </Link>
-            <span>/</span>
-            <Link href="/sslc/physics" className="transition hover:text-white">
-              Physics
-            </Link>
-            <span>/</span>
-            <span className="text-white">Chapter 2</span>
-          </nav>
-
-          <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-            <div className="max-w-3xl">
-              <span className="inline-flex rounded-full border border-blue-200/30 bg-white/10 px-3 py-1 text-[11px] font-extrabold tracking-wider text-blue-100">
-                KERALA STATE SYLLABUS • STANDARD 10
-              </span>
-
-              <h1 className="mt-4 text-3xl font-black leading-tight text-white sm:text-4xl lg:text-5xl">
-                SSLC Physics Chapter 2
-                <span className="mt-1 block text-blue-200">Lenses</span>
-              </h1>
-
-              <p className="mt-4 max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
-                Study Chapter 2 – Lenses with important questions and answers,
-                explanations, lens equations, numerical problems and revision
-                materials for Kerala SSLC Physics.
-              </p>
-
-              <div className="mt-6 flex flex-wrap gap-3">
-                <a
-                  href="#important-questions"
-                  className="rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-blue-900 shadow-md transition hover:bg-blue-50"
-                >
-                  Important Questions
-                </a>
-                <a
-                  href="#textbook"
-                  className="rounded-xl border border-white/30 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20"
-                >
-                  Textbook PDF
-                </a>
-              </div>
-            </div>
-
-            <div className="grid w-full grid-cols-3 gap-2 sm:max-w-xs">
-              <div className="rounded-xl border border-white/15 bg-white/10 p-3 text-center">
-                <p className="text-2xl font-black text-white">
-                  {totalQuestions}
-                </p>
-                <p className="mt-1 text-[10px] font-semibold text-blue-100 sm:text-xs">
-                  Questions
-                </p>
-              </div>
-              <div className="rounded-xl border border-white/15 bg-white/10 p-3 text-center">
-                <p className="text-2xl font-black text-white">5</p>
-                <p className="mt-1 text-[10px] font-semibold text-blue-100 sm:text-xs">
-                  Groups
-                </p>
-              </div>
-              <div className="rounded-xl border border-white/15 bg-white/10 p-3 text-center">
-                <p className="text-2xl font-black text-white">10</p>
-                <p className="mt-1 text-[10px] font-semibold text-blue-100 sm:text-xs">
-                  Topics
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Main Content */}
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 py-7 sm:px-6 lg:grid-cols-12 lg:px-8">
-        <div className="space-y-6 lg:col-span-8">
-          {/* Chapter Overview */}
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
-            <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-100 text-xl dark:bg-blue-950">
+        <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
+          <div className="space-y-6 lg:col-span-8">
+            {/* Hero */}
+            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-950 via-blue-800 to-indigo-700 px-5 py-8 text-white shadow-lg sm:px-9 sm:py-10">
+              <div className="absolute -right-3 -top-5 text-8xl opacity-10 sm:text-9xl">
                 🔍
               </div>
-              <div>
-                <p className="text-[11px] font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
-                  Physics • Chapter 2
+
+              <div className="relative">
+                <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-extrabold tracking-widest text-blue-100">
+                  SSLC PHYSICS · CLASS 10
+                </span>
+
+                <h1 className="mt-4 max-w-2xl text-3xl font-extrabold leading-tight sm:text-4xl">
+                  Chapter 2 – Lenses
+                </h1>
+
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-blue-100 sm:text-base">
+                  Study SSLC Physics Chapter 2 – Lenses with important questions and answers, explanations, lens equations, numerical problems and revision materials for Kerala State Syllabus Class 10 students.
                 </p>
-                <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
-                  About This Chapter
-                </h2>
-              </div>
-            </div>
 
-            <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-slate-300">
-              Lenses are transparent optical devices that refract light. In
-              this chapter, you will learn about convex and concave lenses,
-              their characteristics, principal focus, focal length and image
-              formation. The chapter also explains the lens equation,
-              magnification, power of lenses and the working of optical
-              instruments such as compound microscopes and refracting
-              telescopes.
-            </p>
-
-            <div className="mt-5 grid gap-2 sm:grid-cols-2">
-              {topics.map((topic, index) => (
-                <div
-                  key={topic}
-                  className="flex items-center gap-3 rounded-xl bg-slate-50 px-3 py-3 dark:bg-slate-800"
-                >
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-xs font-extrabold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
-                    {index + 1}
+                <div className="mt-6 flex flex-wrap gap-2">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    {totalQuestions} Important Questions
                   </span>
-                  <span className="text-sm font-semibold text-slate-700 dark:text-slate-200">
-                    {topic}
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    English & Malayalam
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    Kerala State Syllabus
                   </span>
                 </div>
-              ))}
-            </div>
-          </section>
+              </div>
+            </section>
 
-          {/* Textbook PDF */}
-          <section
-            id="textbook"
-            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6"
-          >
-            <div className="mb-5">
-              <p className="text-[11px] font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
-                Study Reference
+            {/* Textbook PDF */}
+            <section
+              id="textbook"
+              className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <p className="text-xs font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
+                SCERT Class 10 Textbook
               </p>
-              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
-                SSLC Physics Textbook
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                Lenses – Physics Textbook PDF
               </h2>
-              <p className="mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">
-                View or download the complete Standard 10 Physics textbook.
-              </p>
-            </div>
 
-            <div className="grid gap-3 sm:grid-cols-2">
-              <div className="rounded-xl border border-blue-100 bg-blue-50/70 p-4 dark:border-blue-900 dark:bg-blue-950/30">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-100 text-lg dark:bg-blue-900">
-                    📘
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-gray-400">
+                View or download the Standard 10 Physics textbook in English and Malayalam medium.
+              </p>
+
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-xl dark:bg-gray-900">
+                      📘
+                    </div>
+                    <div>
+                      <h3 className="font-extrabold text-slate-800 dark:text-white">
+                        English Medium
+                      </h3>
+                      <p className="text-xs text-slate-500 dark:text-gray-400">
+                        Physics Part 1
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-extrabold text-slate-800 dark:text-white">
-                      English Medium
-                    </h3>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">
-                      Physics Part 1
-                    </p>
+
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-gray-700 dark:bg-gray-900 dark:text-blue-300"
+                    >
+                      View PDF
+                    </a>
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                    >
+                      Download
+                    </a>
                   </div>
                 </div>
-                <div className="mt-4 flex gap-2">
-                  <a
-                    href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 rounded-lg bg-blue-700 px-3 py-2.5 text-center text-xs font-bold text-white transition hover:bg-blue-800"
-                  >
-                    View PDF
-                  </a>
-                  <a
-                    href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
-                    download
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-blue-700 transition hover:bg-blue-100 dark:border-blue-800 dark:bg-slate-900 dark:text-blue-300"
-                  >
-                    Download
-                  </a>
+
+                <div className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-xl dark:bg-gray-900">
+                      📗
+                    </div>
+                    <div>
+                      <h3 className="font-extrabold text-slate-800 dark:text-white">
+                        Malayalam Medium
+                      </h3>
+                      <p className="text-xs text-slate-500 dark:text-gray-400">
+                        Physics Part 1
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-blue-200 bg-white px-3 py-2.5 text-center text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-gray-700 dark:bg-gray-900 dark:text-blue-300"
+                    >
+                      View PDF
+                    </a>
+                    <a
+                      href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg bg-blue-700 px-3 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-800"
+                    >
+                      Download
+                    </a>
+                  </div>
                 </div>
               </div>
+            </section>
 
-              <div className="rounded-xl border border-indigo-100 bg-indigo-50/70 p-4 dark:border-indigo-900 dark:bg-indigo-950/30">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-lg dark:bg-indigo-900">
-                    📗
-                  </div>
-                  <div>
-                    <h3 className="font-extrabold text-slate-800 dark:text-white">
-                      Malayalam Medium
-                    </h3>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">
-                      Physics Part 1
-                    </p>
-                  </div>
-                </div>
-                <div className="mt-4 flex gap-2">
-                  <a
-                    href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 rounded-lg bg-indigo-700 px-3 py-2.5 text-center text-xs font-bold text-white transition hover:bg-indigo-800"
-                  >
-                    View PDF
-                  </a>
-                  <a
-                    href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
-                    download
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1 rounded-lg border border-indigo-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-indigo-700 transition hover:bg-indigo-100 dark:border-indigo-800 dark:bg-slate-900 dark:text-indigo-300"
-                  >
-                    Download
-                  </a>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Important Questions */}
-          <section
-            id="important-questions"
-            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6"
-          >
-            <div className="mb-6">
-              <span className="rounded-full bg-red-50 px-3 py-1 text-[11px] font-extrabold tracking-wide text-red-600 dark:bg-red-950 dark:text-red-300">
-                EXAM PREPARATION
-              </span>
-              <h2 className="mt-3 text-2xl font-black text-slate-900 dark:text-white">
-                Chapter 2 – Important Questions and Answers
-              </h2>
-              <p className="mt-2 text-sm leading-7 text-slate-500 dark:text-slate-400">
-                Important questions from the chapter Lenses. Select each
-                question to view its answer. Questions are arranged according
-                to marks and numerical problems.
+            {/* Important Questions */}
+            <section
+              id="important-questions"
+              className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <p className="text-xs font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
+                Chapter-wise Study Material
               </p>
-            </div>
 
-            <div className="mb-7 grid grid-cols-2 gap-2 sm:grid-cols-5">
-              {[
-                { label: "1 Mark", count: oneMark.length, href: "#one-mark" },
-                { label: "2 Marks", count: twoMarks.length, href: "#two-marks" },
-                {
-                  label: "3 Marks",
-                  count: threeMarks.length,
-                  href: "#three-marks",
-                },
-                {
-                  label: "4 / 5 Marks",
-                  count: fourFiveMarks.length,
-                  href: "#four-five-marks",
-                },
-                {
-                  label: "Numericals",
-                  count: numericals.length,
-                  href: "#numericals",
-                },
-              ].map((item) => (
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                Lenses – Important Questions and Answers
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-gray-400">
+                Important questions from SSLC Physics Chapter 2 – Lenses. Select each question to view its answer. Questions are arranged according to marks and numerical problems.
+              </p>
+
+              <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
                 <a
-                  key={item.label}
-                  href={item.href}
-                  className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-center transition hover:border-blue-300 hover:bg-blue-50 dark:border-slate-700 dark:bg-slate-800 dark:hover:border-blue-700 dark:hover:bg-blue-950/40"
+                  href="#one-mark"
+                  className="rounded-xl bg-blue-50 p-3 text-center transition hover:bg-blue-100 dark:bg-gray-800 dark:hover:bg-gray-700"
                 >
-                  <p className="text-2xl font-black text-blue-700 dark:text-blue-300">
-                    {item.count}
+                  <p className="text-2xl font-extrabold text-blue-800 dark:text-blue-300">
+                    {oneMark.length}
                   </p>
-                  <p className="mt-1 text-[11px] font-bold text-slate-600 dark:text-slate-300 sm:text-xs">
-                    {item.label}
+                  <p className="text-xs font-semibold text-slate-600 dark:text-gray-300">
+                    1 Mark
                   </p>
                 </a>
-              ))}
-            </div>
 
-            <div className="space-y-8">
-              <QuestionSection
-                id="one-mark"
-                title="1 Mark Questions"
-                subtitle="Very short answer questions"
-                questions={oneMark}
-              />
-
-              <div className="border-t border-slate-100 dark:border-slate-800" />
-
-              <QuestionSection
-                id="two-marks"
-                title="2 Marks Questions"
-                subtitle="Short answer questions"
-                questions={twoMarks}
-              />
-
-              <div className="border-t border-slate-100 dark:border-slate-800" />
-
-              <QuestionSection
-                id="three-marks"
-                title="3 Marks Questions"
-                subtitle="Short descriptive questions"
-                questions={threeMarks}
-              />
-
-              <div className="border-t border-slate-100 dark:border-slate-800" />
-
-              <QuestionSection
-                id="four-five-marks"
-                title="4 / 5 Marks Questions"
-                subtitle="Detailed answer questions"
-                questions={fourFiveMarks}
-              />
-
-              <div className="border-t border-slate-100 dark:border-slate-800" />
-
-              <QuestionSection
-                id="numericals"
-                title="Numerical Problems"
-                subtitle="Important problems based on lens equation, magnification and power"
-                questions={numericals}
-              />
-            </div>
-          </section>
-
-          {/* Quick Revision */}
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
-            <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-xl dark:bg-amber-950">
-                📝
-              </div>
-              <div>
-                <p className="text-[11px] font-extrabold uppercase tracking-wider text-amber-600 dark:text-amber-400">
-                  Last Minute Revision
-                </p>
-                <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
-                  Important Formulae
-                </h2>
-              </div>
-            </div>
-
-            <div className="mt-5 grid gap-3 sm:grid-cols-3">
-              <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
-                <p className="text-sm font-bold text-slate-700 dark:text-slate-200">
-                  Lens Equation
-                </p>
-                <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
-                  1/f = 1/v − 1/u
-                </p>
-              </div>
-
-              <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
-                <p className="text-sm font-bold text-slate-700 dark:text-slate-200">
-                  Magnification
-                </p>
-                <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
-                  m = hi/ho = v/u
-                </p>
-              </div>
-
-              <div className="rounded-xl bg-slate-50 p-4 dark:bg-slate-800">
-                <p className="text-sm font-bold text-slate-700 dark:text-slate-200">
-                  Power of Lens
-                </p>
-                <p className="mt-2 text-lg font-black text-blue-800 dark:text-blue-300">
-                  P = 1/f
-                </p>
-                <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-                  Focal length must be expressed in metres. SI unit: dioptre
-                  (D).
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* Chapter Navigation */}
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <Link
-              href="/sslc/physics/chapter-1"
-              className="rounded-xl border border-slate-200 bg-white px-5 py-3 text-center text-sm font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-blue-950"
-            >
-              ← Previous Chapter: Sound Waves
-            </Link>
-
-            <Link
-              href="/sslc/physics"
-              className="rounded-xl bg-blue-700 px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800"
-            >
-              All Physics Chapters →
-            </Link>
-          </div>
-        </div>
-
-        {/* Sidebar */}
-        <aside className="space-y-5 lg:col-span-4">
-          {/* Chapter Resources */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-              Chapter Resources
-            </h2>
-            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-              Quick access to study materials
-            </p>
-
-            <div className="mt-4 space-y-2">
-              <a
-                href="#textbook"
-                className="flex items-center justify-between rounded-xl bg-blue-50 px-4 py-3 text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:bg-blue-950/50 dark:text-blue-300 dark:hover:bg-blue-950"
-              >
-                <span>Textbook PDF</span>
-                <span>→</span>
-              </a>
-
-              <a
-                href="#important-questions"
-                className="flex items-center justify-between rounded-xl bg-indigo-50 px-4 py-3 text-sm font-bold text-indigo-800 transition hover:bg-indigo-100 dark:bg-indigo-950/50 dark:text-indigo-300 dark:hover:bg-indigo-950"
-              >
-                <span>Important Questions & Answers</span>
-                <span>→</span>
-              </a>
-
-              <a
-                href="#numericals"
-                className="flex items-center justify-between rounded-xl bg-purple-50 px-4 py-3 text-sm font-bold text-purple-800 transition hover:bg-purple-100 dark:bg-purple-950/50 dark:text-purple-300 dark:hover:bg-purple-950"
-              >
-                <span>Numerical Problems</span>
-                <span>→</span>
-              </a>
-
-              <a
-                href="#important-questions"
-                className="flex items-center justify-between rounded-xl bg-amber-50 px-4 py-3 text-sm font-bold text-amber-800 transition hover:bg-amber-100 dark:bg-amber-950/50 dark:text-amber-300 dark:hover:bg-amber-950"
-              >
-                <span>Chapter Revision</span>
-                <span>→</span>
-              </a>
-            </div>
-          </div>
-
-          {/* Other Subjects */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-              Other SSLC Subjects
-            </h2>
-            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-              Explore subject-wise study materials
-            </p>
-
-            <div className="mt-4 grid grid-cols-2 gap-2">
-              {subjects.map((subject) => (
-                <Link
-                  key={subject.name}
-                  href={subject.href}
-                  className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-3 text-center text-xs font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-blue-700 dark:hover:bg-blue-950"
+                <a
+                  href="#two-marks"
+                  className="rounded-xl bg-blue-50 p-3 text-center transition hover:bg-blue-100 dark:bg-gray-800 dark:hover:bg-gray-700"
                 >
-                  {subject.name}
-                </Link>
-              ))}
-            </div>
-          </div>
+                  <p className="text-2xl font-extrabold text-blue-800 dark:text-blue-300">
+                    {twoMarks.length}
+                  </p>
+                  <p className="text-xs font-semibold text-slate-600 dark:text-gray-300">
+                    2 Marks
+                  </p>
+                </a>
 
-          {/* Physics Chapters */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-              SSLC Physics Chapters
-            </h2>
+                <a
+                  href="#three-marks"
+                  className="rounded-xl bg-blue-50 p-3 text-center transition hover:bg-blue-100 dark:bg-gray-800 dark:hover:bg-gray-700"
+                >
+                  <p className="text-2xl font-extrabold text-blue-800 dark:text-blue-300">
+                    {threeMarks.length}
+                  </p>
+                  <p className="text-xs font-semibold text-slate-600 dark:text-gray-300">
+                    3 Marks
+                  </p>
+                </a>
 
-            <div className="mt-4 space-y-2">
+                <a
+                  href="#four-five-marks"
+                  className="rounded-xl bg-blue-50 p-3 text-center transition hover:bg-blue-100 dark:bg-gray-800 dark:hover:bg-gray-700"
+                >
+                  <p className="text-2xl font-extrabold text-blue-800 dark:text-blue-300">
+                    {fourFiveMarks.length}
+                  </p>
+                  <p className="text-xs font-semibold text-slate-600 dark:text-gray-300">
+                    4 / 5 Marks
+                  </p>
+                </a>
+              </div>
+
+              <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                <a
+                  href="#numericals"
+                  className="rounded-xl bg-blue-50 p-3 text-center transition hover:bg-blue-100 dark:bg-gray-800 dark:hover:bg-gray-700"
+                >
+                  <p className="text-2xl font-extrabold text-blue-800 dark:text-blue-300">
+                    {numericals.length}
+                  </p>
+                  <p className="text-xs font-semibold text-slate-600 dark:text-gray-300">
+                    Numericals
+                  </p>
+                </a>
+              </div>
+
+              <div className="mt-5 space-y-4">
+                <QuestionSection
+                  id="one-mark"
+                  title="1 Mark Questions"
+                  subtitle="Very short answer questions"
+                  questions={oneMark}
+                />
+
+                <QuestionSection
+                  id="two-marks"
+                  title="2 Marks Questions"
+                  subtitle="Short answer questions"
+                  questions={twoMarks}
+                />
+
+                <QuestionSection
+                  id="three-marks"
+                  title="3 Marks Questions"
+                  subtitle="Short descriptive questions"
+                  questions={threeMarks}
+                />
+
+                <QuestionSection
+                  id="four-five-marks"
+                  title="4 / 5 Marks Questions"
+                  subtitle="Detailed answer questions"
+                  questions={fourFiveMarks}
+                />
+
+                <QuestionSection
+                  id="numericals"
+                  title="Numerical Problems"
+                  subtitle="Important problems based on lens equation, magnification and power"
+                  questions={numericals}
+                />
+              </div>
+            </section>
+
+            {/* Chapter Overview */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                About SSLC Physics Chapter 2 – Lenses
+              </h2>
+
+              <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-gray-300">
+                Lenses are transparent optical devices that refract light. In this chapter, you will learn about convex and concave lenses, their characteristics, principal focus, focal length and image formation. The chapter also explains the lens equation, magnification, power of lenses and the working of optical instruments such as compound microscopes and refracting telescopes.
+              </p>
+
+              <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-gray-300">
+                Understanding the different positions of an object and the nature of images formed by lenses is important for SSLC Physics examinations. Practise the ray diagrams, lens equation and numerical problems for better preparation.
+              </p>
+
+              <h3 className="mt-5 text-base font-extrabold text-slate-900 dark:text-white">
+                Important Topics
+              </h3>
+
+              <div className="mt-3 flex flex-wrap gap-2">
+                {topics.map((topic) => (
+                  <span
+                    key={topic}
+                    className="rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-800 dark:border-gray-700 dark:bg-gray-800 dark:text-blue-300"
+                  >
+                    {topic}
+                  </span>
+                ))}
+              </div>
+            </section>
+
+            {/* Quick Revision */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <p className="text-xs font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-300">
+                Last Minute Revision
+              </p>
+
+              <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                Important Formulae
+              </h2>
+
+              <div className="mt-4 grid gap-3 sm:grid-cols-3">
+                <div className="rounded-xl bg-blue-50 p-4 dark:bg-gray-800">
+                  <p className="text-sm font-bold text-slate-700 dark:text-gray-200">
+                    Lens Equation
+                  </p>
+                  <p className="mt-2 text-lg font-extrabold text-blue-800 dark:text-blue-300">
+                    1/f = 1/v − 1/u
+                  </p>
+                </div>
+
+                <div className="rounded-xl bg-blue-50 p-4 dark:bg-gray-800">
+                  <p className="text-sm font-bold text-slate-700 dark:text-gray-200">
+                    Magnification
+                  </p>
+                  <p className="mt-2 text-lg font-extrabold text-blue-800 dark:text-blue-300">
+                    m = hi/ho = v/u
+                  </p>
+                </div>
+
+                <div className="rounded-xl bg-blue-50 p-4 dark:bg-gray-800">
+                  <p className="text-sm font-bold text-slate-700 dark:text-gray-200">
+                    Power of Lens
+                  </p>
+                  <p className="mt-2 text-lg font-extrabold text-blue-800 dark:text-blue-300">
+                    P = 1/f
+                  </p>
+                  <p className="mt-1 text-xs leading-5 text-slate-500 dark:text-gray-400">
+                    Focal length must be expressed in metres. SI unit: dioptre (D).
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* Chapter Navigation */}
+            <div className="flex flex-wrap items-center justify-between gap-3">
               <Link
                 href="/sslc/physics/chapter-1"
-                className="flex items-center gap-3 rounded-xl bg-slate-50 p-3 transition hover:bg-blue-50 dark:bg-slate-800 dark:hover:bg-blue-950"
+                className="rounded-xl border border-slate-200 bg-white px-5 py-3 text-sm font-bold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:bg-gray-800"
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100 text-xs font-black text-blue-700 dark:bg-blue-950 dark:text-blue-300">
-                  01
-                </span>
-                <span className="text-sm font-bold text-slate-700 dark:text-slate-200">
-                  Sound Waves
-                </span>
+                ← Previous Chapter: Sound Waves
               </Link>
 
-              <div className="flex items-center gap-3 rounded-xl border border-blue-200 bg-blue-50 p-3 dark:border-blue-800 dark:bg-blue-950/50">
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-700 text-xs font-black text-white">
-                  02
-                </span>
-                <span className="text-sm font-extrabold text-blue-800 dark:text-blue-300">
-                  Lenses
-                </span>
-                <span className="ml-auto text-[10px] font-bold text-blue-600 dark:text-blue-400">
-                  Current
-                </span>
+              <Link
+                href="/sslc/physics"
+                className="rounded-xl bg-blue-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
+              >
+                All Physics Chapters →
+              </Link>
+            </div>
+          </div>
+
+          {/* Sidebar */}
+          <aside className="space-y-5 lg:col-span-4">
+            {/* Chapter Resources */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                Chapter Resources
+              </h2>
+
+              <div className="mt-4 space-y-2">
+                <a
+                  href="#textbook"
+                  className="block rounded-lg bg-blue-50 px-3 py-3 text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:bg-gray-800 dark:text-blue-300 dark:hover:bg-gray-700"
+                >
+                  Textbook PDF →
+                </a>
+
+                <a
+                  href="#important-questions"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  Important Questions & Answers →
+                </a>
+
+                <a
+                  href="#numericals"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  Numerical Problems →
+                </a>
+
+                <a
+                  href="#important-questions"
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  Chapter Revision →
+                </a>
               </div>
             </div>
 
-            <Link
-              href="/sslc/physics"
-              className="mt-4 block text-center text-xs font-extrabold text-blue-700 hover:text-blue-900 dark:text-blue-300"
-            >
-              View All Physics Resources →
-            </Link>
-          </div>
+            {/* Other SSLC Subjects */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                Other SSLC Subjects
+              </h2>
 
-          {/* Exam Focus Plus */}
-          <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 p-5 text-white shadow-lg">
-            <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[10px] font-extrabold tracking-wider text-blue-100">
-              EXAM FOCUS PLUS
-            </span>
+              <div className="mt-4 space-y-1">
+                {subjects.map((subject) => (
+                  <Link
+                    key={subject.name}
+                    href={subject.href}
+                    className="block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-800 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-blue-300"
+                  >
+                    {subject.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
 
-            <h2 className="mt-4 text-xl font-black leading-snug">
-              Prepare Better.
-              <br />
-              Score Higher.
-            </h2>
+            {/* Physics Chapters */}
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                SSLC Physics Chapters
+              </h2>
 
-            <p className="mt-3 text-sm leading-6 text-blue-100">
-              Access Kerala syllabus study materials, important questions,
-              question papers and video classes.
-            </p>
+              <div className="mt-4 space-y-1">
+                <Link
+                  href="/sslc/physics/chapter-1"
+                  className="block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  Chapter 1 – Sound Waves
+                </Link>
 
-            <Link
-              href="/"
-              className="mt-5 block rounded-xl bg-white px-4 py-3 text-center text-sm font-extrabold text-blue-900 transition hover:bg-blue-50"
-            >
-              Explore Exam Focus Plus →
-            </Link>
-          </div>
-        </aside>
+                <div className="rounded-lg bg-blue-50 px-3 py-2.5 text-sm font-extrabold text-blue-800 dark:bg-gray-800 dark:text-blue-300">
+                  Chapter 2 – Lenses
+                </div>
+
+                <Link
+                  href="/sslc/physics"
+                  className="mt-2 block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 dark:text-gray-300 dark:hover:bg-gray-800"
+                >
+                  View All Physics Resources →
+                </Link>
+              </div>
+            </div>
+
+            {/* Exam Focus Plus */}
+            <div className="rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 p-5 text-white shadow-sm">
+              <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-extrabold tracking-wider text-blue-100">
+                EXAM FOCUS PLUS
+              </span>
+
+              <h2 className="mt-4 text-xl font-extrabold leading-snug">
+                Prepare Better. Score Higher.
+              </h2>
+
+              <p className="mt-3 text-sm leading-6 text-blue-100">
+                Access Kerala syllabus study materials, important questions, question papers and video classes.
+              </p>
+
+              <Link
+                href="/"
+                className="mt-5 block rounded-xl bg-white px-4 py-3 text-center text-sm font-extrabold text-blue-900 transition hover:bg-blue-50"
+              >
+                Explore Exam Focus Plus →
+              </Link>
+            </div>
+          </aside>
+        </div>
       </div>
 
       {/* Footer */}
-      <footer className="border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-        <div className="mx-auto max-w-6xl px-4 py-6 text-center sm:px-6 lg:px-8">
-          <p className="text-xs leading-6 text-slate-500 dark:text-slate-400">
-            Exam Focus Plus – Kerala SSLC Physics Chapter 2 Lenses study
-            materials, important questions and answers for Standard 10
-            students.
+      <footer className="mt-6 border-t border-slate-200 dark:border-gray-800">
+        <div className="mx-auto max-w-6xl px-3 py-6 text-center sm:px-6">
+          <p className="text-xs leading-6 text-slate-500 dark:text-gray-400">
+            Exam Focus Plus – Kerala SSLC Physics Chapter 2 Lenses study materials, important questions and answers for Standard 10 students.
           </p>
         </div>
       </footer>
