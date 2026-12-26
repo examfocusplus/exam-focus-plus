@@ -408,6 +408,14 @@ const otherSubjects = [
   { name: "Hindi", href: "/sslc/hindi" },
 ];
 
+const functionalGroups = [
+  { name: "ആൽക്കഹോൾ", formula: "–OH" },
+  { name: "കാർബോക്സിലിക് ആസിഡ്", formula: "–COOH" },
+  { name: "ആൽഡിഹൈഡ്", formula: "–CHO" },
+  { name: "കെറ്റോൺ", formula: ">C=O" },
+  { name: "ഈഥർ", formula: "–O–" },
+];
+
 export default function ChemistryChapter1MalayalamPage() {
   const totalQuestions = questionSections.reduce(
     (total, section) => total + section.questions.length,
@@ -416,286 +424,180 @@ export default function ChemistryChapter1MalayalamPage() {
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100">
-      {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 text-white">
-        <div className="pointer-events-none absolute -left-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-28 right-0 h-80 w-80 rounded-full bg-indigo-300/20 blur-3xl" />
+      <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+        {/* Breadcrumb */}
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-5 flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400"
+        >
+          <Link href="/" className="transition hover:text-indigo-600">
+            Home
+          </Link>
+          <span>/</span>
+          <Link href="/sslc" className="transition hover:text-indigo-600">
+            SSLC
+          </Link>
+          <span>/</span>
+          <Link
+            href="/sslc/chemistry"
+            className="transition hover:text-indigo-600"
+          >
+            Chemistry
+          </Link>
+          <span>/</span>
+          <span className="font-bold text-indigo-700 dark:text-indigo-300">
+            Chapter 1 Malayalam Medium
+          </span>
+        </nav>
 
-        <div className="relative mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:py-16">
-          <div className="mb-8 flex flex-wrap items-center gap-2 text-sm text-indigo-100">
-            <Link href="/" className="transition hover:text-white">
-              Home
-            </Link>
-            <span>/</span>
-            <Link href="/sslc" className="transition hover:text-white">
-              SSLC
-            </Link>
-            <span>/</span>
-            <Link href="/sslc/chemistry" className="transition hover:text-white">
-              Chemistry
-            </Link>
-            <span>/</span>
-            <span className="font-semibold text-white">Chapter 1</span>
-          </div>
+        <div className="grid items-start gap-6 lg:grid-cols-12">
+          {/* LEFT MAIN CONTENT */}
+          <div className="min-w-0 space-y-6 lg:col-span-8">
+            {/* Compact Hero */}
+            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 p-6 text-white shadow-lg sm:p-8">
+              <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-blue-400/20 blur-3xl" />
+              <div className="pointer-events-none absolute -bottom-24 left-1/3 h-56 w-56 rounded-full bg-indigo-300/20 blur-3xl" />
 
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-8">
-              <div className="mb-5 flex flex-wrap gap-2">
-                <span className="rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-bold tracking-wide text-white">
-                  KERALA STATE SYLLABUS
-                </span>
-                <span className="rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-bold tracking-wide text-white">
-                  CLASS 10
-                </span>
-                <span className="rounded-full bg-emerald-400/20 px-4 py-1.5 text-xs font-bold text-emerald-100">
-                  MALAYALAM MEDIUM
-                </span>
-              </div>
-
-              <p className="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-blue-200">
-                SSLC Chemistry Chapter 1
-              </p>
-
-              <h1 className="max-w-3xl text-3xl font-black leading-tight sm:text-4xl lg:text-5xl">
-                ജൈവസംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും
-              </h1>
-
-              <p className="mt-5 max-w-2xl text-base leading-8 text-indigo-100 sm:text-lg">
-                പത്താം ക്ലാസ് രസതന്ത്രം ഒന്നാം അധ്യായത്തിലെ പ്രധാന ആശയങ്ങൾ,
-                IUPAC നാമകരണ രീതികൾ, ഫങ്ഷണൽ ഗ്രൂപ്പുകൾ, ഐസോമെറിസം എന്നിവ
-                ലളിതമായി പഠിക്കാം. പരീക്ഷയ്ക്ക് തയ്യാറെടുക്കാൻ സഹായിക്കുന്ന
-                ചോദ്യങ്ങളും ഉത്തരങ്ങളും ഇവിടെ ലഭ്യമാണ്.
-              </p>
-
-              <div className="mt-8 flex flex-wrap gap-3">
-                <a
-                  href="#questions"
-                  className="rounded-xl bg-white px-6 py-3 text-sm font-extrabold text-indigo-900 shadow-lg shadow-indigo-950/20 transition hover:-translate-y-0.5 hover:bg-blue-50"
-                >
-                  ചോദ്യങ്ങൾ പഠിക്കാം
-                </a>
-                <a
-                  href="#topics"
-                  className="rounded-xl border border-white/30 bg-white/10 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/20"
-                >
-                  അധ്യായത്തിലെ വിഷയങ്ങൾ
-                </a>
-              </div>
-            </div>
-
-            <div className="lg:col-span-4">
-              <div className="rounded-3xl border border-white/20 bg-white/10 p-6 shadow-2xl shadow-indigo-950/20 backdrop-blur-md">
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 text-3xl">
-                  ⚗️
-                </div>
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-blue-200">
-                  Chemistry Study Guide
-                </p>
-                <h2 className="mt-3 text-2xl font-extrabold">
-                  Chapter 1
-                </h2>
-                <p className="mt-2 text-sm leading-7 text-indigo-100">
-                  ജൈവസംയുക്തങ്ങളുടെ ഘടനയും നാമകരണവും ഐസോമെറിസത്തിന്റെ
-                  വിവിധ തരങ്ങളും മനസ്സിലാക്കുന്നതിനുള്ള പഠനസഹായി.
-                </p>
-
-                <div className="mt-6 grid grid-cols-2 gap-3">
-                  <div className="rounded-2xl bg-white/10 p-4">
-                    <p className="text-2xl font-black">{totalQuestions}</p>
-                    <p className="mt-1 text-xs text-indigo-100">
-                      ചോദ്യങ്ങളും ഉത്തരങ്ങളും
-                    </p>
-                  </div>
-                  <div className="rounded-2xl bg-white/10 p-4">
-                    <p className="text-2xl font-black">6</p>
-                    <p className="mt-1 text-xs text-indigo-100">
-                      പ്രധാന വിഭാഗങ്ങൾ
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div className="mx-auto max-w-7xl px-5 py-8 sm:px-8 lg:py-12">
-        {/* Study Tip */}
-        <div className="mb-10 rounded-2xl border border-blue-200 bg-blue-50 p-5 dark:border-blue-900 dark:bg-blue-950/40">
-          <div className="flex gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-xl dark:bg-blue-900">
-              💡
-            </div>
-            <div>
-              <h2 className="font-extrabold text-blue-950 dark:text-blue-100">
-                ഈ അധ്യായം എങ്ങനെ പഠിക്കാം?
-              </h2>
-              <p className="mt-1 text-sm leading-7 text-blue-900 dark:text-blue-200">
-                ആദ്യം ഓരോ വിഷയത്തിന്റെയും അടിസ്ഥാന ആശയങ്ങൾ മനസ്സിലാക്കുക.
-                തുടർന്ന് IUPAC നാമകരണ ചോദ്യങ്ങൾ പരിശീലിക്കുക. ഫങ്ഷണൽ
-                ഗ്രൂപ്പുകളും ഐസോമെറിസത്തിന്റെ തരങ്ങളും താരതമ്യം ചെയ്ത്
-                പഠിക്കുന്നത് പരീക്ഷയിൽ കൂടുതൽ സഹായിക്കും.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div className="grid items-start gap-8 lg:grid-cols-12">
-          {/* Main Content */}
-          <div className="space-y-10 lg:col-span-8">
-            {/* About */}
-            <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-8">
-              <div className="mb-5 flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-100 text-xl dark:bg-indigo-950">
-                  📘
-                </div>
-                <div>
-                  <p className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
-                    Introduction
-                  </p>
-                  <h2 className="text-2xl font-black">ഈ അധ്യായത്തെക്കുറിച്ച്</h2>
-                </div>
-              </div>
-
-              <p className="text-sm leading-8 text-slate-600 dark:text-slate-300">
-                ദൈനംദിന ജീവിതത്തിൽ ഉപയോഗിക്കുന്ന നിരവധി വസ്തുക്കൾ ജൈവ
-                രസതന്ത്രവുമായി ബന്ധപ്പെട്ടവയാണ്. കാർബൺ സംയുക്തങ്ങളുടെ
-                എണ്ണം വളരെ വലുതാണ്. ഈ അധ്യായത്തിൽ ജൈവസംയുക്തങ്ങളുടെ
-                നാമകരണം, കാർബൺ ശൃംഖലകൾ, ആൽക്കെയ്നുകൾ, ആൽക്കീനുകൾ,
-                ആൽക്കൈനുകൾ, ഫങ്ഷണൽ ഗ്രൂപ്പുകൾ, അരോമാറ്റിക് സംയുക്തങ്ങൾ,
-                ഐസോമെറിസം എന്നിവ പഠിക്കുന്നു.
-              </p>
-
-              <p className="mt-4 text-sm leading-8 text-slate-600 dark:text-slate-300">
-                സംയുക്തങ്ങളുടെ ഘടന മനസ്സിലാക്കുന്നതിനും അവയ്ക്ക് ശാസ്ത്രീയമായി
-                പേര് നൽകുന്നതിനും IUPAC നാമകരണ രീതി സഹായിക്കുന്നു. ഒരേ
-                തന്മാത്രാ സൂത്രവാക്യമുള്ള സംയുക്തങ്ങൾക്ക് വ്യത്യസ്ത ഘടനകൾ
-                ഉണ്ടാകുന്ന പ്രതിഭാസമാണ് ഐസോമെറിസം.
-              </p>
-            </section>
-
-            {/* Topics */}
-            <section id="topics" className="scroll-mt-6">
-              <div className="mb-5">
-                <p className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
-                  Chapter Overview
-                </p>
-                <h2 className="mt-1 text-2xl font-black">
-                  അധ്യായത്തിലെ പ്രധാന വിഷയങ്ങൾ
-                </h2>
-                <p className="mt-2 text-sm leading-7 text-slate-500 dark:text-slate-400">
-                  ഈ അധ്യായത്തിൽ പഠിക്കേണ്ട പ്രധാനപ്പെട്ട ഏഴ് വിഷയങ്ങൾ.
-                </p>
-              </div>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                {topics.map((topic) => (
-                  <div
-                    key={topic.number}
-                    className="group rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
-                  >
-                    <div className="mb-4 flex items-center justify-between">
-                      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-sm font-black text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
-                        {topic.number}
-                      </span>
-                      <span className="text-xl text-indigo-300 transition group-hover:text-indigo-600 dark:text-indigo-700">
-                        →
-                      </span>
-                    </div>
-                    <h3 className="text-lg font-extrabold">{topic.title}</h3>
-                    <p className="mt-2 text-sm leading-7 text-slate-500 dark:text-slate-400">
-                      {topic.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </section>
-
-            {/* Study Materials */}
-            <section>
-              <div className="mb-5">
-                <p className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
-                  Study Materials
-                </p>
-                <h2 className="mt-1 text-2xl font-black">
-                  അധ്യായ പഠനസഹായികൾ
-                </h2>
-              </div>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-blue-50 p-6 dark:border-indigo-900 dark:from-indigo-950/60 dark:to-blue-950/40">
-                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-2xl shadow-sm dark:bg-slate-900">
-                    📖
-                  </div>
-                  <h3 className="text-lg font-extrabold">
-                    മലയാളം മീഡിയം പഠനം
-                  </h3>
-                  <p className="mt-2 text-sm leading-7 text-slate-600 dark:text-slate-300">
-                    മലയാളത്തിലുള്ള വിശദീകരണങ്ങളും പ്രധാന ആശയങ്ങളും ചോദ്യോത്തരങ്ങളും
-                    ഉപയോഗിച്ച് അധ്യായം പഠിക്കാം.
-                  </p>
-                  <span className="mt-4 inline-flex rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-800 dark:bg-indigo-900 dark:text-indigo-200">
-                    Malayalam Medium
+              <div className="relative">
+                <div className="mb-4 flex flex-wrap gap-2">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-[10px] font-bold tracking-wide text-white">
+                    KERALA STATE SYLLABUS
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-[10px] font-bold tracking-wide text-white">
+                    CLASS 10
+                  </span>
+                  <span className="rounded-full bg-emerald-400/20 px-3 py-1.5 text-[10px] font-bold text-emerald-100">
+                    MALAYALAM MEDIUM
                   </span>
                 </div>
 
-                <div className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
-                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-2xl dark:bg-amber-950">
-                    ✍️
-                  </div>
-                  <h3 className="text-lg font-extrabold">
-                    ചോദ്യോത്തര പരിശീലനം
-                  </h3>
-                  <p className="mt-2 text-sm leading-7 text-slate-500 dark:text-slate-400">
-                    അടിസ്ഥാന ആശയങ്ങൾ മുതൽ ഉയർന്ന തലത്തിലുള്ള ചോദ്യങ്ങൾ വരെ
-                    ക്രമമായി പരിശീലിക്കാം.
-                  </p>
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-blue-200">
+                  SSLC Chemistry Chapter 1
+                </p>
+
+                <h1 className="mt-3 max-w-2xl text-2xl font-black leading-tight sm:text-3xl lg:text-4xl">
+                  ജൈവസംയുക്തങ്ങളുടെ നാമകരണവും ഐസോമെറിസവും
+                </h1>
+
+                <p className="mt-4 max-w-2xl text-sm leading-7 text-indigo-100 sm:text-base sm:leading-8">
+                  പത്താം ക്ലാസ് രസതന്ത്രം ഒന്നാം അധ്യായത്തിലെ പ്രധാന ആശയങ്ങൾ,
+                  IUPAC നാമകരണ രീതികൾ, ഫങ്ഷണൽ ഗ്രൂപ്പുകൾ, ഐസോമെറിസം എന്നിവ
+                  ലളിതമായി പഠിക്കാം. പരീക്ഷയ്ക്ക് തയ്യാറെടുക്കാൻ സഹായിക്കുന്ന
+                  ചോദ്യങ്ങളും ഉത്തരങ്ങളും ഇവിടെ ലഭ്യമാണ്.
+                </p>
+
+                <div className="mt-6 flex flex-wrap gap-2">
                   <a
                     href="#questions"
-                    className="mt-4 inline-flex items-center gap-2 text-sm font-extrabold text-indigo-700 hover:text-indigo-900 dark:text-indigo-300"
+                    className="rounded-xl bg-white px-4 py-2.5 text-xs font-extrabold text-indigo-900 shadow-sm transition hover:bg-blue-50"
                   >
-                    ചോദ്യങ്ങളിലേക്ക് പോകുക <span>→</span>
+                    ചോദ്യങ്ങൾ പഠിക്കാം →
                   </a>
+                  <a
+                    href="#topics"
+                    className="rounded-xl border border-white/30 bg-white/10 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-white/20"
+                  >
+                    അധ്യായത്തിലെ വിഷയങ്ങൾ
+                  </a>
+                </div>
+
+                <div className="mt-6 grid grid-cols-3 gap-2 border-t border-white/15 pt-5">
+                  <div className="rounded-xl bg-white/10 px-3 py-3">
+                    <p className="text-xl font-black tabular-nums">
+                      {totalQuestions}
+                    </p>
+                    <p className="mt-1 text-[10px] leading-4 text-indigo-100 sm:text-xs">
+                      ചോദ്യോത്തരങ്ങൾ
+                    </p>
+                  </div>
+                  <div className="rounded-xl bg-white/10 px-3 py-3">
+                    <p className="text-xl font-black">7</p>
+                    <p className="mt-1 text-[10px] leading-4 text-indigo-100 sm:text-xs">
+                      പ്രധാന വിഷയങ്ങൾ
+                    </p>
+                  </div>
+                  <div className="rounded-xl bg-white/10 px-3 py-3">
+                    <p className="text-xl font-black">6</p>
+                    <p className="mt-1 text-[10px] leading-4 text-indigo-100 sm:text-xs">
+                      ചോദ്യ വിഭാഗങ്ങൾ
+                    </p>
+                  </div>
                 </div>
               </div>
             </section>
 
-            {/* Questions */}
-            <section id="questions" className="scroll-mt-6">
-              <div className="mb-6">
-                <p className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+            {/* Study Material */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
+              <div className="mb-4 flex items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-100 text-xl dark:bg-indigo-950">
+                  📖
+                </div>
+                <div>
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                    Study Materials
+                  </p>
+                  <h2 className="text-lg font-black">അധ്യായ പഠനസഹായി</h2>
+                </div>
+              </div>
+
+              <div className="rounded-xl border border-indigo-100 bg-gradient-to-r from-indigo-50 to-blue-50 p-4 dark:border-indigo-900 dark:from-indigo-950/50 dark:to-blue-950/30">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-white text-xl shadow-sm dark:bg-slate-800">
+                      📚
+                    </span>
+                    <div>
+                      <h3 className="text-sm font-extrabold">
+                        മലയാളം മീഡിയം പഠനം
+                      </h3>
+                      <p className="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300">
+                        വിശദീകരണങ്ങളും പ്രധാന ആശയങ്ങളും ചോദ്യോത്തരങ്ങളും.
+                      </p>
+                    </div>
+                  </div>
+                  <span className="rounded-full bg-indigo-100 px-3 py-1.5 text-[10px] font-bold text-indigo-800 dark:bg-indigo-900 dark:text-indigo-200">
+                    Malayalam Medium
+                  </span>
+                </div>
+              </div>
+            </section>
+
+            {/* Important Questions */}
+            <section id="questions" className="scroll-mt-5">
+              <div className="mb-5">
+                <p className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
                   Exam Preparation
                 </p>
-                <h2 className="mt-1 text-2xl font-black">
+                <h2 className="mt-1 text-xl font-black sm:text-2xl">
                   പ്രധാന ചോദ്യങ്ങളും ഉത്തരങ്ങളും
                 </h2>
                 <p className="mt-2 text-sm leading-7 text-slate-500 dark:text-slate-400">
-                  SSLC പരീക്ഷാ തയ്യാറെടുപ്പിനായി ഈ അധ്യായത്തിലെ പ്രധാനപ്പെട്ട
-                  {` ${totalQuestions} `}ചോദ്യങ്ങളും ഉത്തരങ്ങളും ആറ് വിഭാഗങ്ങളായി
+                  SSLC പരീക്ഷാ തയ്യാറെടുപ്പിനായി ഈ അധ്യായത്തിലെ പ്രധാനപ്പെട്ട{" "}
+                  {totalQuestions} ചോദ്യങ്ങളും ഉത്തരങ്ങളും ആറ് വിഭാഗങ്ങളായി
                   നൽകിയിരിക്കുന്നു.
                 </p>
               </div>
 
-              <div className="space-y-6">
+              <div className="space-y-5">
                 {questionSections.map((section, sectionIndex) => (
                   <div
                     key={section.title}
                     className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900"
                   >
-                    <div className="border-b border-slate-200 bg-gradient-to-r from-indigo-50 to-blue-50 px-5 py-5 dark:border-slate-800 dark:from-indigo-950/70 dark:to-blue-950/50 sm:px-6">
-                      <div className="flex flex-wrap items-center justify-between gap-3">
+                    <div className="border-b border-slate-200 bg-gradient-to-r from-indigo-50 to-blue-50 px-4 py-4 dark:border-slate-800 dark:from-indigo-950/70 dark:to-blue-950/50 sm:px-5">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
                         <div>
-                          <p className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                          <p className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
                             Section {sectionIndex + 1}
                           </p>
-                          <h3 className="mt-1 text-lg font-black text-slate-900 dark:text-white">
+                          <h3 className="mt-1 text-base font-black text-slate-900 dark:text-white">
                             {section.title}
                           </h3>
                           <p className="mt-1 text-xs font-semibold text-slate-500 dark:text-slate-400">
                             {section.subtitle}
                           </p>
                         </div>
-                        <span className="rounded-full bg-white px-3 py-1.5 text-xs font-extrabold text-indigo-700 shadow-sm dark:bg-slate-800 dark:text-indigo-300">
+                        <span className="rounded-full bg-white px-3 py-1.5 text-[10px] font-extrabold text-indigo-700 shadow-sm dark:bg-slate-800 dark:text-indigo-300">
                           {section.questions.length} ചോദ്യങ്ങൾ
                         </span>
                       </div>
@@ -705,16 +607,16 @@ export default function ChemistryChapter1MalayalamPage() {
                       {section.questions.map((item, questionIndex) => (
                         <details
                           key={questionIndex}
-                          className="group px-5 py-4 sm:px-6"
+                          className="group px-4 py-3.5 sm:px-5"
                         >
                           <summary className="flex cursor-pointer list-none items-start gap-3">
-                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-xs font-black text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+                            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-[11px] font-black text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
                               {questionIndex + 1}
                             </span>
-                            <span className="flex-1 pt-1 text-sm font-bold leading-7 text-slate-800 dark:text-slate-100">
+                            <span className="flex-1 pt-0.5 text-sm font-bold leading-7 text-slate-800 dark:text-slate-100">
                               {item.q}
                             </span>
-                            <span className="ml-2 mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-500 transition group-open:rotate-180 dark:bg-slate-800 dark:text-slate-300">
+                            <span className="ml-1 mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-500 transition group-open:rotate-180 dark:bg-slate-800 dark:text-slate-300">
                               <svg
                                 viewBox="0 0 20 20"
                                 fill="none"
@@ -732,11 +634,11 @@ export default function ChemistryChapter1MalayalamPage() {
                             </span>
                           </summary>
 
-                          <div className="ml-11 mt-4 rounded-xl border border-emerald-100 bg-emerald-50/70 p-4 dark:border-emerald-900/60 dark:bg-emerald-950/30">
-                            <p className="mb-2 text-xs font-black uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
+                          <div className="ml-10 mt-3 rounded-xl border border-emerald-100 bg-emerald-50/70 p-3.5 dark:border-emerald-900/60 dark:bg-emerald-950/30 sm:p-4">
+                            <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
                               ഉത്തരം
                             </p>
-                            <p className="text-sm leading-8 text-slate-700 dark:text-slate-200">
+                            <p className="text-sm leading-7 text-slate-700 dark:text-slate-200">
                               {item.a}
                             </p>
                           </div>
@@ -748,39 +650,292 @@ export default function ChemistryChapter1MalayalamPage() {
               </div>
             </section>
 
-            {/* Revision Notes */}
-            <section>
+            {/* Chapter Overview */}
+            <section id="topics" className="scroll-mt-5">
               <div className="mb-5">
-                <p className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
-                  Quick Revision
+                <p className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                  Chapter Overview
                 </p>
-                <h2 className="mt-1 text-2xl font-black">
-                  വേഗത്തിലുള്ള ആവർത്തനക്കുറിപ്പുകൾ
+                <h2 className="mt-1 text-xl font-black sm:text-2xl">
+                  അധ്യായത്തിലെ പ്രധാന വിഷയങ്ങൾ
                 </h2>
                 <p className="mt-2 text-sm leading-7 text-slate-500 dark:text-slate-400">
-                  പരീക്ഷയ്ക്ക് മുമ്പ് ഓർത്തിരിക്കേണ്ട പ്രധാനപ്പെട്ട കാര്യങ്ങൾ.
+                  ഈ അധ്യായത്തിൽ പഠിക്കേണ്ട പ്രധാനപ്പെട്ട ഏഴ് വിഷയങ്ങൾ.
                 </p>
               </div>
 
-              <div className="grid gap-4 sm:grid-cols-2">
-                {revisionNotes.map((note, index) => (
+              <div className="grid gap-3 sm:grid-cols-2">
+                {topics.map((topic) => (
                   <div
-                    key={note.title}
-                    className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900"
+                    key={topic.number}
+                    className="group rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-indigo-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
                   >
-                    <div className="mb-4 flex items-center gap-3">
-                      <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-100 text-sm font-black text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+                    <div className="mb-3 flex items-center justify-between">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-50 text-xs font-black text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+                        {topic.number}
+                      </span>
+                      <span className="text-lg text-indigo-300 transition group-hover:text-indigo-600 dark:text-indigo-700">
+                        →
+                      </span>
+                    </div>
+                    <h3 className="text-sm font-extrabold">{topic.title}</h3>
+                    <p className="mt-1.5 text-xs leading-6 text-slate-500 dark:text-slate-400">
+                      {topic.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Chapter Navigation */}
+            <section className="grid gap-3 sm:grid-cols-2">
+              <Link
+                href="/sslc/chemistry"
+                className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-indigo-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+              >
+                <div>
+                  <p className="text-[10px] font-semibold text-slate-500 dark:text-slate-400">
+                    Back to
+                  </p>
+                  <p className="mt-1 text-sm font-extrabold">
+                    Chemistry Chapters
+                  </p>
+                </div>
+                <span className="text-xl text-indigo-600">←</span>
+              </Link>
+
+              <Link
+                href="/sslc"
+                className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-indigo-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+              >
+                <div>
+                  <p className="text-[10px] font-semibold text-slate-500 dark:text-slate-400">
+                    Explore
+                  </p>
+                  <p className="mt-1 text-sm font-extrabold">
+                    All SSLC Subjects
+                  </p>
+                </div>
+                <span className="text-xl text-indigo-600">→</span>
+              </Link>
+            </section>
+          </div>
+
+          {/* RIGHT SIDEBAR */}
+          <aside className="min-w-0 space-y-5 lg:col-span-4">
+            {/* Chapter at a Glance */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+              <div className="mb-3 flex items-center gap-2">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-100 text-lg dark:bg-indigo-950">
+                  📘
+                </span>
+                <h2 className="text-base font-black">
+                  Chapter at a Glance
+                </h2>
+              </div>
+              <p className="text-xs leading-6 text-slate-500 dark:text-slate-400">
+                ജൈവസംയുക്തങ്ങളുടെ ഘടന, IUPAC നാമകരണം, ഫങ്ഷണൽ ഗ്രൂപ്പുകൾ,
+                ഐസോമെറിസം എന്നിവയാണ് ഈ അധ്യായത്തിലെ പ്രധാന പഠനമേഖലകൾ.
+              </p>
+
+              <div className="mt-4 space-y-2">
+                <a
+                  href="#questions"
+                  className="flex items-center justify-between rounded-xl bg-slate-50 px-3 py-2.5 text-xs font-bold transition hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950"
+                >
+                  <span>ചോദ്യങ്ങളും ഉത്തരങ്ങളും</span>
+                  <span className="text-indigo-600">→</span>
+                </a>
+                <a
+                  href="#topics"
+                  className="flex items-center justify-between rounded-xl bg-slate-50 px-3 py-2.5 text-xs font-bold transition hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950"
+                >
+                  <span>പ്രധാന വിഷയങ്ങൾ</span>
+                  <span className="text-indigo-600">→</span>
+                </a>
+              </div>
+
+              <div className="mt-4 grid grid-cols-2 gap-2">
+                <div className="rounded-xl bg-indigo-50 p-3 dark:bg-indigo-950/60">
+                  <p className="text-lg font-black text-indigo-700 dark:text-indigo-300">
+                    {totalQuestions}
+                  </p>
+                  <p className="text-[10px] text-slate-600 dark:text-slate-400">
+                    ചോദ്യോത്തരങ്ങൾ
+                  </p>
+                </div>
+                <div className="rounded-xl bg-blue-50 p-3 dark:bg-blue-950/50">
+                  <p className="text-lg font-black text-blue-700 dark:text-blue-300">
+                    7
+                  </p>
+                  <p className="text-[10px] text-slate-600 dark:text-slate-400">
+                    പ്രധാന വിഷയങ്ങൾ
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* Important Concepts */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+              <div className="mb-3 flex items-center gap-2">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-100 text-lg dark:bg-blue-950">
+                  🧪
+                </span>
+                <h2 className="text-base font-black">പ്രധാന ആശയങ്ങൾ</h2>
+              </div>
+
+              <div className="space-y-3">
+                <div className="rounded-xl bg-slate-50 p-3 dark:bg-slate-800">
+                  <h3 className="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
+                    വേഡ് റൂട്ട്
+                  </h3>
+                  <p className="mt-1 text-xs leading-6 text-slate-600 dark:text-slate-300">
+                    1 – Meth · 2 – Eth · 3 – Prop · 4 – But · 5 – Pent · 6 –
+                    Hex
+                  </p>
+                </div>
+                <div className="rounded-xl bg-slate-50 p-3 dark:bg-slate-800">
+                  <h3 className="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
+                    ഹൈഡ്രോകാർബണുകളുടെ പ്രത്യയങ്ങൾ
+                  </h3>
+                  <p className="mt-1 text-xs leading-6 text-slate-600 dark:text-slate-300">
+                    Alkane – ane
+                    <br />
+                    Alkene – ene
+                    <br />
+                    Alkyne – yne
+                  </p>
+                </div>
+                <div className="rounded-xl bg-slate-50 p-3 dark:bg-slate-800">
+                  <h3 className="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
+                    IUPAC നാമകരണ നിയമങ്ങൾ
+                  </h3>
+                  <ul className="mt-1 space-y-1 text-xs leading-6 text-slate-600 dark:text-slate-300">
+                    <li>• ഏറ്റവും നീളം കൂടിയ കാർബൺ ശൃംഖല തിരഞ്ഞെടുക്കുക.</li>
+                    <li>• ശാഖകൾക്ക് കുറഞ്ഞ സ്ഥാനനമ്പർ നൽകുക.</li>
+                    <li>• di, tri, tetra പ്രിഫിക്സുകൾ ശരിയായി ഉപയോഗിക്കുക.</li>
+                    <li>• ഇരട്ടബന്ധത്തിന്റെയും ത്രിബന്ധത്തിന്റെയും സ്ഥാനം സൂചിപ്പിക്കുക.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            {/* Functional Groups */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+              <div className="mb-3 flex items-center gap-2">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-100 text-lg dark:bg-emerald-950">
+                  ⚗️
+                </span>
+                <h2 className="text-base font-black">
+                  Functional Groups
+                </h2>
+              </div>
+
+              <div className="space-y-2">
+                {functionalGroups.map((group) => (
+                  <div
+                    key={group.name}
+                    className="flex items-center justify-between gap-3 rounded-xl bg-slate-50 px-3 py-2.5 dark:bg-slate-800"
+                  >
+                    <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
+                      {group.name}
+                    </span>
+                    <span className="rounded-lg bg-white px-2.5 py-1 font-mono text-xs font-black text-emerald-700 dark:bg-slate-900 dark:text-emerald-300">
+                      {group.formula}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <p className="mt-3 text-xs leading-6 text-slate-500 dark:text-slate-400">
+                ഫങ്ഷണൽ ഗ്രൂപ്പുകളാണ് ജൈവസംയുക്തങ്ങളുടെ സവിശേഷ രാസഗുണങ്ങൾ
+                നിർണയിക്കുന്നത്.
+              </p>
+            </section>
+
+            {/* Isomerism Key Points */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+              <div className="mb-3 flex items-center gap-2">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-100 text-lg dark:bg-amber-950">
+                  🔬
+                </span>
+                <h2 className="text-base font-black">ഐസോമെറിസം</h2>
+              </div>
+
+              <p className="mb-3 text-xs leading-6 text-slate-500 dark:text-slate-400">
+                ഒരേ തന്മാത്രാ സൂത്രവാക്യമുള്ള സംയുക്തങ്ങൾക്ക് വ്യത്യസ്ത
+                ഘടനാക്രമീകരണങ്ങൾ ഉണ്ടാകുന്ന പ്രതിഭാസം.
+              </p>
+
+              <div className="space-y-2">
+                {[
+                  {
+                    title: "ചെയിൻ ഐസോമെറിസം",
+                    description: "കാർബൺ ശൃംഖലയുടെ ക്രമീകരണം വ്യത്യസ്തം.",
+                  },
+                  {
+                    title: "പൊസിഷൻ ഐസോമെറിസം",
+                    description: "ഫങ്ഷണൽ ഗ്രൂപ്പിന്റെയോ ബന്ധത്തിന്റെയോ സ്ഥാനം വ്യത്യസ്തം.",
+                  },
+                  {
+                    title: "ഫങ്ഷണൽ ഐസോമെറിസം",
+                    description: "ഫങ്ഷണൽ ഗ്രൂപ്പുകൾ വ്യത്യസ്തം.",
+                  },
+                  {
+                    title: "മെറ്റാമെറിസം",
+                    description: "ദ്വിസംയോജക ഗ്രൂപ്പിന്റെ ഇരുവശത്തുമുള്ള ആൽക്കൈൽ ഗ്രൂപ്പുകൾ വ്യത്യസ്തം.",
+                  },
+                ].map((item, index) => (
+                  <div
+                    key={item.title}
+                    className="flex gap-3 rounded-xl bg-slate-50 p-3 dark:bg-slate-800"
+                  >
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-[10px] font-black text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 className="text-xs font-extrabold">{item.title}</h3>
+                      <p className="mt-1 text-[11px] leading-5 text-slate-500 dark:text-slate-400">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Quick Revision */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+              <div className="mb-4 flex items-center gap-2">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-100 text-lg dark:bg-violet-950">
+                  📝
+                </span>
+                <div>
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                    Quick Revision
+                  </p>
+                  <h2 className="text-base font-black">
+                    ആവർത്തനക്കുറിപ്പുകൾ
+                  </h2>
+                </div>
+              </div>
+
+              <div className="space-y-4">
+                {revisionNotes.map((note, index) => (
+                  <div key={note.title}>
+                    <div className="mb-2 flex items-center gap-2">
+                      <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-indigo-100 text-[10px] font-black text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
                         {index + 1}
                       </span>
-                      <h3 className="font-extrabold">{note.title}</h3>
+                      <h3 className="text-xs font-extrabold">{note.title}</h3>
                     </div>
-                    <ul className="space-y-2">
+                    <ul className="space-y-1.5 pl-8">
                       {note.points.map((point) => (
                         <li
                           key={point}
-                          className="flex gap-2 text-sm leading-7 text-slate-600 dark:text-slate-300"
+                          className="flex gap-2 text-xs leading-5 text-slate-600 dark:text-slate-300"
                         >
-                          <span className="mt-1 text-indigo-500">•</span>
+                          <span className="text-indigo-500">•</span>
                           <span>{point}</span>
                         </li>
                       ))}
@@ -790,162 +945,82 @@ export default function ChemistryChapter1MalayalamPage() {
               </div>
             </section>
 
-            {/* CTA */}
-            <section className="overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 p-7 text-white shadow-xl sm:p-9">
-              <div className="max-w-2xl">
-                <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-200">
-                  Exam Focus Plus
-                </p>
-                <h2 className="mt-3 text-2xl font-black sm:text-3xl">
-                  നന്നായി പഠിക്കൂ. മികച്ച വിജയം നേടൂ.
+            {/* Study Tip */}
+            <section className="rounded-2xl border border-amber-200 bg-amber-50 p-5 dark:border-amber-900 dark:bg-amber-950/30">
+              <div className="flex items-center gap-2">
+                <span className="text-lg">💡</span>
+                <h2 className="text-sm font-extrabold text-amber-950 dark:text-amber-200">
+                  പഠന നിർദേശം
                 </h2>
-                <p className="mt-3 text-sm leading-7 text-indigo-100">
-                  ഓരോ വിഷയവും ക്രമമായി പഠിക്കുകയും ചോദ്യങ്ങൾ പരിശീലിക്കുകയും
-                  ചെയ്യുക. SSLC പരീക്ഷയ്ക്ക് ആത്മവിശ്വാസത്തോടെ തയ്യാറെടുക്കാൻ
-                  Exam Focus Plus നിങ്ങളോടൊപ്പമുണ്ട്.
-                </p>
-                <a
-                  href="https://www.youtube.com/@examfocusplus-hg7hb"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-6 inline-flex items-center gap-2 rounded-xl bg-red-600 px-5 py-3 text-sm font-extrabold text-white transition hover:bg-red-700"
-                >
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="currentColor"
-                    className="h-5 w-5"
-                    aria-hidden="true"
+              </div>
+              <p className="mt-2 text-xs leading-6 text-amber-900 dark:text-amber-100">
+                IUPAC നാമകരണത്തിലെ വേഡ് റൂട്ടുകളും പ്രത്യയങ്ങളും ഫങ്ഷണൽ
+                ഗ്രൂപ്പുകളും പ്രത്യേകം പരിശീലിക്കുക. ഐസോമെറിസത്തിന്റെ ഓരോ
+                തരത്തിനും ഉദാഹരണങ്ങൾ പഠിക്കുന്നത് മറുപടി എഴുതാൻ സഹായിക്കും.
+              </p>
+            </section>
+
+            {/* Other SSLC Subjects */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+              <h2 className="text-base font-black">മറ്റ് SSLC വിഷയങ്ങൾ</h2>
+              <p className="mt-1 text-xs leading-6 text-slate-500 dark:text-slate-400">
+                മറ്റ് വിഷയങ്ങളിലെ പഠനസഹായികൾ കാണുക.
+              </p>
+
+              <div className="mt-4 grid grid-cols-2 gap-2">
+                {otherSubjects.map((subject) => (
+                  <Link
+                    key={subject.name}
+                    href={subject.href}
+                    className="rounded-xl border border-slate-100 bg-slate-50 px-2 py-2.5 text-center text-[11px] font-bold text-slate-700 transition hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-indigo-800 dark:hover:bg-indigo-950"
                   >
-                    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
-                  </svg>
-                  YouTube Video Classes
-                </a>
+                    {subject.name}
+                  </Link>
+                ))}
               </div>
             </section>
 
-            {/* Navigation */}
-            <div className="grid gap-4 sm:grid-cols-2">
-              <Link
-                href="/sslc/chemistry"
-                className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-indigo-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
-              >
-                <div>
-                  <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-                    Back to
-                  </p>
-                  <p className="mt-1 font-extrabold">Chemistry Chapters</p>
-                </div>
-                <span className="text-xl text-indigo-600">←</span>
-              </Link>
-
-              <Link
-                href="/sslc"
-                className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-indigo-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
-              >
-                <div>
-                  <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-                    Explore
-                  </p>
-                  <p className="mt-1 font-extrabold">All SSLC Subjects</p>
-                </div>
-                <span className="text-xl text-indigo-600">→</span>
-              </Link>
-            </div>
-          </div>
-
-          {/* Sidebar */}
-          <aside className="space-y-6 lg:col-span-4">
-            <div className="sticky top-6 space-y-6">
-              {/* Chapter Resources */}
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-                <h2 className="text-lg font-black">അധ്യായത്തിലെ വിഭവങ്ങൾ</h2>
-                <p className="mt-1 text-xs leading-6 text-slate-500 dark:text-slate-400">
-                  ഈ പേജിലെ പ്രധാന ഭാഗങ്ങളിലേക്ക് വേഗത്തിൽ പോകാം.
-                </p>
-
-                <div className="mt-5 space-y-2">
-                  <a
-                    href="#topics"
-                    className="flex items-center justify-between rounded-xl bg-slate-50 px-4 py-3 text-sm font-bold transition hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950"
-                  >
-                    <span>പ്രധാന വിഷയങ്ങൾ</span>
-                    <span className="text-indigo-600">→</span>
-                  </a>
-                  <a
-                    href="#questions"
-                    className="flex items-center justify-between rounded-xl bg-slate-50 px-4 py-3 text-sm font-bold transition hover:bg-indigo-50 dark:bg-slate-800 dark:hover:bg-indigo-950"
-                  >
-                    <span>ചോദ്യങ്ങളും ഉത്തരങ്ങളും</span>
-                    <span className="text-indigo-600">→</span>
-                  </a>
-                </div>
+            {/* Exam Focus Plus Promo */}
+            <section className="overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 p-5 text-white shadow-lg">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/15 text-xl">
+                🎓
               </div>
-
-              {/* Other Subjects */}
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-                <h2 className="text-lg font-black">മറ്റ് SSLC വിഷയങ്ങൾ</h2>
-                <p className="mt-1 text-xs leading-6 text-slate-500 dark:text-slate-400">
-                  മറ്റ് വിഷയങ്ങളിലെ പഠനസഹായികൾ കാണുക.
-                </p>
-
-                <div className="mt-5 grid grid-cols-2 gap-2">
-                  {otherSubjects.map((subject) => (
-                    <Link
-                      key={subject.name}
-                      href={subject.href}
-                      className="rounded-xl border border-slate-100 bg-slate-50 px-3 py-3 text-center text-xs font-bold text-slate-700 transition hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-indigo-800 dark:hover:bg-indigo-950"
-                    >
-                      {subject.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-
-              {/* Brand Card */}
-              <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 p-6 text-white shadow-lg">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/15 text-xl">
-                  🎓
-                </div>
-                <h2 className="mt-4 text-xl font-black">Exam Focus Plus</h2>
-                <p className="mt-2 text-sm leading-7 text-indigo-100">
-                  കേരള സിലബസ് വിദ്യാർത്ഥികൾക്കായി പഠനസഹായികളും പരീക്ഷാ
-                  അപ്ഡേറ്റുകളും വീഡിയോ ക്ലാസുകളും.
-                </p>
-                <a
-                  href="https://www.youtube.com/@examfocusplus-hg7hb"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-3 text-sm font-extrabold transition hover:bg-red-700"
+              <p className="mt-3 text-[10px] font-bold uppercase tracking-[0.18em] text-blue-200">
+                Exam Focus Plus
+              </p>
+              <h2 className="mt-1 text-lg font-black">
+                നന്നായി പഠിക്കൂ. മികച്ച വിജയം നേടൂ.
+              </h2>
+              <p className="mt-2 text-xs leading-6 text-indigo-100">
+                കേരള സിലബസ് വിദ്യാർത്ഥികൾക്കായി പഠനസഹായികളും പരീക്ഷാ
+                അപ്ഡേറ്റുകളും വീഡിയോ ക്ലാസുകളും.
+              </p>
+              <a
+                href="https://www.youtube.com/@examfocusplus-hg7hb"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-3 text-xs font-extrabold text-white transition hover:bg-red-700"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="h-4 w-4"
+                  aria-hidden="true"
                 >
-                  <span>▶</span>
-                  YouTube Channel
-                </a>
-              </div>
-
-              {/* Study Tip */}
-              <div className="rounded-2xl border border-amber-200 bg-amber-50 p-6 dark:border-amber-900 dark:bg-amber-950/30">
-                <div className="flex items-center gap-2">
-                  <span className="text-xl">⭐</span>
-                  <h2 className="font-extrabold text-amber-950 dark:text-amber-200">
-                    പഠന നിർദേശം
-                  </h2>
-                </div>
-                <p className="mt-3 text-sm leading-7 text-amber-900 dark:text-amber-100">
-                  IUPAC നാമകരണത്തിലെ വേഡ് റൂട്ടുകളും പ്രത്യയങ്ങളും
-                  ഫങ്ഷണൽ ഗ്രൂപ്പുകളും പ്രത്യേകം പരിശീലിക്കുക. ഐസോമെറിസത്തിന്റെ
-                  ഓരോ തരത്തിനും ഉദാഹരണങ്ങൾ പഠിക്കുന്നത് മറുപടി എഴുതാൻ സഹായിക്കും.
-                </p>
-              </div>
-            </div>
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+                </svg>
+                YouTube Video Classes
+              </a>
+            </section>
           </aside>
         </div>
       </div>
 
       {/* Footer */}
-      <footer className="border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-8 text-center sm:px-8 md:flex-row md:items-center md:justify-between md:text-left">
+      <footer className="mt-8 border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-7 text-center sm:px-6 md:flex-row md:items-center md:justify-between md:text-left lg:px-8">
           <div>
-            <p className="text-lg font-black text-slate-900 dark:text-white">
+            <p className="text-base font-black text-slate-900 dark:text-white">
               Exam Focus Plus
             </p>
             <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
