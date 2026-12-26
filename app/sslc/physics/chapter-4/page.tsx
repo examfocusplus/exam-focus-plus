@@ -270,6 +270,77 @@ const subjects = [
   ["Hindi", "/sslc/hindi"],
 ];
 
+const topics = [
+  "Magnetic field around a conductor",
+  "Oersted's experiment",
+  "Right Hand Thumb Rule",
+  "Ampere's Swimming Rule",
+  "Solenoid and electromagnets",
+  "Fleming's Left Hand Rule",
+  "Electric motor and commutator",
+  "Moving coil loudspeaker",
+];
+
+const concepts = [
+  {
+    title: "1. Magnetic Field Around a Current-Carrying Conductor",
+    text: "When electric current passes through a conductor, a magnetic field is formed around it. This was demonstrated by Hans Christian Oersted. The direction of the magnetic field changes when the direction of current is reversed.",
+  },
+  {
+    title: "2. Right Hand Thumb Rule",
+    text: "Hold the conductor with your right hand. If the thumb points in the direction of current, the curled fingers show the direction of the magnetic field.",
+  },
+  {
+    title: "3. Solenoid and Electromagnet",
+    text: "A solenoid is a coil of insulated wire wound in a spiral. When current passes through it, a magnetic field is formed. Placing a soft iron core inside the solenoid increases its magnetic strength and produces an electromagnet.",
+  },
+  {
+    title: "4. Fleming's Left Hand Rule",
+    text: "Keep the thumb, first finger and second finger of your left hand perpendicular to one another. The first finger indicates the magnetic field, the second finger indicates current and the thumb indicates force.",
+  },
+  {
+    title: "5. Electric Motor",
+    text: "An electric motor converts electrical energy into mechanical energy. It works on the motor principle. The split ring commutator reverses the current through the armature after every half rotation, allowing continuous rotation.",
+  },
+  {
+    title: "6. Moving Coil Loudspeaker",
+    text: "Audio signals pass through a voice coil placed in a magnetic field. The coil vibrates and transfers these vibrations to a diaphragm, which produces sound.",
+  },
+];
+
+const applications = [
+  {
+    name: "Electromagnetic cranes",
+    description:
+      "Used to lift and move heavy iron and steel materials.",
+  },
+  {
+    name: "MRI scanners",
+    description:
+      "Use very strong magnetic fields for medical imaging.",
+  },
+  {
+    name: "Electric motors",
+    description:
+      "Used in fans, mixers and many electrical appliances.",
+  },
+  {
+    name: "Maglev trains",
+    description:
+      "Use magnetic forces for levitation and movement.",
+  },
+  {
+    name: "Loudspeakers",
+    description:
+      "Use a voice coil and magnetic field to produce sound.",
+  },
+  {
+    name: "BLDC fans",
+    description:
+      "Use brushless motors and electronic switching to improve efficiency.",
+  },
+];
+
 function QuestionSection({
   title,
   subtitle,
@@ -280,15 +351,17 @@ function QuestionSection({
   questions: { q: string; a: string }[];
 }) {
   return (
-    <section className="mb-10">
-      <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+    <section className="mb-8">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 className="text-xl font-extrabold text-slate-900 sm:text-2xl">
+          <h2 className="text-lg font-extrabold text-slate-900 sm:text-xl">
             {title}
           </h2>
-          <p className="mt-1 text-sm text-slate-500">{subtitle}</p>
+          <p className="mt-1 text-xs text-slate-500 sm:text-sm">
+            {subtitle}
+          </p>
         </div>
-        <span className="rounded-full bg-indigo-50 px-4 py-2 text-xs font-bold text-indigo-700">
+        <span className="rounded-full bg-indigo-50 px-3 py-1.5 text-xs font-bold text-indigo-700">
           {questions.length} Questions
         </span>
       </div>
@@ -299,19 +372,22 @@ function QuestionSection({
             key={item.q}
             className="group overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:border-indigo-200"
           >
-            <summary className="flex cursor-pointer list-none items-start gap-3 p-4 sm:p-5">
+            <summary className="flex cursor-pointer list-none items-start gap-3 p-4">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-sm font-extrabold text-indigo-700">
                 {index + 1}
               </span>
-              <span className="flex-1 pt-1 text-sm font-bold leading-6 text-slate-800 sm:text-base">
+
+              <span className="flex-1 pt-1 text-sm font-bold leading-6 text-slate-800">
                 {item.q}
               </span>
+
               <span className="mt-1 text-lg font-bold text-indigo-600 transition group-open:rotate-45">
                 +
               </span>
             </summary>
-            <div className="border-t border-slate-100 bg-indigo-50/40 px-4 py-4 sm:px-5 sm:pl-16">
-              <p className="text-sm leading-7 text-slate-700 sm:text-[15px]">
+
+            <div className="border-t border-slate-100 bg-indigo-50/40 px-4 py-4 sm:pl-16">
+              <p className="text-sm leading-7 text-slate-700">
                 {item.a}
               </p>
             </div>
@@ -325,78 +401,89 @@ function QuestionSection({
 export default function ChapterFourPage() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-800">
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 text-white">
-        <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full bg-white/5" />
-        <div className="absolute -bottom-32 left-1/3 h-80 w-80 rounded-full bg-blue-300/10" />
-
-        <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-          <div className="mb-6 flex flex-wrap items-center gap-2 text-xs font-medium text-indigo-200">
-            <Link href="/" className="transition hover:text-white">
-              Home
-            </Link>
-            <span>/</span>
-            <Link href="/sslc" className="transition hover:text-white">
-              SSLC
-            </Link>
-            <span>/</span>
-            <Link
-              href="/sslc/physics"
-              className="transition hover:text-white"
-            >
-              Physics
-            </Link>
-            <span>/</span>
-            <span className="text-white">Chapter 4</span>
-          </div>
-
-          <div className="max-w-4xl">
-            <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-blue-100">
-              Kerala State Syllabus · Class 10 Physics
-            </span>
-
-            <h1 className="mt-5 text-3xl font-black leading-tight tracking-tight sm:text-4xl lg:text-5xl">
-              Magnetic Effect of Electric Current
-            </h1>
-
-            <p className="mt-5 max-w-3xl text-sm leading-7 text-indigo-100 sm:text-base">
-              Complete chapter study materials, important questions and
-              answers, scientific rules, experiments and quick revision notes
-              for SSLC Physics Chapter 4.
-            </p>
-
-            <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href="#questions"
-                className="rounded-lg bg-white px-5 py-3 text-sm font-extrabold text-indigo-800 shadow-lg transition hover:-translate-y-0.5 hover:bg-blue-50"
-              >
-                Study Questions & Answers
-              </a>
-              <a
-                href="#textbook"
-                className="rounded-lg border border-white/40 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20"
-              >
-                Textbook PDF
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Main Content */}
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-9 sm:px-6 lg:grid-cols-[minmax(0,1fr)_300px] lg:px-8">
+      <div className="mx-auto grid max-w-7xl gap-6 px-4 py-6 sm:px-6 lg:grid-cols-[minmax(0,2fr)_minmax(260px,1fr)] lg:gap-7 lg:px-8 lg:py-8">
         <article className="min-w-0">
-          {/* Introduction */}
-          <section className="mb-8 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm sm:p-7">
+          {/* Chapter Hero */}
+          <section className="relative mb-7 overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 via-indigo-800 to-blue-700 px-5 py-7 text-white shadow-lg sm:px-7 sm:py-8">
+            <div className="absolute -right-16 -top-20 h-56 w-56 rounded-full bg-white/5" />
+            <div className="absolute -bottom-24 left-1/3 h-64 w-64 rounded-full bg-blue-300/10" />
+
+            <div className="relative">
+              <div className="mb-5 flex flex-wrap items-center gap-2 text-xs font-medium text-indigo-200">
+                <Link href="/" className="transition hover:text-white">
+                  Home
+                </Link>
+                <span>/</span>
+                <Link href="/sslc" className="transition hover:text-white">
+                  SSLC
+                </Link>
+                <span>/</span>
+                <Link
+                  href="/sslc/physics"
+                  className="transition hover:text-white"
+                >
+                  Physics
+                </Link>
+                <span>/</span>
+                <span className="text-white">Chapter 4</span>
+              </div>
+
+              <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-widest text-blue-100">
+                Kerala State Syllabus · Class 10 Physics
+              </span>
+
+              <h1 className="mt-4 text-2xl font-black leading-tight tracking-tight sm:text-3xl lg:text-4xl">
+                Magnetic Effect of Electric Current
+              </h1>
+
+              <p className="mt-3 max-w-2xl text-sm leading-7 text-indigo-100">
+                Complete chapter study materials, important questions and
+                answers, scientific rules, experiments and quick revision
+                notes for SSLC Physics Chapter 4.
+              </p>
+
+              <div className="mt-5 flex flex-wrap gap-2">
+                <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-white">
+                  Class 10
+                </span>
+                <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-white">
+                  English Medium
+                </span>
+                <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-white">
+                  45 Questions & Answers
+                </span>
+              </div>
+
+              <div className="mt-6 flex flex-wrap gap-2">
+                <a
+                  href="#questions"
+                  className="rounded-lg bg-white px-4 py-2.5 text-xs font-extrabold text-indigo-800 shadow transition hover:-translate-y-0.5 hover:bg-blue-50"
+                >
+                  Study Questions & Answers
+                </a>
+                <a
+                  href="#textbook"
+                  className="rounded-lg border border-white/40 bg-white/10 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-white/20"
+                >
+                  Textbook PDF
+                </a>
+              </div>
+            </div>
+          </section>
+
+          {/* Chapter Overview */}
+          <section className="mb-7 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm sm:p-6">
             <div className="mb-3 flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-indigo-600" />
-              <p className="text-xs font-extrabold uppercase tracking-widest text-indigo-700">
+              <p className="text-[11px] font-extrabold uppercase tracking-widest text-indigo-700">
                 Chapter Overview
               </p>
             </div>
-            <h2 className="text-2xl font-extrabold text-slate-900">
+
+            <h2 className="text-xl font-extrabold text-slate-900 sm:text-2xl">
               About This Chapter
             </h2>
+
             <p className="mt-3 text-sm leading-7 text-slate-600">
               This chapter explains the relationship between electricity and
               magnetism. It introduces Oersted&apos;s experiment, magnetic
@@ -406,20 +493,11 @@ export default function ChapterFourPage() {
               motors and moving coil loudspeakers.
             </p>
 
-            <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              {[
-                "Magnetic field around a conductor",
-                "Oersted's experiment",
-                "Right Hand Thumb Rule",
-                "Ampere's Swimming Rule",
-                "Solenoid and electromagnets",
-                "Fleming's Left Hand Rule",
-                "Electric motor and commutator",
-                "Moving coil loudspeaker",
-              ].map((topic) => (
+            <div className="mt-5 grid gap-2 sm:grid-cols-2">
+              {topics.map((topic) => (
                 <div
                   key={topic}
-                  className="flex items-center gap-2 rounded-lg bg-slate-50 px-3 py-3 text-sm font-semibold text-slate-700"
+                  className="flex items-center gap-2 rounded-lg bg-slate-50 px-3 py-2.5 text-xs font-semibold text-slate-700 sm:text-sm"
                 >
                   <span className="text-indigo-600">✓</span>
                   {topic}
@@ -431,39 +509,44 @@ export default function ChapterFourPage() {
           {/* Textbook PDF */}
           <section
             id="textbook"
-            className="mb-10 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
+            className="mb-8 scroll-mt-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6"
           >
-            <p className="text-xs font-extrabold uppercase tracking-widest text-indigo-700">
+            <p className="text-[11px] font-extrabold uppercase tracking-widest text-indigo-700">
               Textbook Resources
             </p>
-            <h2 className="mt-2 text-2xl font-extrabold text-slate-900">
+
+            <h2 className="mt-2 text-xl font-extrabold text-slate-900 sm:text-2xl">
               SSLC Physics Textbook PDF
             </h2>
+
             <p className="mt-2 text-sm leading-6 text-slate-500">
               Download or read the Kerala State Syllabus Class 10 Physics
               textbook.
             </p>
 
-            <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            <div className="mt-5 grid gap-3 sm:grid-cols-2">
               <a
                 href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-ENG.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group rounded-xl border border-blue-100 bg-blue-50/70 p-5 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-md"
+                className="group rounded-xl border border-blue-100 bg-blue-50/70 p-4 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-md"
               >
                 <div className="flex items-center justify-between">
                   <span className="rounded-lg bg-blue-600 px-3 py-2 text-xs font-extrabold text-white">
                     EN
                   </span>
-                  <span className="text-xl text-blue-600">↗</span>
+                  <span className="text-lg text-blue-600">↗</span>
                 </div>
-                <h3 className="mt-4 font-extrabold text-slate-900">
+
+                <h3 className="mt-3 text-sm font-extrabold text-slate-900">
                   English Medium
                 </h3>
+
                 <p className="mt-1 text-xs text-slate-500">
                   Physics Part 1 · Class 10
                 </p>
-                <span className="mt-4 inline-flex rounded-lg bg-blue-600 px-4 py-2 text-xs font-bold text-white transition group-hover:bg-blue-700">
+
+                <span className="mt-4 inline-flex rounded-lg bg-blue-600 px-3 py-2 text-xs font-bold text-white transition group-hover:bg-blue-700">
                   View Textbook PDF
                 </span>
               </a>
@@ -472,135 +555,87 @@ export default function ChapterFourPage() {
                 href="https://oxfordacademykerala.com/wp-content/uploads/2026/03/Physics_-PART-1-MAL.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group rounded-xl border border-emerald-100 bg-emerald-50/70 p-5 transition hover:-translate-y-1 hover:border-emerald-300 hover:shadow-md"
+                className="group rounded-xl border border-emerald-100 bg-emerald-50/70 p-4 transition hover:-translate-y-1 hover:border-emerald-300 hover:shadow-md"
               >
                 <div className="flex items-center justify-between">
                   <span className="rounded-lg bg-emerald-600 px-3 py-2 text-xs font-extrabold text-white">
                     മലയാളം
                   </span>
-                  <span className="text-xl text-emerald-600">↗</span>
+                  <span className="text-lg text-emerald-600">↗</span>
                 </div>
-                <h3 className="mt-4 font-extrabold text-slate-900">
+
+                <h3 className="mt-3 text-sm font-extrabold text-slate-900">
                   Malayalam Medium
                 </h3>
+
                 <p className="mt-1 text-xs text-slate-500">
                   Physics Part 1 · Class 10
                 </p>
-                <span className="mt-4 inline-flex rounded-lg bg-emerald-600 px-4 py-2 text-xs font-bold text-white transition group-hover:bg-emerald-700">
+
+                <span className="mt-4 inline-flex rounded-lg bg-emerald-600 px-3 py-2 text-xs font-bold text-white transition group-hover:bg-emerald-700">
                   View Textbook PDF
                 </span>
               </a>
             </div>
           </section>
 
-          {/* Key Concepts */}
-          <section className="mb-10">
-            <div className="mb-5">
-              <p className="text-xs font-extrabold uppercase tracking-widest text-indigo-700">
+          {/* Important Concepts */}
+          <section className="mb-8">
+            <div className="mb-4">
+              <p className="text-[11px] font-extrabold uppercase tracking-widest text-indigo-700">
                 Learn the Concepts
               </p>
-              <h2 className="mt-2 text-2xl font-extrabold text-slate-900">
+
+              <h2 className="mt-2 text-xl font-extrabold text-slate-900 sm:text-2xl">
                 Important Concepts Explained
               </h2>
             </div>
 
-            <div className="space-y-4">
-              <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="font-extrabold text-slate-900">
-                  1. Magnetic Field Around a Current-Carrying Conductor
-                </h3>
-                <p className="mt-2 text-sm leading-7 text-slate-600">
-                  When electric current passes through a conductor, a magnetic
-                  field is formed around it. This was demonstrated by Hans
-                  Christian Oersted. The direction of the magnetic field
-                  changes when the direction of current is reversed.
-                </p>
-              </div>
+            <div className="space-y-3">
+              {concepts.map((concept) => (
+                <div
+                  key={concept.title}
+                  className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5"
+                >
+                  <h3 className="text-sm font-extrabold leading-6 text-slate-900 sm:text-base">
+                    {concept.title}
+                  </h3>
 
-              <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="font-extrabold text-slate-900">
-                  2. Right Hand Thumb Rule
-                </h3>
-                <p className="mt-2 text-sm leading-7 text-slate-600">
-                  Hold the conductor with your right hand. If the thumb points
-                  in the direction of current, the curled fingers show the
-                  direction of the magnetic field.
-                </p>
-              </div>
-
-              <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="font-extrabold text-slate-900">
-                  3. Solenoid and Electromagnet
-                </h3>
-                <p className="mt-2 text-sm leading-7 text-slate-600">
-                  A solenoid is a coil of insulated wire wound in a spiral.
-                  When current passes through it, a magnetic field is formed.
-                  Placing a soft iron core inside the solenoid increases its
-                  magnetic strength and produces an electromagnet.
-                </p>
-              </div>
-
-              <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="font-extrabold text-slate-900">
-                  4. Fleming&apos;s Left Hand Rule
-                </h3>
-                <p className="mt-2 text-sm leading-7 text-slate-600">
-                  Keep the thumb, first finger and second finger of your left
-                  hand perpendicular to one another. The first finger indicates
-                  the magnetic field, the second finger indicates current and
-                  the thumb indicates force.
-                </p>
-              </div>
-
-              <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="font-extrabold text-slate-900">
-                  5. Electric Motor
-                </h3>
-                <p className="mt-2 text-sm leading-7 text-slate-600">
-                  An electric motor converts electrical energy into mechanical
-                  energy. It works on the motor principle. The split ring
-                  commutator reverses the current through the armature after
-                  every half rotation, allowing continuous rotation.
-                </p>
-              </div>
-
-              <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-                <h3 className="font-extrabold text-slate-900">
-                  6. Moving Coil Loudspeaker
-                </h3>
-                <p className="mt-2 text-sm leading-7 text-slate-600">
-                  Audio signals pass through a voice coil placed in a magnetic
-                  field. The coil vibrates and transfers these vibrations to a
-                  diaphragm, which produces sound.
-                </p>
-              </div>
+                  <p className="mt-2 text-sm leading-7 text-slate-600">
+                    {concept.text}
+                  </p>
+                </div>
+              ))}
             </div>
           </section>
 
-          {/* Questions */}
+          {/* Questions and Answers */}
           <section id="questions" className="scroll-mt-6">
-            <div className="mb-7 rounded-2xl bg-gradient-to-r from-indigo-900 to-blue-700 p-5 text-white sm:p-7">
-              <p className="text-xs font-bold uppercase tracking-widest text-blue-200">
+            <div className="mb-6 rounded-2xl bg-gradient-to-r from-indigo-900 to-blue-700 p-5 text-white shadow-sm sm:p-6">
+              <p className="text-[11px] font-extrabold uppercase tracking-widest text-blue-200">
                 Exam Preparation
               </p>
-              <h2 className="mt-2 text-2xl font-black sm:text-3xl">
+
+              <h2 className="mt-2 text-xl font-black sm:text-2xl">
                 Important Questions and Answers
               </h2>
-              <p className="mt-3 text-sm leading-7 text-indigo-100">
+
+              <p className="mt-2 text-sm leading-7 text-indigo-100">
                 Practice these chapter-based questions to understand the
                 concepts and prepare for SSLC Physics examinations.
               </p>
-              <div className="mt-5 flex flex-wrap gap-2 text-xs font-bold">
-                <span className="rounded-full bg-white/15 px-3 py-2">
+
+              <div className="mt-4 flex flex-wrap gap-2 text-xs font-bold">
+                <span className="rounded-full bg-white/15 px-3 py-1.5">
                   1 Mark
                 </span>
-                <span className="rounded-full bg-white/15 px-3 py-2">
+                <span className="rounded-full bg-white/15 px-3 py-1.5">
                   2 Marks
                 </span>
-                <span className="rounded-full bg-white/15 px-3 py-2">
+                <span className="rounded-full bg-white/15 px-3 py-1.5">
                   3 Marks
                 </span>
-                <span className="rounded-full bg-white/15 px-3 py-2">
+                <span className="rounded-full bg-white/15 px-3 py-1.5">
                   5 Marks
                 </span>
               </div>
@@ -631,32 +666,36 @@ export default function ChapterFourPage() {
             />
           </section>
 
-          {/* Revision */}
-          <section className="mb-10 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm sm:p-7">
-            <p className="text-xs font-extrabold uppercase tracking-widest text-indigo-700">
+          {/* Quick Revision */}
+          <section className="mb-8 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm sm:p-6">
+            <p className="text-[11px] font-extrabold uppercase tracking-widest text-indigo-700">
               Last Minute Preparation
             </p>
-            <h2 className="mt-2 text-2xl font-extrabold text-slate-900">
+
+            <h2 className="mt-2 text-xl font-extrabold text-slate-900 sm:text-2xl">
               Quick Revision Notes
             </h2>
+
             <p className="mt-2 text-sm leading-7 text-slate-500">
               Important definitions, rules and concepts to revise before the
               examination.
             </p>
 
-            <div className="mt-5 space-y-3">
+            <div className="mt-5 space-y-2.5">
               {quickFacts.map((fact, index) => (
                 <div
                   key={fact.title}
-                  className="flex gap-3 rounded-xl bg-slate-50 p-4"
+                  className="flex gap-3 rounded-xl bg-slate-50 p-3.5"
                 >
                   <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-xs font-extrabold text-indigo-700">
                     {index + 1}
                   </span>
+
                   <div>
                     <h3 className="text-sm font-extrabold text-slate-900">
                       {fact.title}
                     </h3>
+
                     <p className="mt-1 text-sm leading-6 text-slate-600">
                       {fact.text}
                     </p>
@@ -666,54 +705,31 @@ export default function ChapterFourPage() {
             </div>
           </section>
 
-          {/* Important Applications */}
-          <section className="mb-10 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
-            <h2 className="text-xl font-extrabold text-slate-900">
+          {/* Applications */}
+          <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <p className="text-[11px] font-extrabold uppercase tracking-widest text-indigo-700">
+              Real Life Applications
+            </p>
+
+            <h2 className="mt-2 text-xl font-extrabold text-slate-900 sm:text-2xl">
               Applications in Everyday Life
             </h2>
+
             <p className="mt-2 text-sm leading-7 text-slate-600">
               The magnetic effect of electric current is used in many devices
               and technologies around us.
             </p>
 
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              {[
-                {
-                  name: "Electromagnetic cranes",
-                  description:
-                    "Used to lift and move heavy iron and steel materials.",
-                },
-                {
-                  name: "MRI scanners",
-                  description:
-                    "Use very strong magnetic fields for medical imaging.",
-                },
-                {
-                  name: "Electric motors",
-                  description:
-                    "Used in fans, mixers and many electrical appliances.",
-                },
-                {
-                  name: "Maglev trains",
-                  description:
-                    "Use magnetic forces for levitation and movement.",
-                },
-                {
-                  name: "Loudspeakers",
-                  description:
-                    "Use a voice coil and magnetic field to produce sound.",
-                },
-                {
-                  name: "BLDC fans",
-                  description:
-                    "Use brushless motors and electronic switching to improve efficiency.",
-                },
-              ].map((item) => (
+              {applications.map((item) => (
                 <div
                   key={item.name}
                   className="rounded-xl border border-slate-100 bg-slate-50 p-4"
                 >
-                  <h3 className="font-bold text-slate-900">{item.name}</h3>
+                  <h3 className="text-sm font-extrabold text-slate-900">
+                    {item.name}
+                  </h3>
+
                   <p className="mt-1 text-sm leading-6 text-slate-600">
                     {item.description}
                   </p>
@@ -722,28 +738,31 @@ export default function ChapterFourPage() {
             </div>
           </section>
 
-          {/* Navigation */}
-          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
-            <p className="text-xs font-extrabold uppercase tracking-widest text-indigo-700">
+          {/* Chapter Navigation */}
+          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <p className="text-[11px] font-extrabold uppercase tracking-widest text-indigo-700">
               Continue Learning
             </p>
+
             <h2 className="mt-2 text-xl font-extrabold text-slate-900">
               SSLC Physics Chapters
             </h2>
 
-            <div className="mt-5 grid gap-3 sm:grid-cols-2">
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
               <Link
                 href="/sslc/physics/chapter-3"
                 className="rounded-xl border border-slate-200 p-4 transition hover:border-indigo-300 hover:bg-indigo-50"
               >
-                <span className="text-xs font-bold text-slate-400">
-                  PREVIOUS CHAPTER
+                <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+                  Previous Chapter
                 </span>
-                <p className="mt-1 font-extrabold text-slate-800">
+
+                <p className="mt-1 text-sm font-extrabold text-slate-800">
                   Chapter 3
                 </p>
-                <p className="mt-1 text-sm text-slate-500">
-                  The World of 3 Colours and Vision
+
+                <p className="mt-1 text-xs leading-5 text-slate-500">
+                  The World of Colours and Vision
                 </p>
               </Link>
 
@@ -751,13 +770,15 @@ export default function ChapterFourPage() {
                 href="/sslc/physics"
                 className="rounded-xl border border-indigo-200 bg-indigo-50 p-4 transition hover:bg-indigo-100"
               >
-                <span className="text-xs font-bold text-indigo-600">
-                  ALL CHAPTERS
+                <span className="text-[10px] font-extrabold uppercase tracking-wider text-indigo-600">
+                  All Chapters
                 </span>
-                <p className="mt-1 font-extrabold text-indigo-900">
+
+                <p className="mt-1 text-sm font-extrabold text-indigo-900">
                   SSLC Physics
                 </p>
-                <p className="mt-1 text-sm text-indigo-700">
+
+                <p className="mt-1 text-xs leading-5 text-indigo-700">
                   Explore all Physics study materials
                 </p>
               </Link>
@@ -766,24 +787,31 @@ export default function ChapterFourPage() {
         </article>
 
         {/* Sidebar */}
-        <aside className="space-y-6">
+        <aside className="space-y-5 lg:sticky lg:top-5 lg:self-start">
+          {/* Chapter Details */}
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
+            <h2 className="text-base font-extrabold text-slate-900">
               Chapter Details
             </h2>
+
             <div className="mt-4 space-y-3 text-sm">
               <div className="flex justify-between gap-3 border-b border-slate-100 pb-3">
                 <span className="text-slate-500">Class</span>
-                <span className="font-bold text-slate-800">SSLC / Class 10</span>
+                <span className="text-right font-bold text-slate-800">
+                  SSLC / Class 10
+                </span>
               </div>
+
               <div className="flex justify-between gap-3 border-b border-slate-100 pb-3">
                 <span className="text-slate-500">Subject</span>
                 <span className="font-bold text-slate-800">Physics</span>
               </div>
+
               <div className="flex justify-between gap-3 border-b border-slate-100 pb-3">
                 <span className="text-slate-500">Chapter</span>
                 <span className="font-bold text-slate-800">04</span>
               </div>
+
               <div className="flex justify-between gap-3">
                 <span className="text-slate-500">Medium</span>
                 <span className="font-bold text-slate-800">English</span>
@@ -791,10 +819,12 @@ export default function ChapterFourPage() {
             </div>
           </div>
 
+          {/* Physics Chapters */}
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
+            <h2 className="text-base font-extrabold text-slate-900">
               Physics Chapters
             </h2>
+
             <div className="mt-4 space-y-2">
               {[
                 ["Chapter 1 - Sound Waves", "/sslc/physics/chapter-1"],
@@ -811,39 +841,43 @@ export default function ChapterFourPage() {
                 <Link
                   key={href}
                   href={href}
-                  className={`block rounded-lg px-3 py-3 text-sm font-semibold transition ${
+                  className={`block rounded-lg px-3 py-2.5 text-xs font-semibold transition ${
                     index === 3
                       ? "bg-indigo-100 text-indigo-800"
                       : "bg-slate-50 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700"
                   }`}
                 >
                   {name}
+
                   {index === 3 && (
-                    <span className="ml-2 text-[10px] font-extrabold uppercase">
+                    <span className="ml-2 text-[9px] font-extrabold uppercase">
                       Current
                     </span>
                   )}
                 </Link>
               ))}
             </div>
+
             <Link
               href="/sslc/physics"
-              className="mt-4 block text-center text-sm font-bold text-indigo-700 hover:text-indigo-900"
+              className="mt-4 block text-center text-xs font-bold text-indigo-700 hover:text-indigo-900"
             >
               View All Physics Chapters →
             </Link>
           </div>
 
+          {/* Other Subjects */}
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-extrabold text-slate-900">
+            <h2 className="text-base font-extrabold text-slate-900">
               SSLC Subject Resources
             </h2>
+
             <div className="mt-4 grid grid-cols-2 gap-2">
               {subjects.map(([name, href]) => (
                 <Link
                   key={href}
                   href={href}
-                  className="rounded-lg bg-slate-50 px-3 py-3 text-center text-xs font-bold text-slate-600 transition hover:bg-indigo-50 hover:text-indigo-700"
+                  className="rounded-lg bg-slate-50 px-2 py-2.5 text-center text-[11px] font-bold text-slate-600 transition hover:bg-indigo-50 hover:text-indigo-700"
                 >
                   {name}
                 </Link>
@@ -851,44 +885,52 @@ export default function ChapterFourPage() {
             </div>
           </div>
 
-          <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 to-blue-700 p-5 text-white shadow-lg">
-            <span className="text-xs font-extrabold uppercase tracking-widest text-blue-200">
+          {/* Exam Focus Plus */}
+          <div className="overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 to-blue-700 p-5 text-white shadow-sm">
+            <span className="text-[10px] font-extrabold uppercase tracking-widest text-blue-200">
               Exam Focus Plus
             </span>
-            <h2 className="mt-3 text-xl font-black leading-snug">
+
+            <h2 className="mt-3 text-lg font-black leading-snug">
               Prepare Better. Learn Smarter.
             </h2>
-            <p className="mt-3 text-sm leading-6 text-indigo-100">
+
+            <p className="mt-3 text-xs leading-6 text-indigo-100">
               Access study materials, question papers, answer keys and video
               lessons for Kerala school examinations.
             </p>
+
             <Link
               href="/"
-              className="mt-5 inline-flex rounded-lg bg-white px-4 py-3 text-xs font-extrabold text-indigo-900 transition hover:bg-blue-50"
+              className="mt-4 inline-flex rounded-lg bg-white px-3 py-2.5 text-xs font-extrabold text-indigo-900 transition hover:bg-blue-50"
             >
               Explore Study Materials →
             </Link>
           </div>
 
+          {/* YouTube */}
           <div className="rounded-2xl border border-red-100 bg-white p-5 shadow-sm">
             <div className="flex items-center gap-3">
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-red-50 text-red-600">
                 ▶
               </span>
+
               <div>
-                <h2 className="font-extrabold text-slate-900">
+                <h2 className="text-sm font-extrabold text-slate-900">
                   Video Classes
                 </h2>
-                <p className="text-xs text-slate-500">
+
+                <p className="text-[11px] text-slate-500">
                   Learn through video lessons
                 </p>
               </div>
             </div>
+
             <a
               href="https://www.youtube.com/@examfocusplus-hg7hb"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 block rounded-lg border border-red-200 px-4 py-3 text-center text-sm font-bold text-red-600 transition hover:bg-red-50"
+              className="mt-4 block rounded-lg border border-red-200 px-3 py-2.5 text-center text-xs font-bold text-red-600 transition hover:bg-red-50"
             >
               Visit YouTube Channel →
             </a>
@@ -898,23 +940,30 @@ export default function ChapterFourPage() {
 
       {/* Footer */}
       <footer className="border-t border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-7 text-center sm:px-6 md:flex-row md:items-center md:justify-between md:text-left lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-6 text-center sm:px-6 md:flex-row md:items-center md:justify-between md:text-left lg:px-8">
           <div>
-            <p className="font-extrabold text-slate-900">Exam Focus Plus</p>
+            <p className="text-sm font-extrabold text-slate-900">
+              Exam Focus Plus
+            </p>
+
             <p className="mt-1 text-xs text-slate-500">
               Kerala School Study Materials and Exam Updates
             </p>
           </div>
+
           <div className="flex flex-wrap justify-center gap-4 text-xs font-semibold text-slate-500">
             <Link href="/" className="hover:text-indigo-700">
               Home
             </Link>
+
             <Link href="/sslc" className="hover:text-indigo-700">
               SSLC
             </Link>
+
             <Link href="/sslc/physics" className="hover:text-indigo-700">
               Physics
             </Link>
+
             <a
               href="https://www.youtube.com/@examfocusplus-hg7hb"
               target="_blank"
