@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -629,16 +630,16 @@ export default function BiologyChapter3Page() {
           {/* Main Content */}
           <div className="min-w-0 space-y-6 lg:col-span-8">
             {/* Hero */}
-            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-700 via-blue-700 to-sky-600 px-6 py-8 text-white shadow-xl sm:px-8 sm:py-10">
+            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-700 via-indigo-700 to-indigo-600 px-6 py-8 text-white shadow-xl sm:px-8 sm:py-10">
               <div className="absolute -right-12 -top-16 h-48 w-48 rounded-full bg-white/10 blur-2xl" />
-              <div className="absolute -bottom-20 left-1/3 h-48 w-48 rounded-full bg-cyan-300/10 blur-2xl" />
+              <div className="absolute -bottom-20 left-1/3 h-48 w-48 rounded-full bg-indigo-300/10 blur-2xl" />
 
               <div className="relative">
-                <div className="mb-4 inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-blue-100">
+                <div className="mb-4 inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-indigo-100">
                   Kerala State Syllabus · Class 10 Biology
                 </div>
 
-                <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-blue-100">
+                <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-indigo-100">
                   SSLC Biology · Chapter 03
                 </p>
 
@@ -646,7 +647,7 @@ export default function BiologyChapter3Page() {
                   Behind Sensations
                 </h1>
 
-                <p className="mt-4 max-w-2xl text-sm leading-7 text-blue-50 sm:text-base">
+                <p className="mt-4 max-w-2xl text-sm leading-7 text-indigo-50 sm:text-base">
                   Study the fascinating processes behind our senses, sensory
                   receptors, vision, hearing, smell, taste and the way our
                   nervous system responds to the world around us.
@@ -736,14 +737,14 @@ export default function BiologyChapter3Page() {
                       href="/pdf/sslc-biology-chapter-3-em.pdf"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="rounded-lg bg-blue-600 px-4 py-2.5 text-center text-sm font-bold text-white transition hover:bg-blue-700"
+                      className="rounded-lg bg-indigo-600 px-4 py-2.5 text-center text-sm font-bold text-white transition hover:bg-indigo-700"
                     >
                       View PDF
                     </a>
                     <a
                       href="/pdf/sslc-biology-chapter-3-em.pdf"
                       download
-                      className="rounded-lg border border-blue-200 bg-white px-4 py-2.5 text-center text-sm font-bold text-blue-700 transition hover:bg-blue-50 dark:border-slate-600 dark:bg-slate-900 dark:text-blue-300 dark:hover:bg-slate-800"
+                      className="rounded-lg border border-indigo-200 bg-white px-4 py-2.5 text-center text-sm font-bold text-indigo-700 transition hover:bg-indigo-50 dark:border-slate-600 dark:bg-slate-900 dark:text-indigo-300 dark:hover:bg-slate-800"
                     >
                       Download
                     </a>
@@ -798,7 +799,7 @@ export default function BiologyChapter3Page() {
                   key={group.mark}
                   className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900"
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-indigo-50 to-blue-50 px-5 py-4 dark:border-slate-800 dark:from-indigo-950/50 dark:to-slate-900 sm:px-6">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-indigo-50 to-indigo-100 px-5 py-4 dark:border-slate-800 dark:from-indigo-950/50 dark:to-slate-900 sm:px-6">
                     <div className="flex items-center gap-3">
                       <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-sm font-extrabold text-white shadow-sm">
                         {groupIndex + 1}
@@ -824,7 +825,7 @@ export default function BiologyChapter3Page() {
                         className="group px-5 py-4 sm:px-6"
                       >
                         <summary className="flex cursor-pointer list-none items-start gap-3">
-                          <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-xs font-extrabold text-blue-700 transition group-open:bg-indigo-600 group-open:text-white dark:bg-blue-950/60 dark:text-blue-300">
+                          <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-xs font-extrabold text-indigo-700 transition group-open:bg-indigo-600 group-open:text-white dark:bg-indigo-950/60 dark:text-indigo-300">
                             {index + 1}
                           </span>
                           <span className="flex-1 pt-1 text-sm font-semibold leading-6 text-slate-800 dark:text-slate-100">
@@ -884,9 +885,9 @@ export default function BiologyChapter3Page() {
                 {topics.map((topic, index) => (
                   <span
                     key={topic}
-                    className="rounded-lg border border-blue-100 bg-blue-50 px-3 py-2 text-xs font-semibold text-blue-800 dark:border-blue-900/50 dark:bg-blue-950/40 dark:text-blue-300"
+                    className="rounded-lg border border-indigo-100 bg-indigo-50 px-3 py-2 text-xs font-semibold text-indigo-800 dark:border-indigo-900/50 dark:bg-indigo-950/40 dark:text-indigo-300"
                   >
-                    <span className="mr-1.5 text-blue-500">
+                    <span className="mr-1.5 text-indigo-500">
                       {String(index + 1).padStart(2, "0")}.
                     </span>
                     {topic}
@@ -959,14 +960,14 @@ export default function BiologyChapter3Page() {
           <aside className="min-w-0 space-y-5 lg:col-span-4">
             {/* Chapter List */}
             <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-              <div className="bg-gradient-to-r from-indigo-700 to-blue-600 px-5 py-4 text-white">
-                <p className="text-[11px] font-bold uppercase tracking-widest text-blue-100">
+              <div className="bg-gradient-to-r from-indigo-700 to-indigo-600 px-5 py-4 text-white">
+                <p className="text-[11px] font-bold uppercase tracking-widest text-indigo-100">
                   SSLC Biology
                 </p>
                 <h2 className="mt-1 text-lg font-extrabold">
                   All Chapters
                 </h2>
-                <p className="mt-1 text-xs text-blue-100">
+                <p className="mt-1 text-xs text-indigo-100">
                   Chapter-wise study materials
                 </p>
               </div>
@@ -982,14 +983,14 @@ export default function BiologyChapter3Page() {
                       className={`flex items-center gap-3 rounded-xl border p-3 transition ${
                         active
                           ? "border-indigo-200 bg-indigo-50 dark:border-indigo-800 dark:bg-indigo-950/50"
-                          : "border-transparent bg-slate-50 hover:border-blue-200 hover:bg-blue-50 dark:bg-slate-800/60 dark:hover:border-blue-900 dark:hover:bg-blue-950/30"
+                          : "border-transparent bg-slate-50 hover:border-indigo-200 hover:bg-indigo-50 dark:bg-slate-800/60 dark:hover:border-indigo-900 dark:hover:bg-indigo-950/30"
                       }`}
                     >
                       <span
                         className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-xs font-extrabold ${
                           active
                             ? "bg-indigo-600 text-white"
-                            : "bg-blue-100 text-blue-700 dark:bg-blue-950 dark:text-blue-300"
+                            : "bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
                         }`}
                       >
                         {chapter.number}
@@ -1061,7 +1062,7 @@ export default function BiologyChapter3Page() {
                     className={`rounded-lg border px-3 py-3 text-center text-xs font-bold transition ${
                       subject.title === "Biology"
                         ? "border-indigo-200 bg-indigo-50 text-indigo-700 dark:border-indigo-800 dark:bg-indigo-950/50 dark:text-indigo-300"
-                        : "border-slate-200 bg-slate-50 text-slate-700 hover:border-blue-300 hover:bg-blue-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-blue-950/30"
+                        : "border-slate-200 bg-slate-50 text-slate-700 hover:border-indigo-300 hover:bg-indigo-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-indigo-950/30"
                     }`}
                   >
                     {subject.title}
@@ -1102,11 +1103,11 @@ export default function BiologyChapter3Page() {
             </section>
 
             {/* Study Reminder */}
-            <section className="rounded-2xl border border-blue-100 bg-blue-50 p-5 dark:border-blue-900/50 dark:bg-blue-950/30">
-              <h2 className="font-extrabold text-blue-900 dark:text-blue-300">
+            <section className="rounded-2xl border border-indigo-100 bg-indigo-50 p-5 dark:border-indigo-900/50 dark:bg-indigo-950/30">
+              <h2 className="font-extrabold text-indigo-900 dark:text-indigo-300">
                 Prepare Smart
               </h2>
-              <p className="mt-2 text-sm leading-6 text-blue-800/80 dark:text-blue-200/80">
+              <p className="mt-2 text-sm leading-6 text-indigo-800/80 dark:text-indigo-200/80">
                 Read the textbook, understand the diagrams and practise
                 writing answers in your own words. Regular revision helps
                 improve exam performance.
