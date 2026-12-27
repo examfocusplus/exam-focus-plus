@@ -629,16 +629,16 @@ export default function BiologyChapter3MMPage() {
           {/* Main Content */}
           <div className="min-w-0 space-y-6 lg:col-span-8">
             {/* Hero */}
-            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-700 via-indigo-700 to-indigo-600 px-6 py-8 text-white shadow-xl sm:px-8 sm:py-10">
-              <div className="absolute -right-12 -top-16 h-48 w-48 rounded-full bg-white/10 blur-2xl" />
-              <div className="absolute -bottom-20 left-1/3 h-48 w-48 rounded-full bg-cyan-300/10 blur-2xl" />
+            <section className="relative mb-6 overflow-hidden rounded-2xl bg-gradient-to-r from-indigo-950 to-blue-800 px-6 py-7 text-white shadow-lg sm:px-8">
+              <div className="absolute -right-12 -top-16 h-48 w-48 rounded-full bg-white/5" />
+              <div className="absolute -bottom-20 right-24 h-44 w-44 rounded-full bg-blue-400/10" />
 
               <div className="relative">
                 <div className="mb-4 inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-indigo-100">
                   കേരള സംസ്ഥാന സിലബസ് · പത്താം ക്ലാസ് ജീവശാസ്ത്രം
                 </div>
 
-                <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-indigo-100">
+                <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-indigo-200">
                   SSLC Biology · Chapter 03
                 </p>
 
@@ -646,20 +646,20 @@ export default function BiologyChapter3MMPage() {
                   സംവേദനങ്ങൾക്ക് പിന്നിൽ
                 </h1>
 
-                <p className="mt-4 max-w-2xl text-sm leading-7 text-indigo-50 sm:text-base">
+                <p className="mt-4 max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
                   നമ്മുടെ സംവേദനങ്ങൾ, സംവേദന ഗ്രാഹികൾ, കാഴ്ച, കേൾവി, ഗന്ധം,
                   രുചി എന്നിവയ്ക്ക് പിന്നിലെ പ്രവർത്തനങ്ങളും നാഡീവ്യവസ്ഥയുടെ
                   പ്രതികരണങ്ങളും പഠിക്കാം.
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-2">
-                  <span className="rounded-full border border-white/20 bg-white/15 px-3 py-1.5 text-xs font-semibold">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
                     അധ്യായം 3
                   </span>
-                  <span className="rounded-full border border-white/20 bg-white/15 px-3 py-1.5 text-xs font-semibold">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
                     മലയാളം മീഡിയം
                   </span>
-                  <span className="rounded-full border border-white/20 bg-white/15 px-3 py-1.5 text-xs font-semibold">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
                     {totalQuestions} പ്രധാന ചോദ്യങ്ങൾ
                   </span>
                 </div>
@@ -794,74 +794,63 @@ export default function BiologyChapter3MMPage() {
               </div>
 
               {questionGroups.map((group, groupIndex) => (
-                <div
-                  key={group.mark}
-                  className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-indigo-950 to-indigo-800 px-5 py-4 dark:border-slate-800 dark:from-indigo-950/50 dark:to-slate-900 sm:px-6">
-                    <div className="flex items-center gap-3">
-                      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-sm font-extrabold text-white shadow-sm">
-                        {groupIndex + 1}
-                      </span>
-                      <div>
-                        <h3 className="font-extrabold text-slate-900 dark:text-white">
-                          {group.mark}
-                        </h3>
-                        <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
-                          {group.description}
-                        </p>
-                      </div>
-                    </div>
-                    <span className="rounded-full bg-white px-3 py-1.5 text-xs font-bold text-indigo-700 shadow-sm dark:bg-slate-800 dark:text-indigo-300">
-                      {group.questions.length} ചോദ്യങ്ങൾ
-                    </span>
-                  </div>
+  <section
+    key={group.mark}
+    className="mb-7 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900"
+  >
+    <div className="flex items-center justify-between gap-3 border-b border-slate-100 bg-slate-50 px-5 py-4 dark:border-slate-800 dark:bg-slate-800/60">
+      <h3 className="text-base font-bold text-slate-900 dark:text-white">
+        {groupIndex === 0
+          ? "വളരെ ചെറിയ ഉത്തരമുള്ള ചോദ്യങ്ങൾ"
+          : groupIndex === 1
+          ? "ചെറിയ ഉത്തരമുള്ള ചോദ്യങ്ങൾ"
+          : groupIndex === 2
+          ? "ചെറിയ ഉപന്യാസ ചോദ്യങ്ങൾ"
+          : groupIndex === 3
+          ? "ഉപന്യാസ ചോദ്യങ്ങൾ"
+          : "ദീർഘ ഉത്തരമുള്ള ചോദ്യങ്ങൾ"}
+      </h3>
 
-                  <div className="divide-y divide-slate-100 dark:divide-slate-800">
-                    {group.questions.map((item, index) => (
-                      <details
-                        key={item.question}
-                        className="group px-5 py-4 sm:px-6"
-                      >
-                        <summary className="flex cursor-pointer list-none items-start gap-3">
-                          <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-xs font-extrabold text-indigo-700 transition group-open:bg-indigo-600 group-open:text-white dark:bg-indigo-950/60 dark:text-indigo-300">
-                            {index + 1}
-                          </span>
-                          <span className="flex-1 pt-1 text-sm font-semibold leading-6 text-slate-800 dark:text-slate-100">
-                            {item.question}
-                          </span>
-                          <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-500 transition group-open:rotate-180 group-open:bg-indigo-100 group-open:text-indigo-700 dark:bg-slate-800 dark:text-slate-300 dark:group-open:bg-indigo-950 dark:group-open:text-indigo-300">
-                            <svg
-                              viewBox="0 0 20 20"
-                              fill="none"
-                              className="h-4 w-4"
-                              aria-hidden="true"
-                            >
-                              <path
-                                d="m5 7.5 5 5 5-5"
-                                stroke="currentColor"
-                                strokeWidth="1.8"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                              />
-                            </svg>
-                          </span>
-                        </summary>
+      <span className="shrink-0 rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300">
+        {groupIndex + 1} മാർക്ക്
+      </span>
+    </div>
 
-                        <div className="ml-10 mt-4 rounded-xl border border-emerald-100 bg-emerald-50/70 p-4 dark:border-emerald-900/50 dark:bg-emerald-950/20">
-                          <p className="mb-2 text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-                            ഉത്തരം
-                          </p>
-                          <p className="whitespace-pre-line text-sm leading-7 text-slate-700 dark:text-slate-300">
-                            {item.answer}
-                          </p>
-                        </div>
-                      </details>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </section>
+    <div className="divide-y divide-slate-100 dark:divide-slate-800">
+      {group.questions.map((item, index) => (
+        <details key={item.question} className="group px-5 py-4">
+          <summary className="flex cursor-pointer list-none items-start gap-3 text-sm font-semibold leading-6 text-slate-800 marker:hidden dark:text-slate-100">
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-xs font-bold text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+              {index + 1}
+            </span>
+
+            <span className="flex-1">{item.question}</span>
+
+            <span className="text-indigo-600 transition-transform group-open:rotate-180 dark:text-indigo-400">
+              <svg
+                className="h-5 w-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </span>
+          </summary>
+
+          <div className="ml-9 mt-3 rounded-xl border border-indigo-100 bg-indigo-50/60 p-4 text-sm leading-7 text-slate-700 dark:border-indigo-900/50 dark:bg-indigo-950/30 dark:text-slate-300">
+            <p className="mb-1 font-bold text-indigo-800 dark:text-indigo-300">
+              ഉത്തരം
+            </p>
+            <p className="whitespace-pre-line">{item.answer}</p>
+          </div>
+        </details>
+      ))}
+    </div>
+  </section>
+))}
+</section>
 
             {/* Chapter Topics */}
             <section
