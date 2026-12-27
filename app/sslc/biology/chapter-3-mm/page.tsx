@@ -798,7 +798,7 @@ export default function BiologyChapter3MMPage() {
                   key={group.mark}
                   className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900"
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-indigo-50 to-indigo-100 px-5 py-4 dark:border-slate-800 dark:from-indigo-950/50 dark:to-slate-900 sm:px-6">
+                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-indigo-950 to-indigo-800 px-5 py-4 dark:border-slate-800 dark:from-indigo-950/50 dark:to-slate-900 sm:px-6">
                     <div className="flex items-center gap-3">
                       <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-sm font-extrabold text-white shadow-sm">
                         {groupIndex + 1}
