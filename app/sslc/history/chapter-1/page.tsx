@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -14,455 +13,834 @@ export const metadata: Metadata = {
 
 const questions = [
   {
-    mark: "1 Mark Questions",
+    section: "1 Mark Questions",
     items: [
-      ["Who was Roger Bacon?", "Roger Bacon was a scientific philosopher who lived in England in the 13th century."],
-      ["What does the word Renaissance mean?", "Renaissance means rebirth. It denotes the revival of ancient Greco-Roman culture."],
-      ["Which two civilisations are known as classical civilisations?", "Greek and Roman civilisations."],
-      ["When did the Greek civilisation exist?", "The Greek civilisation existed from the 12th to the 4th century BCE."],
-      ["When did the Roman civilisation exist?", "The Roman civilisation existed from the 7th century BCE to the 5th century CE."],
-      ["Where did the Renaissance first become prominent?", "The Renaissance first became prominent in Italy."],
-      ["What is Humanism?", "Humanism is a perspective that emphasises human experience, worldly life, human capabilities and rational inquiry."],
-      ["Who wrote The Divine Comedy?", "Dante wrote The Divine Comedy."],
-      ["Who wrote The Prince?", "Niccolò Machiavelli wrote The Prince."],
-      ["Who invented the first printing press in Europe?", "Johannes Gutenberg established the first printing press in Europe."],
-      ["Who challenged the geocentric theory?", "Nicolaus Copernicus challenged the geocentric theory."],
-      ["Who presented the Ninety-Five Theses?", "Martin Luther presented the Ninety-Five Theses in 1517."],
-      ["Who established the Society of Jesus?", "Ignatius Loyola established the Society of Jesus."],
-      ["What was the Black Death?", "The Black Death was an epidemic that ravaged Europe between 1347 and 1351."],
-      ["Who was the famous Renaissance sculptor of David and Gattamelata?", "Donatello was the famous Renaissance sculptor."],
+      {
+        q: "Who was Roger Bacon?",
+        a: "Roger Bacon was a medieval English philosopher and scholar who emphasised observation, experimentation and rational thinking in the pursuit of knowledge.",
+      },
+      {
+        q: "What is Renaissance?",
+        a: "Renaissance means rebirth. It was a cultural, intellectual and artistic movement that began in Italy in the fourteenth century and later spread to other parts of Europe.",
+      },
+      {
+        q: "Which civilisations inspired the Renaissance?",
+        a: "The ancient Greek and Roman civilisations inspired the Renaissance.",
+      },
+      {
+        q: "Which country was the centre of the Renaissance?",
+        a: "Italy was the centre of the Renaissance.",
+      },
+      {
+        q: "Name two important Renaissance cities in Italy.",
+        a: "Florence and Venice were two important Renaissance cities in Italy.",
+      },
+      {
+        q: "Which family was famous for its patronage of Renaissance artists in Florence?",
+        a: "The Medici family was famous for supporting artists, scholars and architects in Florence.",
+      },
+      {
+        q: "What is Humanism?",
+        a: "Humanism is an intellectual approach that gives importance to human beings, their abilities, experiences, reason and achievements.",
+      },
+      {
+        q: "Who painted the Mona Lisa?",
+        a: "Leonardo da Vinci painted the Mona Lisa.",
+      },
+      {
+        q: "Who sculpted the bronze statue of David?",
+        a: "Donatello sculpted the bronze statue of David.",
+      },
+      {
+        q: "Who wrote The Prince?",
+        a: "Niccolò Machiavelli wrote The Prince.",
+      },
+      {
+        q: "Who invented the movable-type printing press in Europe?",
+        a: "Johannes Gutenberg developed the movable-type printing press in Europe.",
+      },
+      {
+        q: "Who proposed the heliocentric theory?",
+        a: "Nicolaus Copernicus proposed the heliocentric theory, which stated that the Earth and other planets revolve around the Sun.",
+      },
+      {
+        q: "Who initiated the Protestant Reformation in Germany?",
+        a: "Martin Luther initiated the Protestant Reformation in Germany.",
+      },
+      {
+        q: "In which year did Martin Luther publish his Ninety-Five Theses?",
+        a: "Martin Luther published his Ninety-Five Theses in 1517.",
+      },
+      {
+        q: "Who founded the Society of Jesus?",
+        a: "Ignatius Loyola founded the Society of Jesus, also known as the Jesuits.",
+      },
     ],
   },
   {
-    mark: "2 Mark Questions",
+    section: "2 Mark Questions",
     items: [
-      ["What were the major features of the Renaissance?", "Humanism, growth of urban life, progress of trade, rise of nation states, individual liberty, rationalism, secular values, monetary economy, importance of regional languages and changes in art and science."],
-      ["Why did the Renaissance begin in Italy?", "Italian cities were independent, wealthy and dynamic. Trade, banking and insurance flourished there. The influence of ancient Roman culture and cultural exchanges through the Crusades also encouraged the Renaissance."],
-      ["What is bookkeeping?", "Bookkeeping is the detailed recording of the income and expenditure of an establishment on a daily basis. It is the first step in accounting."],
-      ["What were the Crusades?", "The Crusades were wars fought between believers of Islam and Christianity over Jerusalem, which was considered holy by both. They took place from the 11th to the 13th century."],
-      ["How did the Crusades help the growth of Italian cities?", "The Crusades facilitated cultural exchange between the East and West. Trade links with the Islamic and Byzantine empires brought enormous wealth to Italian cities."],
-      ["How did the Black Death affect European society?", "The plague caused a severe shortage of labour and weakened the agricultural feudal system. It encouraged the emergence of a commercial middle class and increased interest in medical sciences."],
-      ["What is the difference between scholasticism and humanism?", "Scholasticism prioritised Christian theology, the divine and the afterlife. Humanism emphasised human experience, worldly life, human abilities and rational inquiry."],
-      ["What were the features of Renaissance paintings?", "Renaissance paintings included landscapes, realistic human figures, portraits, the use of oil paint and colours to show light and spatial depth."],
-      ["What were the contributions of Donatello?", "Donatello gave sculpture greater power and individuality. His famous works include David and Gattamelata."],
-      ["What was the importance of the printing press?", "The printing press helped disseminate knowledge, improve literacy and popularise literature among people."],
-      ["What were the contributions of Dante and Petrarch?", "Dante wrote The Divine Comedy in a regional language. Petrarch was a leading humanist whose sonnets addressed to Laura reflected a distinctive literary style."],
-      ["What was the Counter-Reformation?", "The Counter-Reformation was the movement initiated by the Catholic Church to reform itself and correct undesirable practices following the Protestant Reformation."],
+      {
+        q: "What is meant by Renaissance?",
+        a: "The word Renaissance means rebirth. It refers to the revival of interest in ancient Greek and Roman knowledge, literature, art and culture. It encouraged new ideas and a scientific outlook.",
+      },
+      {
+        q: "Why did the Renaissance begin in Italy?",
+        a: "Italy had wealthy independent cities, flourishing trade and banking. Wealthy merchants and ruling families supported artists and scholars. Its connection with ancient Roman heritage also encouraged the Renaissance.",
+      },
+      {
+        q: "How did the Crusades contribute to the Renaissance?",
+        a: "The Crusades increased contact between Europe and the Eastern world. Europeans came into contact with the knowledge, science, literature and culture of Islamic and Byzantine societies. This exchange encouraged intellectual development.",
+      },
+      {
+        q: "What was the impact of the Black Death on European society?",
+        a: "The Black Death caused a severe population decline and labour shortage. It weakened the feudal system and encouraged changes in social and economic relationships. It also increased interest in human life and medical knowledge.",
+      },
+      {
+        q: "What is the difference between Humanism and Scholasticism?",
+        a: "Humanism focused on human life, reason, individual abilities and worldly experiences. Scholasticism mainly used religious teachings and philosophical reasoning to explain Christian beliefs.",
+      },
+      {
+        q: "How did wealthy families contribute to the Renaissance?",
+        a: "Wealthy families supported artists, writers, architects and scholars through financial assistance. Their patronage helped establish libraries, build monuments and preserve classical works.",
+      },
+      {
+        q: "Mention two contributions of Leonardo da Vinci.",
+        a: "Leonardo da Vinci was a painter, scientist and inventor. His famous paintings include Mona Lisa and The Last Supper. He also made studies of anatomy, machines and nature.",
+      },
+      {
+        q: "What was the importance of the printing press?",
+        a: "The printing press made books available in larger numbers and at lower cost. It helped spread Renaissance ideas, scientific knowledge and Reformation literature across Europe.",
+      },
+      {
+        q: "What was the heliocentric theory?",
+        a: "The heliocentric theory states that the Sun is at the centre of the planetary system and that the Earth and other planets revolve around it. Nicolaus Copernicus proposed this theory.",
+      },
+      {
+        q: "What were indulgences?",
+        a: "Indulgences were certificates issued by the Catholic Church that were believed to reduce the punishment for sins. The sale of indulgences became one of the major issues criticised by Martin Luther.",
+      },
+      {
+        q: "What was the Society of Jesus?",
+        a: "The Society of Jesus was a Catholic religious order founded by Ignatius Loyola. Its members, known as Jesuits, worked to strengthen Catholicism through education, missionary activities and religious instruction.",
+      },
+      {
+        q: "What was the significance of the fall of Constantinople in 1453?",
+        a: "After Constantinople was conquered by the Ottoman Turks in 1453, many Greek scholars migrated to Italy. They brought valuable manuscripts and knowledge of ancient Greek literature, helping the revival of classical learning.",
+      },
     ],
   },
   {
-    mark: "3 Mark Questions",
+    section: "3 Mark Questions",
     items: [
-      ["Explain the circumstances that led to the emergence of the Renaissance in Italy.", "Italian cities were wealthy, independent and commercially active. Trade with the Islamic and Byzantine empires brought wealth. The Crusades encouraged cultural exchange. The Black Death weakened feudalism and encouraged the growth of a commercial middle class. The revival of interest in ancient Roman culture also contributed to the Renaissance."],
-      ["How did the conquest of Constantinople influence Italy?", "The Ottoman Turks conquered Constantinople in 1453. Many scholars who possessed ancient Greco-Roman manuscripts migrated to Italian cities. They brought these manuscripts with them. This encouraged research and the spread of knowledge beyond medieval universities into libraries."],
-      ["Explain the impact of Humanism on world history.", "Humanism placed human beings and their experiences at the centre of thought. It encouraged rational inquiry, individual liberty and criticism of religious authority. It influenced art, literature, politics, history, science and religion, contributing to the transition towards the modern age."],
-      ["Explain the major features of Renaissance sculpture.", "Renaissance sculpture depicted realistic human forms and gave importance to individuality. Donatello created David and Gattamelata. Michelangelo created Pietà and David, portraying powerful and graceful human figures."],
-      ["Explain the contributions of Renaissance writers.", "Dante wrote The Divine Comedy, Petrarch wrote sonnets, Boccaccio wrote The Decameron and Machiavelli wrote The Prince. Writers increasingly used regional languages and prose, and their works reflected individual liberty and secular values."],
-      ["How did Renaissance influence historiography?", "History began to focus on human-centred explanations rather than supernatural causes. Historians gave importance to archaeological evidence, inscriptions, coins and manuscripts. Critical thinking and scientific enquiry became significant."],
-      ["Explain the contributions of Copernicus, Galileo and Kepler.", "Copernicus argued that Earth and other planets revolve around the Sun. Galileo supported this view through telescope observations, including the satellites of Jupiter. Kepler explained that planetary speed varies according to distance from the Sun."],
-      ["What were the major developments in Renaissance medicine?", "Paracelsus researched the causes of diseases and tried to develop remedies. Andreas Vesalius pioneered the study of human anatomy through the dissection of human bodies."],
-      ["Explain the causes and spread of the Reformation.", "Criticism of certain Catholic Church practices, including the sale of indulgences, encouraged the Reformation. Martin Luther presented the Ninety-Five Theses in 1517. The movement spread to Switzerland under Zwingli and Calvin and to England under Henry VIII."],
-      ["What were the measures taken during the Counter-Reformation?", "The Council of Trent was convened to correct wrong tendencies in the Church. The sale of indulgences was banned, the Index of prohibited books was published and the Inquisition was reinstituted. The Society of Jesus also worked to strengthen Catholic authority."],
+      {
+        q: "Explain the major features of the Renaissance.",
+        a: "• Revival of interest in ancient Greek and Roman literature and culture.\n• Growth of Humanism and importance given to human abilities.\n• Development of art, architecture, literature and scientific thinking.\n• Increased use of observation, experimentation and rational inquiry.\n• Spread of knowledge through printing and education.",
+      },
+      {
+        q: "Explain the economic conditions that helped the Renaissance develop in Italy.",
+        a: "Italy had several wealthy and independent cities such as Florence, Venice, Milan and Genoa. Trade with Europe and the East brought great wealth. Banking, insurance and bookkeeping developed. Wealthy merchants and families used their resources to support artists and scholars.",
+      },
+      {
+        q: "How did the Black Death contribute to changes in medieval Europe?",
+        a: "The Black Death of 1347–1351 killed a large part of the European population. The shortage of workers weakened the traditional feudal relationships. Workers gained greater bargaining power, and economic and social structures began to change. The disaster also encouraged greater attention to medicine and human life.",
+      },
+      {
+        q: "Describe the contributions of Renaissance artists.",
+        a: "Giotto and Masaccio helped develop realistic painting. Leonardo da Vinci created masterpieces such as Mona Lisa and The Last Supper. Michelangelo was famous for sculpture and painting, including the statue of David and the Sistine Chapel ceiling. Raphael was known for his paintings, while Titian became famous for his use of colour.",
+      },
+      {
+        q: "Explain the contributions of Renaissance writers.",
+        a: "Dante helped develop Italian literature through works such as The Divine Comedy. Petrarch encouraged the study of classical literature and is regarded as an important Humanist. Boccaccio wrote The Decameron. Machiavelli wrote The Prince, discussing political power and governance. Renaissance writers increasingly used regional languages.",
+      },
+      {
+        q: "What changes took place in historiography during the Renaissance?",
+        a: "Renaissance historians began to study the past using evidence and critical examination. They gave importance to human actions and secular events rather than explaining everything through religion. Flavio Biondo contributed to the study of ancient and medieval history. Historians also developed a clearer division of history into ancient, medieval and modern periods.",
+      },
+      {
+        q: "Explain the scientific developments of the Renaissance.",
+        a: "Copernicus proposed the heliocentric theory. Galileo used the telescope for astronomical observations and supported the new understanding of the universe. Kepler explained planetary motion. Vesalius advanced the study of human anatomy, while Paracelsus contributed to medicine. These developments encouraged observation and experimentation.",
+      },
+      {
+        q: "What were the main causes of the Reformation?",
+        a: "The Catholic Church faced criticism for corruption and the sale of indulgences. Humanist scholars encouraged people to examine religious texts critically. Martin Luther opposed the sale of indulgences and challenged certain Church practices. These criticisms led to religious reforms and the growth of Protestant movements.",
+      },
+      {
+        q: "Explain the role of Martin Luther in the Reformation.",
+        a: "Martin Luther criticised the sale of indulgences and other practices of the Catholic Church. In 1517, he published his Ninety-Five Theses. His ideas spread widely with the help of the printing press. His movement challenged the authority of the Catholic Church and contributed to the growth of Protestantism.",
+      },
+      {
+        q: "What were the major measures of the Counter-Reformation?",
+        a: "The Catholic Church introduced reforms through the Council of Trent. It took steps to improve discipline among clergy and address certain abuses. Religious education and missionary activities were strengthened. The Society of Jesus played an important role in defending and spreading Catholicism.",
+      },
     ],
   },
   {
-    mark: "4 / 5 Mark Questions",
+    section: "4 & 5 Mark Questions",
     items: [
-      ["Describe the major features of Renaissance painting.", "Renaissance paintings reflected humanistic ideals. Artists depicted human bodies realistically with accuracy and attention to detail. They used knowledge of anatomy, portrayed emotions and highlighted worldly values. Landscapes, portraits, oil paints, light and spatial depth became important features. Giotto and Masaccio influenced Renaissance painting. Leonardo da Vinci created The Last Supper and Mona Lisa. Michelangelo painted the ceiling of the Sistine Chapel and The Last Judgment. Titian and Raphael were also notable painters."],
-      ["Explain the contributions of Renaissance art and architecture.", "Painting became realistic and human-centred. Leonardo da Vinci, Michelangelo, Titian and Raphael made important contributions. Donatello and Michelangelo transformed sculpture through works such as David, Gattamelata and Pietà. Filippo Brunelleschi introduced a new architectural style influenced by classical architecture. Domes replaced the lofty towers characteristic of Gothic architecture. St. Peter's Basilica also reflected Renaissance architectural ideas."],
-      ["Prepare a note on Humanism and Renaissance literature.", "Renaissance literature gave importance to individual liberty and secular values. Writers moved away from medieval scholasticism and increasingly used regional languages and prose. Dante wrote The Divine Comedy, Petrarch composed sonnets, and Boccaccio wrote The Decameron. Machiavelli's The Prince presented new political ideas. Cassandra Fedele advocated higher education for women. Other important writers included Erasmus, Geoffrey Chaucer, Thomas More, Miguel de Cervantes and François Rabelais. Gutenberg's printing press helped spread literature and knowledge."],
-      ["Explain the role of Renaissance in the development of modern science.", "The Renaissance encouraged rational thinking and scientific enquiry. Copernicus challenged the geocentric model and proposed that Earth and other planets revolve around the Sun. Galileo supported this view through telescope observations. Kepler explained planetary motion. These developments helped lay the foundation for Newton's theory of gravitation. Paracelsus and Vesalius contributed to medicine and anatomy."],
-      ["Compare Reformation and Counter-Reformation.", "The Reformation was a movement against certain practices and beliefs of the Catholic Church. Martin Luther initiated it in Germany in 1517. Zwingli and Calvin led it in Switzerland, while Henry VIII led it in England. The Counter-Reformation was the Catholic Church's response to the Reformation. The Council of Trent introduced reforms, banned the sale of indulgences and published the Index. The Society of Jesus, founded by Ignatius Loyola, worked to strengthen Catholic authority."],
-      ["Explain the changes that took place in historiography during the Renaissance.", "During the Middle Ages, historical events were often explained as the result of divine powers. Renaissance historians adopted human-centred explanations. Human life became the focus of historical narratives. Archaeological evidence such as inscriptions, coins and ancient manuscripts gained importance. Historians began collecting and preserving manuscripts. Critical thinking and scientific enquiry replaced stories and myths. Flavio Biondo and Leonardo Bruni contributed to the classification of world history into Ancient, Medieval and Modern periods."],
+      {
+        q: "Analyse the factors that led to the emergence of the Renaissance in Italy.",
+        a: "Several factors helped the Renaissance emerge in Italy:\n\n1. Wealthy cities: Florence, Venice, Milan and Genoa developed through trade and commerce.\n2. Economic growth: Banking, insurance and bookkeeping contributed to the growth of wealthy merchant groups.\n3. Patronage: Families such as the Medici, Sforza and other wealthy patrons supported artists and scholars.\n4. Classical heritage: Italy's connection with the ancient Roman civilisation encouraged interest in classical culture.\n5. Cultural exchange: The Crusades and trade brought Europeans into contact with Islamic and Byzantine knowledge.\n6. Migration of scholars: After the fall of Constantinople in 1453, Greek scholars and manuscripts reached Italy.",
+      },
+      {
+        q: "Explain the contributions of Renaissance art, architecture and literature.",
+        a: "Renaissance art developed towards realistic representation of human beings and nature. Giotto, Masaccio, Leonardo da Vinci, Michelangelo and Raphael made important contributions to painting. Donatello and Michelangelo were famous sculptors. Brunelleschi contributed to Renaissance architecture by reviving classical architectural features.\n\nIn literature, Dante, Petrarch and Boccaccio encouraged the growth of Italian writing. Machiavelli wrote about politics and governance. Writers increasingly used regional languages instead of only Latin. These developments made literature and art more connected with everyday human life.",
+      },
+      {
+        q: "Describe the development of science and historiography during the Renaissance.",
+        a: "Renaissance scholars increasingly relied on observation, evidence and rational thinking. Copernicus proposed that the Earth revolves around the Sun. Galileo made important astronomical observations using a telescope. Kepler explained planetary motion. Vesalius contributed to anatomy and Paracelsus to medicine.\n\nHistorians also adopted a more critical approach. Flavio Biondo studied the past using historical evidence. Renaissance historiography gave greater importance to human actions and secular events. The division of history into ancient, medieval and modern periods became more established.",
+      },
+      {
+        q: "Explain the Reformation and the Counter-Reformation.",
+        a: "The Reformation was a movement that challenged certain practices and authority of the Catholic Church. The sale of indulgences and corruption in the Church were major reasons for the movement. Martin Luther published his Ninety-Five Theses in 1517. Other reformers such as Zwingli and Calvin also contributed to Protestant movements. Henry VIII established the Church of England.\n\nThe Catholic Church responded through the Counter-Reformation. The Council of Trent introduced reforms and strengthened Catholic teachings. The Society of Jesus, founded by Ignatius Loyola, played an important role through education and missionary work. The Church also took measures to prevent the spread of Protestant ideas.",
+      },
+      {
+        q: "How did Humanism influence European society and culture?",
+        a: "Humanism placed human beings, their abilities and experiences at the centre of intellectual life. It encouraged the study of Greek and Roman literature and promoted independent thinking. Artists began to represent human bodies and emotions more realistically. Writers explored human experiences through regional languages. Scholars questioned traditional explanations and encouraged observation and critical thinking. Humanism therefore influenced literature, art, education, history and science.",
+      },
+      {
+        q: "Evaluate the role of the printing press in the spread of Renaissance and Reformation ideas.",
+        a: "The printing press developed by Johannes Gutenberg transformed the spread of knowledge in Europe. Books could be produced more quickly and in larger numbers. The cost of books decreased, making reading materials accessible to more people. Classical works, scientific discoveries and Humanist writings reached a wider audience. During the Reformation, printed pamphlets and religious writings helped spread the ideas of Martin Luther and other reformers. Thus, printing contributed significantly to intellectual and religious change in Europe.",
+      },
     ],
   },
 ];
 
 const topics = [
   {
-    title: "1. Renaissance and its Features",
-    content: [
-      "Renaissance means rebirth. It refers to the revival of ancient Greco-Roman culture that began around the 14th century.",
-      "From the 14th century onwards, major social, economic and political changes took place in Europe. These changes marked the transition from medieval feudalism to the modern age.",
-      "Major features included Humanism, urban growth, trade, nation states, individual liberty, rationalism, secular values, monetary economy, regional languages and developments in art and science.",
-    ],
+    title: "Renaissance and Its Features",
+    points:
+      "Renaissance means rebirth. It began in Italy in the fourteenth century and encouraged the revival of classical learning, art, literature and scientific thinking.",
   },
   {
-    title: "2. Why Renaissance in Italy?",
-    content: [
-      "Italian cities such as Venice, Milan, Genoa, Bologna, Pisa, Florence, Rome and Naples were independent, wealthy and dynamic.",
-      "Traders had knowledge of banking, insurance and bookkeeping. Trade with the Islamic Empire and Byzantine Empire brought enormous wealth.",
-      "The Crusades encouraged cultural exchange between the East and West. Italian merchants gained a strong position in Mediterranean trade.",
-      "The Medici family of Florence, Sforza and Visconti families of Milan, Farnese family of Parma and Orsini family of Naples were influential.",
-    ],
+    title: "Why Renaissance in Italy?",
+    points:
+      "Independent wealthy cities, flourishing trade, banking, classical Roman heritage and the patronage of wealthy families helped the Renaissance develop in Italy.",
   },
   {
-    title: "3. Black Death and the Rise of Humanism",
-    content: [
-      "The Black Death was an epidemic that ravaged Europe between 1347 and 1351. It spread through fleas carried by rats that reached European ports through merchant ships.",
-      "The epidemic caused a severe labour shortage and weakened the feudal system based on agriculture. It encouraged the emergence of a commercial middle class.",
-      "The failure of traditional medicines encouraged people to explore ancient Greek and Roman medical knowledge. People began to think about human life and well-being.",
-    ],
+    title: "Black Death and Humanism",
+    points:
+      "The Black Death of 1347–1351 caused population decline and labour shortages. It weakened feudal relationships and encouraged changes in European society.",
   },
   {
-    title: "4. Humanism – Human Beings at the Centre",
-    content: [
-      "Medieval scholasticism was deeply rooted in Christian theology and gave priority to the divine and the afterlife.",
-      "Humanism emphasised human experience, worldly life, rational inquiry, emotions, capabilities and communication skills.",
-      "Humanists questioned religious dogma and authority. They studied ancient Greco-Roman works and produced literature in regional languages.",
-      "The Arabs played an important role in spreading Aristotle's ideas throughout Europe.",
-    ],
+    title: "Humanism",
+    points:
+      "Humanism gave importance to human beings, reason, individual abilities, worldly experiences and the study of ancient Greek and Roman texts.",
   },
   {
-    title: "5. Renaissance Painting",
-    content: [
-      "Renaissance paintings reflected humanistic ideals and represented human beings realistically.",
-      "Important features included landscapes, portraits, realistic human bodies, oil paints and the use of colour to show light and spatial depth.",
-      "Giotto was among the early artists influenced by Greco-Roman art. Masaccio created influential wall paintings.",
-      "Leonardo da Vinci painted The Last Supper and Mona Lisa. Michelangelo painted the Sistine Chapel ceiling and The Last Judgment. Titian and Raphael were other notable painters.",
-    ],
+    title: "Renaissance Painting",
+    points:
+      "Giotto, Masaccio, Leonardo da Vinci, Michelangelo, Titian and Raphael contributed to painting through realism, perspective and the study of human emotions.",
   },
   {
-    title: "6. Renaissance Sculpture and Architecture",
-    content: [
-      "Donatello gave sculpture greater power and individuality. His works include David and Gattamelata.",
-      "Michelangelo created the sculptures Pietà and David, depicting powerful and graceful human forms.",
-      "Filippo Brunelleschi introduced a new architectural style influenced by ancient Greco-Roman architecture.",
-      "Renaissance architecture differed from the Gothic style of the Middle Ages. Domes became prominent. St. Peter's Basilica reflected this style.",
-    ],
+    title: "Sculpture and Architecture",
+    points:
+      "Donatello and Michelangelo were important sculptors. Brunelleschi helped revive classical architectural styles and principles.",
   },
   {
-    title: "7. Renaissance Literature",
-    content: [
-      "Renaissance literature emphasised individual liberty and secular values. Writers moved away from medieval scholasticism.",
-      "Dante wrote The Divine Comedy in a regional language. Petrarch was a leading humanist and wrote sonnets addressed to Laura. Boccaccio wrote The Decameron.",
-      "Machiavelli's The Prince presented political ideas about the authority and security of the state.",
-      "Cassandra Fedele advocated higher education for women.",
-      "Other writers included Erasmus – In Praise of Folly (Netherlands), Geoffrey Chaucer – Canterbury Tales (England), Thomas More – Utopia (England), Miguel de Cervantes – Don Quixote (Spain), and François Rabelais – Gargantua and Pantagruel (France).",
-      "Johannes Gutenberg established the first printing press in Europe in the 15th century. Movable metal type helped spread knowledge and literature.",
-    ],
+    title: "Renaissance Literature",
+    points:
+      "Dante, Petrarch, Boccaccio and Machiavelli made important contributions. Regional languages gained importance in literature.",
   },
   {
-    title: "8. Renaissance and Historiography",
-    content: [
-      "During the Renaissance, history was classified into Ancient, Medieval and Modern periods by Italian historians Flavio Biondo and Leonardo Bruni.",
-      "Historiography moved away from explanations based on supernatural powers towards human-centred explanations.",
-      "Historians began giving importance to archaeological evidence, inscriptions, coins and ancient manuscripts.",
-      "Critical thinking and scientific enquiry gained importance. The contributions of Machiavelli to Renaissance historiography were noteworthy.",
-    ],
+    title: "Renaissance and Historiography",
+    points:
+      "Historians increasingly used evidence and critical methods. Flavio Biondo contributed to the study of ancient and medieval history.",
   },
   {
-    title: "9. Renaissance and Science",
-    content: [
-      "The Renaissance laid the foundation for the development of modern science.",
-      "Nicolaus Copernicus challenged Ptolemy's geocentric model and argued that Earth and other planets revolve around the Sun.",
-      "Galileo Galilei supported Copernicus through telescope observations. He discovered the satellites of Jupiter and observed the rings of Saturn.",
-      "Johannes Kepler explained that the speed of planets varies according to their distance from the Sun. These discoveries helped prepare the way for Newton's theory of gravitation.",
-      "Paracelsus researched diseases and remedies. Andreas Vesalius advanced human anatomy through the dissection of cadavers.",
-    ],
+    title: "Renaissance and Science",
+    points:
+      "Copernicus, Galileo, Kepler, Vesalius and Paracelsus contributed to astronomy, physics, anatomy and medicine.",
   },
   {
-    title: "10. Reformation",
-    content: [
-      "Humanist criticism and protests against certain practices of the Catholic Church prepared the ground for the Reformation.",
-      "The sale of indulgences was a major issue. In 1517, Martin Luther presented his Ninety-Five Theses on the doors of Wittenberg Cathedral.",
-      "The movement spread through Europe. Huldrych Zwingli and John Calvin led the Reformation in Switzerland. Henry VIII led it in England, where the Anglican Church emerged.",
-      "Universities and secular rulers who wanted to limit the power of the clergy also contributed to the movement.",
-    ],
+    title: "Reformation",
+    points:
+      "Martin Luther's criticism of indulgences and Church practices in 1517 encouraged religious reform and the growth of Protestant movements.",
   },
   {
-    title: "11. Counter-Reformation",
-    content: [
-      "The Catholic Church initiated the Counter-Reformation to correct undesirable practices and reform itself.",
-      "The Council of Trent was convened in Northern Italy. The sale of indulgences was banned and the Index of prohibited books was published.",
-      "The Inquisition was reinstituted. The Society of Jesus, founded by Ignatius Loyola, promoted Catholic authority through education and missionary activities.",
-      "The Counter-Reformation is also known as the Catholic Reformation.",
-    ],
+    title: "Counter-Reformation",
+    points:
+      "The Catholic Church responded through the Council of Trent, religious reforms and the activities of the Society of Jesus founded by Ignatius Loyola.",
   },
 ];
 
 const chapterList = [
   { title: "Chapter 1", href: "/sslc/history/chapter-1", active: true },
-  { title: "Chapter 2", href: "/sslc/history/chapter-2", active: true },
-  { title: "Chapter 3", href: "/sslc/history/chapter-3", active: true },
-  { title: "Chapter 4", href: "/sslc/history/chapter-4", active: true },
+  { title: "Chapter 2", href: "/sslc/history/chapter-2", active: false },
+  { title: "Chapter 3", href: "/sslc/history/chapter-3", active: false },
+  { title: "Chapter 4", href: "/sslc/history/chapter-4", active: false },
 ];
-function ContentCard({
-  children,
-  className = "",
+
+function QuestionSection({
+  section,
+  items,
 }: {
-  children: React.ReactNode;
-  className?: string;
+  section: string;
+  items: { q: string; a: string }[];
 }) {
   return (
-    <div className={"rounded-xl border border-slate-200 bg-white p-5 shadow-sm " + className}>
-      {children}
-    </div>
+    <section className="mb-7 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <div className="flex items-center gap-3 border-b border-slate-100 bg-slate-50 px-5 py-4">
+        <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-indigo-50 text-sm font-extrabold text-indigo-700">
+          {section.charAt(0)}
+        </span>
+        <h3 className="text-base font-extrabold text-slate-900">{section}</h3>
+        <span className="ml-auto rounded-full bg-white px-3 py-1 text-xs font-bold text-slate-500">
+          {items.length} Questions
+        </span>
+      </div>
+
+      <div className="divide-y divide-slate-100">
+        {items.map((item, index) => (
+          <details key={item.q} className="group px-5 py-4">
+            <summary className="flex cursor-pointer list-none items-start gap-3">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-xs font-extrabold text-indigo-700">
+                {index + 1}
+              </span>
+              <span className="flex-1 pt-0.5 text-sm font-bold leading-6 text-slate-800">
+                {item.q}
+              </span>
+              <svg
+                className="mt-1 h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+
+            <div className="ml-10 mt-3 rounded-xl border border-indigo-100 bg-indigo-50/60 p-4">
+              <p className="mb-1 text-xs font-extrabold uppercase tracking-wider text-indigo-700">
+                Answer
+              </p>
+              <p className="whitespace-pre-line text-sm leading-7 text-slate-700">
+                {item.a}
+              </p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </section>
   );
 }
 
-export default function HumanismChapter() {
+function SidebarCard({
+  title,
+  children,
+}: {
+  title: string;
+  children: React.ReactNode;
+}) {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-800">
-      <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
-        <div className="mb-5 flex flex-wrap items-center gap-2 text-sm text-slate-500">
-          <Link href="/" className="hover:text-blue-700">Home</Link>
-          <span>/</span>
-          <Link href="/sslc" className="hover:text-blue-700">SSLC</Link>
-          <span>/</span>
-          <Link href="/sslc/history" className="hover:text-blue-700">History</Link>
-          <span>/</span>
-          <span className="font-medium text-blue-700">Chapter 1</span>
-        </div>
+    <section className="mb-5 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <div className="border-b border-slate-100 bg-slate-50 px-5 py-4">
+        <h3 className="text-sm font-extrabold text-slate-900">{title}</h3>
+      </div>
+      <div className="p-5">{children}</div>
+    </section>
+  );
+}
 
-        <section className="relative mb-7 overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-700 via-blue-700 to-blue-900 px-6 py-8 text-white shadow-lg sm:px-9 sm:py-10">
-          <div className="relative z-10 max-w-3xl">
-            <span className="mb-4 inline-flex rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-semibold tracking-wider">
-              KERALA STATE SYLLABUS • CLASS 10
-            </span>
-            <h1 className="mb-3 text-3xl font-bold tracking-tight sm:text-4xl">
-              Humanism
-            </h1>
-            <p className="max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
-              SSLC Social Science I – History Chapter 1. Complete study notes,
-              important questions and answers, and detailed chapter topics.
-            </p>
-            <div className="mt-6 flex flex-wrap gap-2">
-              <span className="rounded-full bg-white/15 px-4 py-2 text-xs font-medium">English Medium</span>
-              <span className="rounded-full bg-white/15 px-4 py-2 text-xs font-medium">11 Main Topics</span>
-              <span className="rounded-full bg-white/15 px-4 py-2 text-xs font-medium">33+ Questions</span>
-            </div>
-          </div>
-          <div className="pointer-events-none absolute -right-12 -top-16 h-64 w-64 rounded-full border-[35px] border-white/5" />
-          <div className="pointer-events-none absolute -bottom-24 right-28 h-64 w-64 rounded-full border-[30px] border-white/5" />
-        </section>
+export default function HistoryChapter1Page() {
+  return (
+    <main className="min-h-screen bg-slate-50">
+      <div className="mx-auto max-w-6xl px-4 pb-10 pt-5 sm:px-6 lg:px-8">
+        <nav className="mb-5 flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500">
+          <Link href="/" className="transition hover:text-indigo-700">
+            Home
+          </Link>
+          <span>/</span>
+          <Link
+            href="/sslc"
+            className="transition hover:text-indigo-700"
+          >
+            SSLC
+          </Link>
+          <span>/</span>
+          <Link
+            href="/sslc/history"
+            className="transition hover:text-indigo-700"
+          >
+            History
+          </Link>
+          <span>/</span>
+          <span className="font-bold text-indigo-700">Chapter 1</span>
+        </nav>
 
         <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
-          <div className="min-w-0 space-y-6 lg:col-span-8">
-            <ContentCard>
-              <h2 className="mb-4 text-xl font-bold text-slate-900">Textbook PDF</h2>
-              <p className="mb-4 text-sm leading-6 text-slate-600">
-                Download or view the official Kerala State Class 10 Social Science textbook.
-              </p>
-              <a
-                href="https://samagra.kite.kerala.gov.in/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
-              >
-                View Textbook PDF ↗
-              </a>
-            </ContentCard>
+          <div className="min-w-0 lg:col-span-8">
+            {/* Hero */}
+            <section className="relative mb-6 overflow-hidden rounded-2xl bg-gradient-to-r from-indigo-950 to-blue-800 px-6 py-7 text-white shadow-lg sm:px-8">
+              <div className="absolute -right-12 -top-16 h-48 w-48 rounded-full bg-white/5" />
+              <div className="absolute -bottom-20 right-24 h-44 w-44 rounded-full bg-blue-400/10" />
 
-            <ContentCard>
-              <h2 className="mb-3 text-xl font-bold text-slate-900">Chapter Overview</h2>
-              <p className="text-sm leading-7 text-slate-600">
-                Humanism and Renaissance brought major changes to European society.
-                The revival of Greco-Roman culture, growth of trade and cities,
-                rational thinking and individual liberty transformed art, literature,
-                science, historiography and religion. These developments helped
-                Europe move from medieval feudalism towards the modern age.
-              </p>
-            </ContentCard>
-
-            <section id="questions" className="scroll-mt-20">
-              <div className="mb-4">
-                <h2 className="text-2xl font-bold text-slate-900">Important Questions & Answers</h2>
-                <p className="mt-1 text-sm text-slate-500">
-                  Chapter 1 – Humanism | Questions arranged by marks
+              <div className="relative">
+                <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-indigo-200">
+                  Kerala State Syllabus • Class 10
                 </p>
+                <h1 className="text-2xl font-extrabold leading-tight sm:text-3xl">
+                  Humanism
+                </h1>
+                <p className="mt-2 text-sm font-medium text-indigo-100">
+                  SSLC History – Chapter 1
+                </p>
+                <p className="mt-3 max-w-xl text-sm leading-6 text-blue-100">
+                  Explore the Renaissance, Humanism, artistic achievements,
+                  scientific developments, Reformation and the transformation
+                  of European society.
+                </p>
+
+                <div className="mt-5 flex flex-wrap gap-2">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white">
+                    Class 10
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white">
+                    History
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white">
+                    43+ Important Questions
+                  </span>
+                </div>
               </div>
-              <div className="space-y-5">
-                {questions.map((group) => (
-                  <ContentCard key={group.mark}>
-                    <h3 className="mb-4 border-b border-slate-100 pb-3 text-lg font-bold text-blue-800">
-                      {group.mark}
-                    </h3>
-                    <div className="space-y-3">
-                      {group.items.map((item, index) => (
-                        <details
-                          key={item[0]}
-                          className="group rounded-lg border border-slate-200 bg-slate-50"
-                        >
-                          <summary className="flex cursor-pointer list-none items-start justify-between gap-3 p-4 text-sm font-semibold text-slate-800 marker:content-none">
-                            <span>
-                              <span className="mr-2 text-blue-700">{index + 1}.</span>
-                              {item[0]}
-                            </span>
-                            <span className="shrink-0 text-blue-600 transition group-open:rotate-180">⌄</span>
-                          </summary>
-                          <div className="border-t border-slate-200 px-4 py-4 text-sm leading-7 text-slate-600">
-                            {item[1]}
-                          </div>
-                        </details>
-                      ))}
+            </section>
+
+            {/* Textbook */}
+            <section className="mb-7">
+              <p className="mb-1 text-xs font-bold uppercase tracking-wider text-indigo-600">
+                Study Materials
+              </p>
+              <h2 className="text-xl font-extrabold text-slate-900">
+                Textbook & Study Resources
+              </h2>
+              <p className="mt-1 text-sm text-slate-500">
+                Access the official Kerala State Syllabus textbook and prepare
+                using the chapter resources.
+              </p>
+
+              <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700">
+                      <svg
+                        className="h-6 w-6"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                      >
+                        <path d="M6 3h9l5 5v13H6z" />
+                        <path d="M14 3v6h6M9 14h8M9 18h8" />
+                      </svg>
                     </div>
-                  </ContentCard>
-                ))}
-              </div>
-            </section>
-
-            <section id="main-topics" className="scroll-mt-20 space-y-5">
-              <div>
-                <h2 className="text-2xl font-bold text-slate-900">Main Topics – Detailed Notes</h2>
-                <p className="mt-1 text-sm text-slate-500">
-                  Detailed chapter explanations for revision and exam preparation.
-                </p>
-              </div>
-              {topics.map((topic) => (
-                <ContentCard key={topic.title}>
-                  <h3 className="mb-3 text-lg font-bold text-blue-800">{topic.title}</h3>
-                  <div className="space-y-3">
-                    {topic.content.map((paragraph, index) => (
-                      <p key={index} className="text-sm leading-7 text-slate-600">
-                        {paragraph}
+                    <div>
+                      <h3 className="text-sm font-extrabold text-slate-900">
+                        Official Textbook
+                      </h3>
+                      <p className="mt-1 text-xs text-slate-500">
+                        Samagra KITE Portal
                       </p>
-                    ))}
+                    </div>
                   </div>
-                </ContentCard>
-              ))}
+                  <div className="mt-4 flex gap-2">
+                    <a
+                      href="https://samagra.kite.kerala.gov.in/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 rounded-lg bg-indigo-700 px-3 py-2 text-center text-xs font-bold text-white transition hover:bg-indigo-800"
+                    >
+                      View Textbook
+                    </a>
+                    <a
+                      href="https://samagra.kite.kerala.gov.in/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-lg border border-indigo-200 px-3 py-2 text-xs font-bold text-indigo-700 transition hover:bg-indigo-50"
+                    >
+                      Samagra
+                    </a>
+                  </div>
+                </div>
+
+                <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700">
+                      <svg
+                        className="h-6 w-6"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                      >
+                        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z" />
+                        <path d="M4 5.5v16M8 7h8M8 11h8" />
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 className="text-sm font-extrabold text-slate-900">
+                        Chapter Notes
+                      </h3>
+                      <p className="mt-1 text-xs text-slate-500">
+                        Important topics and Q&A
+                      </p>
+                    </div>
+                  </div>
+                  <a
+                    href="#chapter-questions"
+                    className="mt-4 block rounded-lg bg-indigo-700 px-3 py-2 text-center text-xs font-bold text-white transition hover:bg-indigo-800"
+                  >
+                    Explore Questions
+                  </a>
+                </div>
+              </div>
             </section>
 
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-blue-100 bg-blue-50 p-5">
-              <div>
-                <h3 className="font-bold text-slate-900">Revise with Exam Focus Plus</h3>
-                <p className="mt-1 text-sm text-slate-600">Study materials and video lessons for SSLC students.</p>
-              </div>
-              <a
-                href="https://www.youtube.com/@examfocusplus-hg7hb"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg border border-red-200 bg-white px-4 py-2.5 text-sm font-semibold text-red-600 hover:bg-red-50"
-              >
-                Watch Video Classes
-              </a>
-            </div>
+            {/* Questions */}
+            <section id="chapter-questions" className="mb-5">
+              <p className="mb-1 text-xs font-bold uppercase tracking-wider text-indigo-600">
+                Exam Preparation
+              </p>
+              <h2 className="text-xl font-extrabold text-slate-900">
+                Important Questions & Answers
+              </h2>
+              <p className="mt-1 text-sm text-slate-500">
+                Chapter-wise questions arranged according to mark categories.
+                Click each question to view its answer.
+              </p>
+            </section>
 
-            <div className="flex justify-between gap-3 border-t border-slate-200 pt-5">
-              <Link href="/sslc/history" className="rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:border-blue-400">
-                ← History
-              </Link>
-              <Link href="/sslc" className="rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700">
-                SSLC Home →
-              </Link>
-            </div>
+            {questions.map((section) => (
+              <QuestionSection
+                key={section.section}
+                section={section.section}
+                items={section.items}
+              />
+            ))}
+
+            {/* Chapter Summary */}
+            <section className="mb-7 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+              <p className="mb-1 text-xs font-bold uppercase tracking-wider text-indigo-600">
+                Chapter Summary
+              </p>
+              <h2 className="text-xl font-extrabold text-slate-900">
+                Chapter Overview
+              </h2>
+              <p className="mt-3 text-sm leading-7 text-slate-600">
+                The Renaissance was a major cultural and intellectual movement
+                that began in Italy during the fourteenth century. It marked a
+                revival of ancient Greek and Roman learning and encouraged
+                developments in art, literature, architecture, history and
+                science. Humanism placed human beings and their experiences at
+                the centre of intellectual life. Economic growth, trade,
+                wealthy patrons and cultural exchange helped the movement
+                spread across Europe. Scientific discoveries and new ways of
+                thinking challenged traditional beliefs. The Reformation
+                questioned the practices of the Catholic Church, while the
+                Counter-Reformation introduced reforms within Catholicism.
+              </p>
+
+              <div className="mt-6">
+                <h3 className="mb-3 text-base font-extrabold text-slate-900">
+                  Important Topics
+                </h3>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  {topics.map((topic, index) => (
+                    <div
+                      key={topic.title}
+                      className="flex gap-3 rounded-xl border border-slate-100 bg-slate-50 p-3"
+                    >
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-xs font-extrabold text-indigo-700">
+                        {index + 1}
+                      </span>
+                      <div>
+                        <h4 className="text-sm font-bold text-slate-800">
+                          {topic.title}
+                        </h4>
+                        <p className="mt-1 text-xs leading-5 text-slate-600">
+                          {topic.points}
+                        </p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+
+            {/* Chapter Navigation */}
+            <section className="mb-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <h2 className="text-base font-extrabold text-slate-900">
+                History – Chapter Navigation
+              </h2>
+              <p className="mt-1 text-sm text-slate-500">
+                Explore other chapters in SSLC History.
+              </p>
+
+              <div className="mt-4 grid grid-cols-2 gap-3">
+                <div className="rounded-xl border border-indigo-100 bg-indigo-50 p-3">
+                  <p className="text-xs font-semibold text-indigo-600">
+                    Current Chapter
+                  </p>
+                  <p className="mt-1 text-sm font-extrabold text-indigo-900">
+                    Chapter 1 – Humanism
+                  </p>
+                </div>
+                <Link
+                  href="/sslc/history/chapter-2"
+                  className="rounded-xl border border-slate-200 p-3 transition hover:border-indigo-200 hover:bg-indigo-50"
+                >
+                  <p className="text-xs font-semibold text-slate-500">
+                    Next Chapter
+                  </p>
+                  <p className="mt-1 text-sm font-extrabold text-slate-800">
+                    Chapter 2 →
+                  </p>
+                </Link>
+              </div>
+            </section>
+
+            <footer className="mt-8 border-t border-slate-200 pt-6 text-center">
+              <p className="text-sm font-bold text-slate-700">
+                Exam Focus Plus
+              </p>
+              <p className="mt-1 text-xs text-slate-500">
+                Kerala School Study Materials & Exam Updates
+              </p>
+              <p className="mt-2 text-xs text-slate-400">
+                SSLC History – Chapter 1: Humanism
+              </p>
+            </footer>
           </div>
 
-          <aside className="space-y-5 lg:col-span-4">
-            <ContentCard>
-              <h2 className="mb-4 text-lg font-bold text-slate-900">Chapter at a Glance</h2>
-              <div className="space-y-3 text-sm">
-                <div className="flex items-center justify-between border-b border-slate-100 pb-2">
-                  <span className="text-slate-500">Subject</span>
-                  <span className="font-semibold text-slate-800">History</span>
-                </div>
-                <div className="flex items-center justify-between border-b border-slate-100 pb-2">
-                  <span className="text-slate-500">Chapter</span>
-                  <span className="font-semibold text-slate-800">01</span>
-                </div>
-                <div className="flex items-center justify-between border-b border-slate-100 pb-2">
-                  <span className="text-slate-500">Medium</span>
-                  <span className="font-semibold text-slate-800">English</span>
+          {/* Right Sidebar */}
+          <aside className="min-w-0 lg:col-span-4">
+            <SidebarCard title="Chapter at a Glance">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between">
+                  <span className="text-sm text-slate-600">Subject</span>
+                  <span className="text-sm font-bold text-slate-800">
+                    History
+                  </span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-slate-500">Study Material</span>
-                  <span className="font-semibold text-slate-800">Notes + Q&A</span>
+                  <span className="text-sm text-slate-600">Class</span>
+                  <span className="text-sm font-bold text-slate-800">
+                    SSLC – 10
+                  </span>
+                </div>
+                <div className="flex items-center justify-between">
+                  <span className="text-sm text-slate-600">Chapter</span>
+                  <span className="text-sm font-bold text-slate-800">
+                    Chapter 1
+                  </span>
+                </div>
+                <div className="flex items-center justify-between">
+                  <span className="text-sm text-slate-600">Topic</span>
+                  <span className="text-sm font-bold text-slate-800">
+                    Humanism
+                  </span>
+                </div>
+                <div className="flex items-center justify-between">
+                  <span className="text-sm text-slate-600">Questions</span>
+                  <span className="text-sm font-bold text-indigo-700">
+                    43
+                  </span>
                 </div>
               </div>
-            </ContentCard>
+            </SidebarCard>
 
-            <ContentCard>
-              <h2 className="mb-4 text-lg font-bold text-slate-900">Key Concepts</h2>
-              <div className="flex flex-wrap gap-2">
+            <SidebarCard title="Chapter Resources">
+              <ul className="space-y-3 text-sm">
+                <li>
+                  <a
+                    href="https://samagra.kite.kerala.gov.in/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 font-semibold text-indigo-700 hover:text-indigo-900"
+                  >
+                    <span>↗</span> Official Samagra Textbook Portal
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#chapter-questions"
+                    className="flex items-center gap-2 font-semibold text-indigo-700 hover:text-indigo-900"
+                  >
+                    <span>↗</span> Important Questions & Answers
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#chapter-summary"
+                    className="flex items-center gap-2 font-semibold text-indigo-700 hover:text-indigo-900"
+                  >
+                    <span>↗</span> Chapter Summary
+                  </a>
+                </li>
+              </ul>
+            </SidebarCard>
+
+            <SidebarCard title="Renaissance – Quick Reference">
+              <div className="space-y-3 text-sm">
+                <div>
+                  <p className="font-bold text-slate-800">Meaning</p>
+                  <p className="mt-1 text-slate-600">
+                    Rebirth of classical learning and culture.
+                  </p>
+                </div>
+                <div>
+                  <p className="font-bold text-slate-800">Beginning</p>
+                  <p className="mt-1 text-slate-600">
+                    Italy, fourteenth century.
+                  </p>
+                </div>
+                <div>
+                  <p className="font-bold text-slate-800">Inspiration</p>
+                  <p className="mt-1 text-slate-600">
+                    Ancient Greek and Roman civilisations.
+                  </p>
+                </div>
+                <div>
+                  <p className="font-bold text-slate-800">Central Idea</p>
+                  <p className="mt-1 text-slate-600">
+                    Humanism and rational thinking.
+                  </p>
+                </div>
+              </div>
+            </SidebarCard>
+
+            <SidebarCard title="Important Personalities">
+              <div className="space-y-3">
                 {[
-                  "Renaissance",
-                  "Humanism",
-                  "Black Death",
-                  "Crusades",
-                  "Greco-Roman",
-                  "Rationalism",
-                  "Reformation",
-                  "Counter-Reformation",
-                  "Printing Press",
-                  "Scientific Revolution",
-                ].map((concept) => (
-                  <span key={concept} className="rounded-full bg-blue-50 px-3 py-1.5 text-xs font-medium text-blue-800">
-                    {concept}
-                  </span>
+                  ["Leonardo da Vinci", "Painter, scientist and inventor"],
+                  ["Michelangelo", "Painter and sculptor"],
+                  ["Donatello", "Renaissance sculptor"],
+                  ["Petrarch", "Humanist scholar and poet"],
+                  ["Machiavelli", "Author of The Prince"],
+                  ["Copernicus", "Proposed heliocentric theory"],
+                  ["Galileo", "Astronomical observations"],
+                  ["Martin Luther", "Reformation leader"],
+                  ["Ignatius Loyola", "Founder of the Jesuits"],
+                ].map(([name, role]) => (
+                  <div
+                    key={name}
+                    className="border-b border-slate-100 pb-2 last:border-0 last:pb-0"
+                  >
+                    <p className="text-sm font-bold text-slate-800">{name}</p>
+                    <p className="mt-0.5 text-xs text-slate-500">{role}</p>
+                  </div>
                 ))}
               </div>
-            </ContentCard>
+            </SidebarCard>
 
-            <ContentCard>
-              <h2 className="mb-4 text-lg font-bold text-slate-900">Important Personalities</h2>
-              <ul className="space-y-2.5 text-sm text-slate-600">
-                {[
-                  "Roger Bacon",
-                  "Dante",
-                  "Petrarch",
-                  "Niccolò Machiavelli",
-                  "Leonardo da Vinci",
-                  "Michelangelo",
-                  "Donatello",
-                  "Johannes Gutenberg",
-                  "Copernicus",
-                  "Galileo Galilei",
-                  "Johannes Kepler",
-                  "Martin Luther",
-                  "Ignatius Loyola",
-                ].map((person) => (
-                  <li key={person} className="flex gap-2">
-                    <span className="text-blue-600">•</span>
-                    {person}
-                  </li>
-                ))}
+            <SidebarCard title="Renaissance – Quick Facts">
+              <ul className="space-y-2 text-sm leading-6 text-slate-600">
+                <li>• Renaissance means rebirth.</li>
+                <li>• Florence was an important Renaissance centre.</li>
+                <li>• The Medici family supported Renaissance artists.</li>
+                <li>• Gutenberg developed the printing press in Europe.</li>
+                <li>• The fall of Constantinople took place in 1453.</li>
+                <li>• Martin Luther published his Ninety-Five Theses in 1517.</li>
               </ul>
-            </ContentCard>
+            </SidebarCard>
 
-            <ContentCard>
-              <h2 className="mb-4 text-lg font-bold text-slate-900">History Chapters</h2>
-              <nav className="space-y-2">
+            <SidebarCard title="Science & Reformation – Quick Facts">
+              <div className="space-y-3">
+                {[
+                  ["Copernicus", "Heliocentric theory"],
+                  ["Galileo", "Telescope-based observations"],
+                  ["Kepler", "Laws of planetary motion"],
+                  ["Vesalius", "Human anatomy"],
+                  ["Council of Trent", "Catholic reform"],
+                  ["Society of Jesus", "Founded by Ignatius Loyola"],
+                ].map(([name, detail]) => (
+                  <div
+                    key={name}
+                    className="flex items-start justify-between gap-3"
+                  >
+                    <span className="text-sm font-bold text-slate-800">
+                      {name}
+                    </span>
+                    <span className="text-right text-xs text-slate-500">
+                      {detail}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </SidebarCard>
+
+            <SidebarCard title="History Chapters">
+              <div className="space-y-2">
                 {chapterList.map((chapter) => (
                   <Link
                     key={chapter.href}
                     href={chapter.href}
                     className={
-                      "flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-semibold transition " +
-                      (chapter.active
-                        ? "bg-blue-600 text-white shadow-sm"
-                        : "bg-slate-50 text-slate-700 hover:bg-blue-50 hover:text-blue-700")
+                      chapter.active
+                        ? "flex items-center justify-between rounded-xl border border-indigo-100 bg-indigo-50 px-3 py-3 text-sm font-bold text-indigo-800"
+                        : "flex items-center justify-between rounded-xl border border-slate-100 px-3 py-3 text-sm font-semibold text-slate-700 transition hover:border-indigo-100 hover:bg-indigo-50"
                     }
                   >
-                    <span className="flex h-7 w-7 items-center justify-center rounded-md bg-white/20 text-xs">
-                      1
-                    </span>
-                    {chapter.title}
+                    <span>{chapter.title}</span>
+                    {chapter.active ? (
+                      <span className="text-xs font-bold text-indigo-600">
+                        Current
+                      </span>
+                    ) : (
+                      <span className="text-slate-400">→</span>
+                    )}
                   </Link>
                 ))}
-              </nav>
-            </ContentCard>
+              </div>
+            </SidebarCard>
 
-            <ContentCard className="bg-gradient-to-br from-indigo-50 to-blue-50">
-              <h2 className="mb-2 font-bold text-slate-900">Exam Focus Plus</h2>
-              <p className="mb-4 text-sm leading-6 text-slate-600">
-                Learn better with chapter-wise notes, important questions and video classes.
+            {/* YouTube */}
+            <section className="mb-5 overflow-hidden rounded-2xl border-2 border-red-200 bg-white shadow-sm">
+              <div className="border-b border-red-100 bg-red-50 px-5 py-4">
+                <p className="text-xs font-bold uppercase tracking-wider text-red-600">
+                  Exam Focus Plus
+                </p>
+                <h3 className="mt-1 text-base font-extrabold text-slate-900">
+                  Learn Better. Score Higher.
+                </h3>
+              </div>
+              <div className="p-5">
+                <p className="text-sm leading-6 text-slate-600">
+                  Watch video classes, exam preparation lessons and
+                  educational updates on our YouTube channel.
+                </p>
+                <a
+                  href="https://www.youtube.com/@examfocusplus-hg7hb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-red-600 px-4 py-3 text-sm font-bold text-white transition hover:bg-red-700"
+                >
+                  <svg
+                    className="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+                  </svg>
+                  Subscribe on YouTube
+                </a>
+              </div>
+            </section>
+
+            {/* Study Tip */}
+            <section className="mb-5 rounded-2xl border border-amber-200 bg-amber-50 p-5">
+              <h3 className="text-sm font-extrabold text-amber-900">
+                Study Tip
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-amber-900/80">
+                Learn the important personalities, their contributions and
+                key years. Pay special attention to the Renaissance, Humanism,
+                Reformation and Counter-Reformation.
               </p>
-              <a
-                href="https://www.youtube.com/@examfocusplus-hg7hb"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex rounded-lg bg-red-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-red-700"
-              >
-                Subscribe on YouTube
-              </a>
-            </ContentCard>
+            </section>
           </aside>
         </div>
       </div>
-
-      <footer className="mt-10 border-t border-slate-200 bg-white px-4 py-6 text-center text-xs text-slate-500">
-        © {new Date().getFullYear()} Exam Focus Plus. All Rights Reserved.
-      </footer>
     </main>
   );
 }
