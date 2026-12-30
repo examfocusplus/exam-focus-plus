@@ -1,11 +1,10 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "SSLC Physics Chapters & Study Materials | Exam Focus Plus",
+  title: "SSLC Physics Chapters, Notes & Study Materials | Exam Focus Plus",
   description:
-    "Kerala SSLC Physics chapter-wise study materials, textbook resources, important questions and answers in English and Malayalam Medium for Class 10 students.",
+    "Kerala SSLC Class 10 Physics study materials, chapter-wise English and Malayalam medium notes, textbook PDFs, important questions, formulas, diagrams and revision resources.",
   alternates: {
     canonical: "https://examfocusplus.in/sslc/physics",
   },
@@ -13,147 +12,581 @@ export const metadata: Metadata = {
 
 const chapters = [
   {
-    number: "01",
+    number: 1,
     title: "Sound Waves",
-    description:
-      "Learn about oscillations, wave motion, characteristics of sound waves, reflection of sound, echo, resonance and ultrasonic waves.",
-    englishHref: "/sslc/physics/chapter-1",
-    malayalamHref: "/sslc/physics/chapter-1-mm",
+    malayalam: "ശബ്ദതരംഗങ്ങൾ",
+    part: "Part 1",
+    topics: "Sound, oscillations, wave motion, frequency, echo and resonance.",
+    icon: "🔊",
   },
   {
-    number: "02",
+    number: 2,
     title: "Lenses",
-    description:
-      "Explore refraction through lenses, image formation, lens formula, magnification, power of lenses and numerical problems.",
-    englishHref: "/sslc/physics/chapter-2",
-    malayalamHref: "/sslc/physics/chapter-2-mm",
+    malayalam: "ലെൻസുകൾ",
+    part: "Part 1",
+    topics: "Convex and concave lenses, image formation, lens formula and power.",
+    icon: "🔍",
   },
   {
-    number: "03",
-    title: "The World of 3 Colours and Vision",
-    description:
-      "Study dispersion, spectrum, colours of light, scattering, human eye, vision defects and correction of vision.",
-    englishHref: "/sslc/physics/chapter-3",
-    malayalamHref: "/sslc/physics/chapter-3-mm",
+    number: 3,
+    title: "The World of Colours and Vision",
+    malayalam: "കാഴ്ചയും വർണ്ണങ്ങളുടെ ലോകവും",
+    part: "Part 1",
+    topics: "Refraction, dispersion, spectrum, rainbow and human eye.",
+    icon: "🌈",
   },
   {
-    number: "04",
+    number: 4,
     title: "Magnetic Effect of Electric Current",
-    description:
-      "Understand magnetic fields, Oersted experiment, electromagnets, electric motors, Fleming's left hand rule and loudspeakers.",
-    englishHref: "/sslc/physics/chapter-4",
-    malayalamHref: "/sslc/physics/chapter-4-mm",
+    malayalam: "വൈദ്യുതിയുടെ കാന്തികഫലം",
+    part: "Part 1",
+    topics: "Magnetic fields, electromagnets, solenoids and electric motors.",
+    icon: "🧲",
   },
 ];
 
+const subjects = [
+  { name: "Physics", href: "/sslc/physics", icon: "⚡", active: true },
+  { name: "Chemistry", href: "/sslc/chemistry", icon: "🧪" },
+  { name: "Biology", href: "/sslc/biology", icon: "🧬" },
+  { name: "Mathematics", href: "/sslc/maths", icon: "📐" },
+  { name: "Geography", href: "/sslc/geography", icon: "🌍" },
+  { name: "History", href: "/sslc/history", icon: "📜" },
+];
+
+const samagraUrl = "https://samagra.kite.kerala.gov.in/";
+
+function SectionHeading({
+  label,
+  title,
+  description,
+}: {
+  label: string;
+  title: string;
+  description?: string;
+}) {
+  return (
+    <div className="mb-5">
+      <p className="mb-1 text-xs font-bold uppercase tracking-wider text-indigo-600">
+        {label}
+      </p>
+      <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">
+        {title}
+      </h2>
+      {description && (
+        <p className="mt-2 text-sm leading-6 text-slate-600">
+          {description}
+        </p>
+      )}
+    </div>
+  );
+}
+
+function SidebarCard({
+  title,
+  children,
+}: {
+  title: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <div className="border-b border-slate-100 bg-slate-50 px-5 py-4">
+        <h3 className="font-bold text-slate-900">{title}</h3>
+      </div>
+      <div className="p-5">{children}</div>
+    </section>
+  );
+}
+
 export default function PhysicsPage() {
   return (
-    <main className="min-h-screen bg-slate-50 dark:bg-slate-950">
-      <section className="bg-gradient-to-br from-indigo-700 via-blue-700 to-blue-500 px-5 py-14 text-white sm:py-20">
-        <div className="mx-auto max-w-5xl">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-blue-100">
-            Exam Focus Plus / SSLC / Physics
-          </p>
+    <main className="min-h-screen bg-slate-50">
+      <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
+        <nav className="mb-5 flex flex-wrap items-center gap-2 text-sm text-slate-500">
+          <Link href="/" className="hover:text-indigo-700">
+            Home
+          </Link>
+          <span>/</span>
+          <Link href="/sslc" className="hover:text-indigo-700">
+            SSLC
+          </Link>
+          <span>/</span>
+          <span className="font-semibold text-indigo-700">Physics</span>
+        </nav>
 
-          <h1 className="text-3xl font-extrabold leading-tight sm:text-5xl">
-            SSLC Physics Study Materials
-          </h1>
+        <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
+          <div className="space-y-6 lg:col-span-8">
+            {/* Hero */}
+            <section className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-indigo-950 to-blue-800 px-6 py-8 text-white shadow-lg sm:px-8 sm:py-10">
+              <div className="absolute -right-12 -top-16 h-48 w-48 rounded-full bg-white/5" />
+              <div className="absolute -bottom-20 right-28 h-44 w-44 rounded-full bg-blue-400/10" />
 
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-blue-50 sm:text-base">
-            Kerala State Syllabus Class 10 Physics chapter-wise study
-            materials, textbook resources and important questions and answers
-            for SSLC students in English and Malayalam Medium.
-          </p>
-
-          <div className="mt-6 flex flex-wrap gap-3 text-xs font-semibold sm:text-sm">
-            <span className="rounded-full bg-white/15 px-4 py-2">
-              Class 10
-            </span>
-            <span className="rounded-full bg-white/15 px-4 py-2">
-              Kerala Syllabus
-            </span>
-            <span className="rounded-full bg-white/15 px-4 py-2">
-              4 Chapters
-            </span>
-            <span className="rounded-full bg-white/15 px-4 py-2">
-              English & Malayalam
-            </span>
-          </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-5xl px-5 py-10 sm:py-14">
-        <div className="mb-7">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
-            Physics Chapters
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
-            Select your preferred medium to access chapter-wise textbook
-            resources and study materials.
-          </p>
-        </div>
-
-        <div className="grid gap-4 sm:grid-cols-2">
-          {chapters.map((chapter) => (
-            <div
-              key={chapter.number}
-              className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-blue-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700"
-            >
-              <div className="flex items-start gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-100 text-lg font-extrabold text-blue-700 dark:bg-blue-950 dark:text-blue-300">
-                  {chapter.number}
+              <div className="relative z-10">
+                <div className="mb-4 inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold tracking-wide text-blue-100">
+                  KERALA STATE SYLLABUS • CLASS 10
                 </div>
 
-                <div className="min-w-0 flex-1">
-                  <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                    Chapter {Number(chapter.number)}: {chapter.title}
-                  </h3>
+                <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl">
+                  SSLC Physics Study Materials
+                </h1>
 
-                  <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                    {chapter.description}
-                  </p>
+                <p className="mt-3 max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
+                  Complete chapter-wise Physics learning resources for Kerala
+                  SSLC students. Explore textbook-based notes, important
+                  questions, formulas, diagrams and revision materials.
+                </p>
 
-                  <div className="mt-5 grid grid-cols-2 gap-2">
-                    <Link
-                      href={chapter.englishHref}
-                      className="rounded-xl bg-blue-700 px-3 py-3 text-center text-xs font-bold text-white transition hover:bg-blue-800 sm:text-sm"
-                    >
-                      English Medium →
-                    </Link>
-
-                    <Link
-                      href={chapter.malayalamHref}
-                      className="rounded-xl bg-indigo-100 px-3 py-3 text-center text-xs font-bold text-indigo-800 transition hover:bg-indigo-200 dark:bg-indigo-950 dark:text-indigo-300 dark:hover:bg-indigo-900 sm:text-sm"
-                    >
-                      Malayalam Medium →
-                    </Link>
-                  </div>
+                <div className="mt-6 flex flex-wrap gap-2">
+                  {["English Medium", "Malayalam Medium", "7 Chapters"].map(
+                    (item) => (
+                      <span
+                        key={item}
+                        className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold"
+                      >
+                        {item}
+                      </span>
+                    )
+                  )}
                 </div>
               </div>
-            </div>
-          ))}
+            </section>
+
+            {/* Textbook PDFs */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+              <SectionHeading
+                label="Study Materials"
+                title="SSLC Physics Textbook PDF"
+                description="Access the official SCERT Standard X Physics textbooks. Both parts are available in English and Malayalam medium through Samagra."
+              />
+
+              <div className="grid gap-4 sm:grid-cols-2">
+                {[
+                  { part: "Part 1", chapters: "Chapters 1–4" },
+                  { part: "Part 2", chapters: "Chapters 5–7" },
+                ].map((book) => (
+                  <div
+                    key={book.part}
+                    className="rounded-xl border border-slate-200 bg-slate-50 p-4"
+                  >
+                    <div className="flex items-center gap-3">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-100 text-2xl">
+                        📘
+                      </div>
+                      <div>
+                        <h3 className="font-bold text-slate-900">
+                          Physics {book.part}
+                        </h3>
+                        <p className="text-xs text-slate-500">
+                          {book.chapters} • Standard X
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="mt-4 grid grid-cols-2 gap-2">
+                      <a
+                        href={samagraUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="rounded-lg bg-indigo-700 px-3 py-2.5 text-center text-xs font-bold text-white transition hover:bg-indigo-800"
+                      >
+                        English PDF
+                      </a>
+                      <a
+                        href={samagraUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="rounded-lg border border-indigo-200 bg-white px-3 py-2.5 text-center text-xs font-bold text-indigo-700 transition hover:bg-indigo-50"
+                      >
+                        Malayalam PDF
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <p className="mt-4 text-xs leading-5 text-slate-500">
+                Textbook links open the official Samagra portal. Select
+                Standard 10, Physics and the required medium and part.
+              </p>
+            </section>
+
+            {/* Chapter list */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+              <SectionHeading
+                label="Chapter-wise Learning"
+                title="Physics Chapters – Class 10"
+                description="Choose a chapter to access its notes, textbook-based explanations and exam preparation materials."
+              />
+
+              <div className="space-y-3">
+                {chapters.map((chapter) => (
+                  <article
+                    key={chapter.number}
+                    className="rounded-xl border border-slate-200 p-4 transition hover:border-indigo-200 hover:shadow-sm"
+                  >
+                    <div className="flex gap-3">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-xl">
+                        {chapter.icon}
+                      </div>
+
+                      <div className="min-w-0 flex-1">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="text-xs font-bold text-indigo-600">
+                            CHAPTER {chapter.number}
+                          </span>
+                          <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-600">
+                            {chapter.part}
+                          </span>
+                        </div>
+
+                        <h3 className="mt-1 font-bold leading-6 text-slate-900">
+                          {chapter.title}
+                        </h3>
+                        <p className="mt-1 text-sm font-medium text-slate-600">
+                          {chapter.malayalam}
+                        </p>
+                        <p className="mt-2 text-sm leading-6 text-slate-500">
+                          {chapter.topics}
+                        </p>
+
+                        <div className="mt-4 flex flex-wrap gap-2">
+                          <Link
+                            href={"/sslc/physics/chapter-" + chapter.number}
+                            className="rounded-lg bg-indigo-700 px-4 py-2 text-xs font-bold text-white transition hover:bg-indigo-800"
+                          >
+                            English Medium
+                          </Link>
+                          <Link
+                            href={
+                              "/sslc/physics/chapter-" +
+                              chapter.number +
+                              "-mm"
+                            }
+                            className="rounded-lg border border-indigo-200 bg-indigo-50 px-4 py-2 text-xs font-bold text-indigo-700 transition hover:bg-indigo-100"
+                          >
+                            Malayalam Medium
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+
+            {/* Important areas */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+              <SectionHeading
+                label="Exam Preparation"
+                title="Important Physics Study Areas"
+                description="Use these study areas while revising the concepts in each chapter."
+              />
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                {[
+                  {
+                    icon: "📐",
+                    title: "Ray Diagrams",
+                    description:
+                      "Practise lens diagrams, image formation and labelled representations.",
+                  },
+                  {
+                    icon: "🧮",
+                    title: "Physics Numericals",
+                    description:
+                      "Understand equations, substitute values correctly and write units.",
+                  },
+                  {
+                    icon: "⚡",
+                    title: "Electricity",
+                    description:
+                      "Revise electric power, energy, circuits and electrical applications.",
+                  },
+                  {
+                    icon: "🧲",
+                    title: "Magnetism",
+                    description:
+                      "Study magnetic fields, electromagnets and their applications.",
+                  },
+                  {
+                    icon: "🌈",
+                    title: "Light and Vision",
+                    description:
+                      "Revise refraction, dispersion, colours and vision-related concepts.",
+                  },
+                  {
+                    icon: "🔊",
+                    title: "Waves and Sound",
+                    description:
+                      "Practise wave characteristics, frequency, echo and resonance.",
+                  },
+                ].map((item) => (
+                  <div
+                    key={item.title}
+                    className="rounded-xl border border-slate-200 bg-slate-50 p-4"
+                  >
+                    <div className="flex items-center gap-2">
+                      <span className="text-xl">{item.icon}</span>
+                      <h3 className="font-bold text-slate-900">
+                        {item.title}
+                      </h3>
+                    </div>
+                    <p className="mt-2 text-sm leading-6 text-slate-600">
+                      {item.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Quick revision */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+              <SectionHeading
+                label="Quick Revision"
+                title="How to Prepare for SSLC Physics"
+              />
+
+              <ul className="space-y-3 text-sm leading-6 text-slate-700">
+                {[
+                  "Read the textbook and understand the concepts before memorising definitions.",
+                  "Practise all important diagrams with correct labels.",
+                  "Learn formulas along with their SI units and physical quantities.",
+                  "Solve numerical problems step by step.",
+                  "Revise textbook activities, observations and conclusions.",
+                  "Practise previous question papers and check your answers.",
+                ].map((tip, index) => (
+                  <li key={index} className="flex gap-3">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-xs font-bold text-indigo-700">
+                      {index + 1}
+                    </span>
+                    <span>{tip}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            {/* Related exam resources */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+              <SectionHeading
+                label="Exam Resources"
+                title="SSLC Exam Preparation Resources"
+                description="Explore additional resources for effective exam preparation."
+              />
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                {[
+                  {
+                    title: "SSLC Question Papers",
+                    description: "Previous and model examination papers.",
+                    href: "/sslc",
+                    icon: "📄",
+                  },
+                  {
+                    title: "Answer Keys",
+                    description: "Check answers and evaluate your preparation.",
+                    href: "/sslc",
+                    icon: "✅",
+                  },
+                  {
+                    title: "Video Classes",
+                    description: "Learn concepts through video lessons.",
+                    href: "https://www.youtube.com/@examfocusplus-hg7hb",
+                    icon: "▶️",
+                  },
+                  {
+                    title: "SSLC Study Materials",
+                    description: "Explore resources for all SSLC subjects.",
+                    href: "/sslc",
+                    icon: "📚",
+                  },
+                ].map((item) => (
+                  <Link
+                    key={item.title}
+                    href={item.href}
+                    className="flex items-start gap-3 rounded-xl border border-slate-200 p-4 transition hover:border-indigo-200 hover:bg-indigo-50/50"
+                  >
+                    <span className="text-2xl">{item.icon}</span>
+                    <span>
+                      <span className="block font-bold text-slate-900">
+                        {item.title}
+                      </span>
+                      <span className="mt-1 block text-sm leading-5 text-slate-500">
+                        {item.description}
+                      </span>
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {/* YouTube */}
+            <section className="overflow-hidden rounded-2xl border-2 border-red-200 bg-white shadow-sm">
+              <div className="bg-red-50 px-5 py-4">
+                <p className="text-xs font-bold uppercase tracking-wider text-red-600">
+                  Exam Focus Plus
+                </p>
+                <h2 className="mt-1 text-xl font-extrabold text-slate-900">
+                  Learn Better. Score Higher.
+                </h2>
+              </div>
+              <div className="p-5">
+                <p className="text-sm leading-6 text-slate-600">
+                  Watch educational videos, chapter explanations and exam
+                  preparation lessons on our YouTube channel.
+                </p>
+                <a
+                  href="https://www.youtube.com/@examfocusplus-hg7hb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-flex items-center gap-2 rounded-lg bg-red-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-red-700"
+                >
+                  ▶ Subscribe on YouTube
+                </a>
+              </div>
+            </section>
+          </div>
+
+          {/* Right Sidebar */}
+          <aside className="space-y-5 lg:col-span-4">
+            <SidebarCard title="Physics Chapters">
+              <div className="space-y-2">
+                {chapters.map((chapter) => (
+                  <div
+                    key={chapter.number}
+                    className="rounded-lg border border-slate-100 p-3"
+                  >
+                    <Link
+                      href={"/sslc/physics/chapter-" + chapter.number}
+                      className="flex items-start gap-2 text-sm font-semibold text-slate-800 transition hover:text-indigo-700"
+                    >
+                      <span className="text-indigo-600">
+                        {chapter.number}.
+                      </span>
+                      <span>{chapter.title}</span>
+                    </Link>
+                    <div className="mt-2 flex gap-3 pl-5 text-xs">
+                      <Link
+                        href={"/sslc/physics/chapter-" + chapter.number}
+                        className="font-semibold text-indigo-600 hover:underline"
+                      >
+                        EM
+                      </Link>
+                      <Link
+                        href={
+                          "/sslc/physics/chapter-" +
+                          chapter.number +
+                          "-mm"
+                        }
+                        className="font-semibold text-indigo-600 hover:underline"
+                      >
+                        MM
+                      </Link>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </SidebarCard>
+
+            <SidebarCard title="Other SSLC Subjects">
+              <div className="space-y-2">
+                {subjects
+                  .filter((subject) => !subject.active)
+                  .map((subject) => (
+                    <Link
+                      key={subject.name}
+                      href={subject.href}
+                      className="flex items-center justify-between rounded-lg border border-slate-100 px-3 py-3 transition hover:border-indigo-200 hover:bg-indigo-50"
+                    >
+                      <span className="flex items-center gap-3 text-sm font-semibold text-slate-800">
+                        <span className="text-xl">{subject.icon}</span>
+                        {subject.name}
+                      </span>
+                      <span className="text-indigo-600">→</span>
+                    </Link>
+                  ))}
+              </div>
+            </SidebarCard>
+
+            <SidebarCard title="Related SSLC Pages">
+              <div className="space-y-3 text-sm">
+                {[
+                  { title: "SSLC Study Materials", href: "/sslc" },
+                  { title: "SSLC Exam Updates", href: "/latest-updates" },
+                  { title: "Question Papers", href: "/sslc" },
+                  { title: "Answer Keys", href: "/sslc" },
+                  { title: "Video Classes", href: "/video-classes" },
+                ].map((item) => (
+                  <Link
+                    key={item.title}
+                    href={item.href}
+                    className="flex items-center justify-between font-medium text-slate-700 hover:text-indigo-700"
+                  >
+                    {item.title}
+                    <span className="text-indigo-500">→</span>
+                  </Link>
+                ))}
+              </div>
+            </SidebarCard>
+
+            <SidebarCard title="Official Study Resources">
+              <p className="text-sm leading-6 text-slate-600">
+                Access SCERT textbooks and digital learning resources through
+                the official Samagra education portal.
+              </p>
+              <a
+                href={samagraUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 block rounded-lg bg-indigo-700 px-4 py-3 text-center text-sm font-bold text-white transition hover:bg-indigo-800"
+              >
+                Visit Samagra Portal →
+              </a>
+            </SidebarCard>
+
+            <section className="rounded-2xl border border-red-200 bg-white p-5 shadow-sm">
+              <div className="text-xs font-bold uppercase tracking-wider text-red-600">
+                Exam Focus Plus
+              </div>
+              <h3 className="mt-2 text-lg font-extrabold text-slate-900">
+                Learn Better. Score Higher.
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-600">
+                Watch SSLC lessons and exam preparation videos.
+              </p>
+              <a
+                href="https://www.youtube.com/@examfocusplus-hg7hb"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 block rounded-lg bg-red-600 px-4 py-3 text-center text-sm font-bold text-white hover:bg-red-700"
+              >
+                ▶ Subscribe on YouTube
+              </a>
+            </section>
+
+            <section className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
+              <h3 className="font-bold text-amber-900">Physics Study Tip</h3>
+              <p className="mt-2 text-sm leading-6 text-amber-900/80">
+                Understand the concept, practise diagrams and solve numerical
+                problems regularly. Always include the correct units in your
+                answers.
+              </p>
+            </section>
+          </aside>
         </div>
 
-        <div className="mt-10 rounded-2xl border border-blue-100 bg-blue-50 p-5 dark:border-blue-900/50 dark:bg-blue-950/30">
-          <h2 className="font-bold text-slate-900 dark:text-white">
-            Learn Physics Chapter by Chapter
-          </h2>
-          <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-400">
-            Explore chapter explanations, textbook resources, important
-            questions and answers, and revision materials in your preferred
-            medium to strengthen your understanding of SSLC Physics.
+        <footer className="mt-10 border-t border-slate-200 py-7 text-center">
+          <p className="text-sm font-semibold text-slate-700">
+            Exam Focus Plus
           </p>
-        </div>
-
-        <div className="mt-8">
-          <Link
-            href="/sslc"
-            className="text-sm font-semibold text-blue-700 hover:underline dark:text-blue-400"
-          >
-            ← Back to SSLC Resources
-          </Link>
-        </div>
-      </section>
+          <p className="mt-1 text-xs text-slate-500">
+            Kerala State Syllabus Learning Portal
+          </p>
+          <p className="mt-2 text-xs text-slate-400">
+            Your Exams. Your Preparation. Your Success.
+          </p>
+        </footer>
+      </div>
     </main>
   );
 }
