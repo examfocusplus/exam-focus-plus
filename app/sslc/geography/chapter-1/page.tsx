@@ -611,9 +611,11 @@ function SectionTitle({
 function ContentCard({
   children,
   className = "",
+  id,
 }: {
   children: React.ReactNode;
   className?: string;
+  id?: string;
 }) {
   return (
     <section
