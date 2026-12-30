@@ -1,749 +1,534 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const chapterTitle = "Climatic Regions and Climate Change";
-
 export const metadata: Metadata = {
   title:
     "SSLC Geography Chapter 2 Climatic Regions and Climate Change Notes & Questions Answers | Kerala Syllabus",
   description:
-    "SSLC Geography Chapter 2 Climatic Regions and Climate Change detailed notes, important questions and answers for Kerala State Syllabus Class 10.",
+    "Study SSLC Geography Chapter 2 Climatic Regions and Climate Change. Explore important questions and answers, all eight climatic regions, climate change, global warming and textbook resources for Kerala Class 10.",
+  keywords: [
+    "SSLC Geography Chapter 2",
+    "Climatic Regions and Climate Change",
+    "SSLC Geography Questions and Answers",
+    "Kerala SSLC Geography Notes",
+    "Class 10 Geography Chapter 2",
+    "Climatic Regions",
+    "Equatorial Region",
+    "Monsoon Region",
+    "Savanna Region",
+    "Hot Desert Region",
+    "Mediterranean Region",
+    "Temperate Grasslands",
+    "Taiga Region",
+    "Tundra Region",
+    "Climate Change",
+    "Global Warming",
+    "Greenhouse Effect",
+    "Climate Refugees",
+    "Exam Focus Plus",
+  ],
   alternates: {
     canonical: "https://examfocusplus.in/sslc/geography/chapter-2",
   },
+  openGraph: {
+    title:
+      "SSLC Geography Chapter 2 – Climatic Regions and Climate Change | Exam Focus Plus",
+    description:
+      "SSLC Class 10 Geography Chapter 2 important questions and answers, climatic regions, climate change and revision materials.",
+    url: "https://examfocusplus.in/sslc/geography/chapter-2",
+    siteName: "Exam Focus Plus",
+    type: "article",
+  },
 };
 
-const textbookUrl = "https://samagra.kite.kerala.gov.in/";
-
-const topics = [
-  "Climatic Regions",
-  "Equatorial Climatic Region",
-  "Monsoon Climatic Region",
-  "Savanna Climatic Region",
-  "Hot Deserts",
-  "Mediterranean Climatic Region",
-  "Temperate Grasslands",
-  "Taiga Region",
-  "Tundra Region",
-  "Climate Change",
-  "Causes of Climate Change",
-  "Effects of Climate Change",
-  "Greenhouse Effect",
-  "Global Warming",
-  "International Initiatives",
-  "Climate Refugees",
-  "Sustainable Development",
+const textbookLinks = [
+  {
+    medium: "English Medium",
+    icon: "🇬🇧",
+    url: "https://samagra.kite.kerala.gov.in/",
+  },
 ];
 
-const concepts = [
-  "Climatic Region",
-  "Equatorial Climate",
-  "Monsoon Winds",
-  "Savanna Grasslands",
-  "Hot Deserts",
-  "Mediterranean Climate",
-  "Temperate Grasslands",
-  "Taiga Forests",
-  "Tundra Region",
-  "Climate Change",
-  "Greenhouse Effect",
-  "Global Warming",
-  "Climate Refugees",
-  "Climate Migration",
-];
-
-const questionGroups = [
+const questions = [
   {
     mark: "1 Mark",
-    questions: [
+    items: [
       {
         q: "What is a climatic region?",
-        a: "A climatic region is an area having similar climatic conditions such as temperature, rainfall, humidity and wind.",
+        a: "A climatic region is an area having similar climatic conditions such as temperature, rainfall and seasonal characteristics.",
       },
       {
-        q: "How many major climatic regions are generally identified in the world?",
-        a: "Eight major climatic regions are generally identified.",
+        q: "How many major climatic regions are commonly identified in the world?",
+        a: "Eight major climatic regions are commonly identified.",
       },
       {
         q: "Which climatic region is found near the Equator?",
-        a: "The Equatorial Climatic Region.",
+        a: "The Equatorial climatic region.",
       },
       {
-        q: "Between which latitudes is the Equatorial Climatic Region generally found?",
-        a: "Between 0° and 10° North and South latitudes.",
+        q: "Between which latitudes is the Equatorial region generally found?",
+        a: "It is generally found between 0° and 10° north and south latitudes.",
       },
       {
-        q: "What type of rainfall is common in the Equatorial Region?",
+        q: "What type of rainfall is common in the Equatorial region?",
         a: "Convectional rainfall.",
       },
       {
-        q: "Which type of forests are found in the Equatorial Region?",
-        a: "Tropical evergreen forests.",
+        q: "Which type of forests are found in the Equatorial region?",
+        a: "Dense evergreen forests.",
       },
       {
-        q: "What causes the seasonal reversal of winds in the Monsoon Region?",
-        a: "The seasonal difference in heating between land and sea causes the reversal of monsoon winds.",
+        q: "What is the main characteristic of the Monsoon region?",
+        a: "The seasonal reversal of winds and distinct wet and dry seasons.",
       },
       {
-        q: "Which direction do monsoon winds blow during summer?",
-        a: "During summer, monsoon winds generally blow from sea to land.",
+        q: "Which type of vegetation is common in the Monsoon region?",
+        a: "Tropical deciduous forests.",
       },
       {
-        q: "Which direction do monsoon winds blow during winter?",
-        a: "During winter, monsoon winds generally blow from land to sea.",
+        q: "Between which latitudes is the Savanna region generally found?",
+        a: "It is generally found between 10° and 30° north and south latitudes.",
       },
       {
-        q: "What are the grasslands of South America called?",
-        a: "They are called Campos and Llanos.",
-      },
-      {
-        q: "What are the grasslands of Africa called?",
-        a: "They are called Savannas.",
-      },
-      {
-        q: "Between which latitudes is the Savanna Region generally found?",
-        a: "Between 10° and 30° North and South latitudes.",
+        q: "What is the main vegetation of the Savanna region?",
+        a: "Tall grasses with scattered deciduous trees.",
       },
       {
         q: "What is an oasis?",
         a: "An oasis is a fertile area in a desert where water is available.",
       },
       {
-        q: "What is the main characteristic of a hot desert?",
-        a: "Very low rainfall and high temperature are the main characteristics.",
+        q: "What is the main characteristic of the Hot Desert region?",
+        a: "Very low rainfall, generally below 25 cm annually.",
       },
       {
-        q: "Which winds bring winter rainfall to the Mediterranean Region?",
+        q: "Which winds are associated with the dry conditions of many hot deserts?",
+        a: "Trade winds.",
+      },
+      {
+        q: "When does the Mediterranean region generally receive rainfall?",
+        a: "During winter.",
+      },
+      {
+        q: "Which winds bring winter rainfall to the Mediterranean region?",
         a: "Westerlies.",
       },
       {
-        q: "Name the grasslands of North America.",
-        a: "Prairies.",
+        q: "Name one temperate grassland of the world.",
+        a: "Prairies, Pampas, Veld, Steppes or Downs.",
       },
       {
-        q: "Name the grasslands of South America.",
-        a: "Pampas.",
-      },
-      {
-        q: "Which type of trees dominate the Taiga Region?",
+        q: "Which type of trees dominate the Taiga region?",
         a: "Coniferous trees.",
       },
       {
-        q: "Where is the Tundra Region mainly found?",
-        a: "It is mainly found in the areas north of the Arctic Circle.",
+        q: "Where is the Tundra region mainly found?",
+        a: "North of the Arctic Circle.",
+      },
+      {
+        q: "What is permafrost?",
+        a: "Permafrost is ground that remains frozen for a long period, usually for two or more consecutive years.",
       },
       {
         q: "What is climate change?",
-        a: "Climate change refers to long-term changes in temperature, rainfall and other climatic conditions.",
+        a: "Climate change refers to long-term changes in temperature and weather patterns.",
       },
       {
         q: "What is global warming?",
-        a: "Global warming is the gradual increase in the average temperature of the Earth's atmosphere.",
+        a: "Global warming is the long-term increase in the average temperature of the Earth's atmosphere.",
       },
       {
         q: "What is the greenhouse effect?",
-        a: "The greenhouse effect is the warming of the Earth's surface and atmosphere due to the trapping of heat by greenhouse gases.",
+        a: "The greenhouse effect is the warming of the Earth's surface and lower atmosphere due to the absorption and re-emission of heat by greenhouse gases.",
       },
       {
-        q: "Which organisation was established in 1950 to promote international cooperation in meteorology?",
-        a: "World Meteorological Organization (WMO).",
+        q: "Name one greenhouse gas.",
+        a: "Carbon dioxide, methane, nitrous oxide or water vapour.",
+      },
+      {
+        q: "What are climate refugees?",
+        a: "People who are forced to leave their homes due to climate-related environmental changes are called climate refugees.",
       },
       {
         q: "Where was the 1972 United Nations Conference on the Human Environment held?",
         a: "Stockholm, Sweden.",
       },
-      {
-        q: "In which year was the Montreal Protocol signed?",
-        a: "1987.",
-      },
-      {
-        q: "In which year was the Earth Summit held?",
-        a: "1992.",
-      },
-      {
-        q: "In which year was the Kyoto Protocol adopted?",
-        a: "1997.",
-      },
-      {
-        q: "In which year was the Paris Agreement adopted?",
-        a: "2015.",
-      },
-      {
-        q: "What are climate refugees?",
-        a: "People who are forced to leave their homes due to climate-related changes and disasters are called climate refugees.",
-      },
-      {
-        q: "What is sustainable development?",
-        a: "Sustainable development is development that meets present needs without compromising the ability of future generations to meet their needs.",
-      },
     ],
   },
   {
     mark: "2 Marks",
-    questions: [
+    items: [
       {
-        q: "What are the main features of the Equatorial Climatic Region?",
-        a: "The region experiences high temperature and heavy rainfall throughout the year. Tropical evergreen forests are widely found here.",
+        q: "Why is the Equatorial region hot and wet throughout the year?",
+        a: "The Equatorial region receives direct sunlight throughout the year. High temperatures cause intense evaporation and convectional rainfall, making the region hot and wet.",
       },
       {
-        q: "Why does the Equatorial Region receive convectional rainfall?",
-        a: "Strong solar heating causes rapid evaporation. Moist air rises, cools and condenses, resulting in convectional rainfall.",
+        q: "Mention two characteristics of the Equatorial region.",
+        a: "It has high temperature and heavy rainfall throughout the year. Dense evergreen forests are its natural vegetation.",
       },
       {
-        q: "Explain the seasonal reversal of monsoon winds.",
-        a: "During summer, land heats up faster and winds blow from sea to land. During winter, land cools faster and winds blow from land to sea.",
+        q: "What causes seasonal rainfall in the Monsoon region?",
+        a: "The seasonal reversal of winds causes changes in rainfall. Moist winds bring heavy rainfall during summer, while dry winds generally prevail during winter.",
       },
       {
-        q: "Write two features of the Monsoon Climatic Region.",
-        a: "It experiences seasonal reversal of winds. Summers are generally humid and rainy, while winters are comparatively dry.",
+        q: "Write two characteristics of the Savanna region.",
+        a: "The Savanna region has distinct wet and dry seasons. Its natural vegetation consists mainly of grasses and scattered deciduous trees.",
       },
       {
-        q: "What are the characteristics of the Savanna Region?",
-        a: "The region has extensive grasslands with scattered deciduous trees. It has distinct wet and dry seasons and supports a variety of wildlife.",
+        q: "Why is vegetation sparse in hot deserts?",
+        a: "Hot deserts receive very little rainfall and experience high temperatures. Water scarcity makes it difficult for dense vegetation to grow.",
       },
       {
-        q: "Why is population sparse in hot desert regions?",
-        a: "Very low rainfall, shortage of water and extreme climatic conditions make human settlement difficult.",
+        q: "Mention two adaptations of plants in hot deserts.",
+        a: "Many desert plants have long roots to absorb water and thick stems or leaves to store water. Some plants have reduced leaves or spines to minimise water loss.",
       },
       {
-        q: "What are the main features of the Mediterranean Climate?",
-        a: "Summers are hot and dry, while winters are mild and humid. Most rainfall occurs during winter due to the influence of Westerlies.",
+        q: "What are the climatic characteristics of the Mediterranean region?",
+        a: "The Mediterranean region has hot, dry summers and mild, humid winters. Most of its rainfall occurs during winter.",
       },
       {
-        q: "Name any four temperate grasslands of the world.",
-        a: "Prairies in North America, Pampas in South America, Veld in South Africa and Steppes in Eurasia.",
+        q: "Name any two temperate grasslands and their locations.",
+        a: "Prairies are found in North America and Pampas are found in South America. Veld is found in South Africa and Steppes in Eurasia.",
       },
       {
-        q: "What are the main economic activities in temperate grasslands?",
-        a: "Commercial grain cultivation and animal husbandry are the major economic activities.",
+        q: "Why is the Taiga region important?",
+        a: "The Taiga region has extensive coniferous forests. These forests provide timber and support lumbering and other forest-based activities.",
       },
       {
-        q: "Write two features of the Taiga Region.",
-        a: "The Taiga Region has long, cold winters and short summers. Coniferous forests are its characteristic vegetation.",
+        q: "Mention two characteristics of the Tundra region.",
+        a: "The Tundra has extremely cold winters and short, cool summers. Mosses, lichens and small shrubs are common vegetation.",
       },
       {
-        q: "Why is vegetation limited in the Tundra Region?",
-        a: "The region experiences extremely low temperatures and a very short growing season. Hence, only mosses, lichens and short shrubs can grow.",
+        q: "Differentiate between weather and climate.",
+        a: "Weather refers to the short-term condition of the atmosphere at a particular place and time. Climate is the average weather condition of a place over a long period.",
       },
       {
-        q: "Differentiate between natural and human-made causes of climate change.",
-        a: "Natural causes include volcanic eruptions and variations in solar radiation. Human-made causes include deforestation, industrialisation and the burning of fossil fuels.",
+        q: "Mention two human activities that contribute to climate change.",
+        a: "Burning fossil fuels releases greenhouse gases into the atmosphere. Deforestation and industrial activities also increase greenhouse gas emissions.",
+      },
+      {
+        q: "Write two effects of global warming.",
+        a: "Global warming causes the melting of glaciers and polar ice. It also contributes to sea-level rise and changes in rainfall patterns.",
+      },
+      {
+        q: "What is the role of forests in controlling climate change?",
+        a: "Forests absorb carbon dioxide through photosynthesis and store carbon. They help regulate temperature and maintain the balance of the atmosphere.",
+      },
+      {
+        q: "What was the importance of the Montreal Protocol?",
+        a: "The Montreal Protocol, adopted in 1987, aimed to protect the ozone layer by controlling and phasing out ozone-depleting substances.",
       },
     ],
   },
   {
     mark: "3 Marks",
-    questions: [
+    items: [
       {
-        q: "Explain the temperature and rainfall conditions of the Equatorial Region.",
-        a: "The region experiences high temperatures throughout the year. The average annual temperature is generally high with very little seasonal variation. Heavy rainfall occurs throughout the year, mainly as convectional rainfall.",
+        q: "Explain the climatic characteristics of the Equatorial region.",
+        a: "The Equatorial region lies approximately between 0° and 10° north and south latitudes. It experiences high temperatures and heavy rainfall throughout the year. Convectional rainfall and dense evergreen forests are important features of this region.",
       },
       {
-        q: "Describe the vegetation and human activities in the Monsoon Region.",
-        a: "Tropical deciduous forests are common. Agriculture is an important occupation, and crops such as rice are cultivated. Intensive subsistence agriculture is widely practised.",
+        q: "Explain the climatic characteristics of the Savanna region.",
+        a: "The Savanna region is generally found between 10° and 30° north and south latitudes. Temperatures are usually high, and rainfall is seasonal. It has distinct wet and dry seasons, with grasslands and scattered deciduous trees as its natural vegetation.",
       },
       {
-        q: "Explain the climatic conditions of the Savanna Region.",
-        a: "The region experiences temperatures generally between 21°C and 32°C. Annual rainfall ranges approximately from 25 cm to 125 cm. It has distinct wet and dry seasons.",
+        q: "Describe the characteristics of the Hot Desert region.",
+        a: "Hot deserts have very high temperatures and very low rainfall, generally below 25 cm annually. Vegetation is sparse and consists mainly of drought-resistant plants. Human settlements are limited, but oases, mining and petroleum resources support activities in some areas.",
       },
       {
-        q: "Describe the vegetation and economic activities of hot deserts.",
-        a: "Cactus, thorny shrubs and date palms are found in desert regions. Agriculture is possible around oases. Mining and petroleum extraction are important economic activities in some deserts.",
+        q: "Describe the climatic conditions of the Mediterranean region.",
+        a: "The Mediterranean region experiences hot and dry summers and mild, humid winters. Summer temperatures are generally around 20–25°C, while winter temperatures are around 10–16°C. Most rainfall occurs during winter due to the influence of the Westerlies.",
       },
       {
-        q: "Explain the climatic conditions of the Mediterranean Region.",
-        a: "Summers are dry and warm, with temperatures generally around 20°C to 25°C. Winters are humid and mild, with temperatures around 10°C to 16°C. Most rainfall occurs during winter.",
+        q: "Explain the importance of temperate grasslands.",
+        a: "Temperate grasslands support large-scale grain cultivation and animal husbandry. Their extensive grasslands are suitable for grazing livestock. Important grassland regions include Prairies, Pampas, Veld, Steppes and Downs.",
       },
       {
-        q: "Explain the characteristics of temperate grasslands.",
-        a: "Temperate grasslands are generally found between 40° and 50° latitudes. They experience short summers and long winters. Moderate rainfall supports extensive grasslands suitable for grain cultivation and animal husbandry.",
+        q: "Describe the climatic characteristics of the Taiga region.",
+        a: "The Taiga region is mainly found between 55° and 70° north latitudes. It experiences short summers and long, cold winters. Coniferous forests dominate the region, and lumbering is an important economic activity.",
       },
       {
-        q: "Describe the climatic conditions and vegetation of the Taiga Region.",
-        a: "The Taiga Region is found mainly between 55° and 70° North latitudes. It has long, severe winters and short summers. Coniferous trees such as pine and fir dominate the vegetation.",
+        q: "Explain the climatic and vegetation characteristics of the Tundra region.",
+        a: "The Tundra region lies mainly north of the Arctic Circle. It has extremely cold winters and short summers, with temperatures rarely rising much above 10°C. Mosses, lichens and small shrubs are common because the frozen ground restricts the growth of large trees.",
       },
       {
-        q: "Explain the main characteristics of the Tundra Region.",
-        a: "The Tundra Region lies mainly north of the Arctic Circle. It experiences extremely cold winters and short summers. Mosses, lichens and short shrubs are the main vegetation.",
+        q: "Differentiate between natural and human-made causes of climate change.",
+        a: "Natural causes include volcanic eruptions, variations in solar radiation and changes in the Earth's orbit. Human-made causes include burning fossil fuels, deforestation, industrial activities and emissions from agriculture and transport.",
       },
       {
-        q: "What are the major human activities responsible for climate change?",
-        a: "Burning fossil fuels releases greenhouse gases. Deforestation reduces the absorption of carbon dioxide. Industrialisation, transport and intensive agricultural activities also contribute to climate change.",
+        q: "Explain the greenhouse effect and its role in global warming.",
+        a: "Greenhouse gases such as carbon dioxide and methane absorb and re-emit heat radiated from the Earth's surface. This natural process keeps the Earth warm enough for life. Increased greenhouse gas concentrations due to human activities intensify this effect and contribute to global warming.",
       },
       {
-        q: "Explain any three effects of climate change.",
-        a: "Climate change causes rising sea levels due to melting ice. It increases the frequency and intensity of extreme weather events. It also affects agriculture, biodiversity and water availability.",
-      },
-    ],
-  },
-  {
-    mark: "4 Marks",
-    questions: [
-      {
-        q: "Compare the Equatorial and Monsoon Climatic Regions.",
-        a: "The Equatorial Region has high temperature and heavy rainfall throughout the year. The Monsoon Region experiences seasonal changes in wind direction. Equatorial rainfall is mainly convectional, whereas monsoon rainfall is associated with seasonal winds. Evergreen forests are common in the Equatorial Region, while tropical deciduous forests are common in the Monsoon Region.",
+        q: "Mention three major impacts of climate change.",
+        a: "Climate change causes rising global temperatures and melting of glaciers and polar ice. It contributes to sea-level rise and coastal flooding. It also increases the frequency or intensity of certain extreme weather events and affects agriculture and biodiversity.",
       },
       {
-        q: "Differentiate between the Savanna and Hot Desert Regions.",
-        a: "The Savanna Region receives more rainfall and supports extensive grasslands with scattered trees. Hot deserts receive very little rainfall and have sparse vegetation. Savanna regions support wildlife and pastoral activities, while desert settlements are concentrated around water sources such as oases.",
+        q: "What are climate refugees? Explain why people become climate refugees.",
+        a: "Climate refugees are people forced to leave their homes because of climate-related environmental changes. Sea-level rise, coastal erosion, floods, droughts and other extreme events can make places unsafe or unsuitable for living and farming.",
       },
       {
-        q: "Explain the greenhouse effect and global warming.",
-        a: "Greenhouse gases such as carbon dioxide, methane and nitrous oxide absorb and re-emit heat radiated from the Earth's surface. This natural process keeps the Earth warm. Increased greenhouse gas emissions due to human activities strengthen this effect and cause global warming.",
-      },
-      {
-        q: "Write a note on the major international initiatives to address climate and environmental issues.",
-        a: "The Stockholm Conference was held in 1972. The Montreal Protocol was signed in 1987. The Earth Summit was held in 1992 and the Kyoto Protocol was adopted in 1997. The Paris Agreement was adopted in 2015 to strengthen global action against climate change.",
+        q: "Explain the importance of international cooperation in addressing climate change.",
+        a: "Climate change affects countries across the world and cannot be solved by one country alone. International agreements encourage countries to reduce emissions, protect the environment and share technology. Global cooperation also supports adaptation and sustainable development.",
       },
     ],
   },
   {
-    mark: "5 Marks",
-    questions: [
+    mark: "4 / 5 Marks",
+    items: [
       {
-        q: "Describe the major climatic regions of the world and their important characteristics.",
-        a: "The Equatorial Region has high temperature and heavy rainfall throughout the year. The Monsoon Region experiences seasonal reversal of winds. The Savanna Region has grasslands and distinct wet and dry seasons. Hot deserts have high temperatures and very low rainfall. The Mediterranean Region has dry summers and humid winters. Temperate grasslands support grain farming and animal husbandry. The Taiga Region has coniferous forests and long winters. The Tundra Region has extremely cold conditions and limited vegetation.",
+        q: "Compare the eight major climatic regions of the world.",
+        a: "The Equatorial region is hot and wet throughout the year with evergreen forests. The Monsoon region has seasonal wind reversal and wet and dry seasons. The Savanna region has grasslands and scattered trees with distinct wet and dry seasons. Hot deserts have very low rainfall and sparse vegetation. The Mediterranean region has dry summers and wet winters. Temperate grasslands are suitable for grain cultivation and animal husbandry. The Taiga region has long cold winters and coniferous forests. The Tundra region has extremely cold conditions, permafrost and low-growing vegetation.",
       },
       {
-        q: "Explain the causes and effects of climate change.",
-        a: "Natural causes include volcanic eruptions and variations in solar radiation. Human activities such as burning fossil fuels, deforestation, industrialisation and agriculture increase greenhouse gas emissions. Climate change causes global warming, melting of glaciers, sea-level rise, irregular rainfall, droughts, floods and threats to biodiversity and agriculture.",
+        q: "Explain the major causes of climate change.",
+        a: "Natural causes include volcanic eruptions, variations in solar radiation and changes in the Earth's orbital characteristics. Human activities are major contributors to recent climate change. Burning coal, petroleum and natural gas releases carbon dioxide. Deforestation reduces the absorption of carbon dioxide by forests. Industrial activities, transport and agriculture release greenhouse gases such as methane and nitrous oxide. These activities increase the concentration of greenhouse gases and intensify global warming.",
       },
       {
-        q: "Explain the important measures that can be adopted for sustainable development and climate protection.",
-        a: "Renewable energy sources should be promoted to reduce dependence on fossil fuels. Forests should be protected and deforestation controlled. Energy and water should be used efficiently. Public transport and environment-friendly technologies should be encouraged. Waste should be reduced, reused and recycled. International cooperation and public awareness are also essential.",
+        q: "Explain the major consequences of climate change.",
+        a: "Climate change increases average global temperatures and causes glaciers and polar ice to melt. This contributes to rising sea levels and threatens coastal settlements. Changes in rainfall patterns can cause droughts and floods. Extreme weather events can affect human life, agriculture and infrastructure. Climate change also threatens biodiversity, natural ecosystems, water resources and food security. People living in vulnerable regions may be forced to migrate.",
+      },
+      {
+        q: "Describe the major international initiatives taken to address environmental issues and climate change.",
+        a: "The World Meteorological Organization (WMO) was established in 1950 in Geneva. The 1972 Stockholm Conference highlighted global environmental concerns. The Montreal Protocol was adopted in 1987 to protect the ozone layer. The Earth Summit held in Rio de Janeiro in 1992 promoted sustainable development. The Kyoto Protocol was adopted in 1997 to reduce greenhouse gas emissions. The Paris Agreement was adopted in 2015 to strengthen global action against climate change. The G20 Summit held in New Delhi in 2023 also discussed sustainable development and climate-related issues.",
+      },
+      {
+        q: "What is sustainable development? Explain its importance in addressing climate change.",
+        a: "Sustainable development means meeting the needs of the present without compromising the ability of future generations to meet their own needs. It encourages the responsible use of natural resources and the protection of ecosystems. Renewable energy, energy conservation, sustainable transport and afforestation help reduce greenhouse gas emissions. Sustainable agriculture and responsible consumption also reduce environmental pressure. Sustainable development supports economic progress while protecting the environment for future generations.",
       },
     ],
   },
 ];
 
-const chapterSections = [
+const chapters = [
   {
-    title: "1. Climatic Regions of the World",
-    content:
-      "The climate of the Earth is not uniform. Temperature, rainfall, humidity and wind vary from place to place. Areas having similar climatic conditions are grouped into climatic regions. The major climatic regions of the world include Equatorial, Monsoon, Savanna, Hot Desert, Mediterranean, Temperate Grasslands, Taiga and Tundra.",
-    points: [
-      "Climatic regions are identified based on common climatic characteristics.",
-      "Temperature and rainfall are important factors in determining climate.",
-      "Natural vegetation and human activities are influenced by climatic conditions.",
-    ],
+    name: "Chapter 1 – Weather and Climate",
+    href: "/sslc/geography/chapter-1",
   },
   {
-    title: "2. Equatorial Climatic Region",
-    content:
-      "The Equatorial Climatic Region is generally found between 0° and 10° North and South latitudes. The region receives direct sunlight throughout the year and experiences high temperatures. Heavy convectional rainfall occurs throughout the year. Tropical evergreen forests are the characteristic vegetation.",
-    points: [
-      "High temperature throughout the year.",
-      "Heavy rainfall throughout the year.",
-      "Convectional rainfall is common.",
-      "Tropical evergreen forests are found.",
-    ],
+    name: "Chapter 2 – Climatic Regions and Climate Change",
+    href: "/sslc/geography/chapter-2",
   },
   {
-    title: "3. Monsoon Climatic Region",
-    content:
-      "The Monsoon Climatic Region is characterised by the seasonal reversal of winds. During summer, winds blow from sea to land and bring rainfall. During winter, winds generally blow from land to sea. The region experiences humid summers and comparatively dry winters. Tropical deciduous forests are common.",
-    points: [
-      "Seasonal reversal of wind direction.",
-      "Summer winds blow from sea to land.",
-      "Winter winds blow from land to sea.",
-      "Intensive subsistence agriculture is important.",
-      "Tropical deciduous forests are common.",
-    ],
+    name: "Chapter 3 – From the Rainy Forests to the Land of Permafrost",
+    href: "/sslc/geography/chapter-3",
   },
   {
-    title: "4. Savanna Climatic Region",
-    content:
-      "The Savanna Climatic Region is generally found between 10° and 30° North and South latitudes. It has distinct wet and dry seasons. The temperature generally ranges from 21°C to 32°C and annual rainfall ranges from about 25 cm to 125 cm. Extensive grasslands with scattered deciduous trees are characteristic of this region.",
-    points: [
-      "Found between 10° and 30° latitudes.",
-      "Distinct wet and dry seasons.",
-      "Grasslands with scattered trees.",
-      "Known as Campos and Llanos in parts of South America.",
-      "Wildlife, pastoralism and dry farming are important.",
-    ],
-  },
-  {
-    title: "5. Hot Deserts",
-    content:
-      "Hot deserts are characterised by high temperatures and very low rainfall. The average temperature is around 30°C and annual rainfall is generally below 25 cm. They are often found along the western margins of continents. Cactus, thorny shrubs and palms are common plants. Oases provide water and support human settlements.",
-    points: [
-      "Very low annual rainfall.",
-      "High temperature.",
-      "Cactus and thorny shrubs are common.",
-      "Oases are important sources of water.",
-      "Mining and petroleum extraction are important activities in some deserts.",
-    ],
-  },
-  {
-    title: "6. Mediterranean Climatic Region",
-    content:
-      "The Mediterranean Climatic Region experiences hot, dry summers and mild, humid winters. Summer temperatures are generally around 20°C to 25°C, while winter temperatures range from about 10°C to 16°C. Most rainfall occurs during winter due to the influence of Westerlies. Fruit cultivation and vegetable farming are important.",
-    points: [
-      "Dry summers and humid winters.",
-      "Winter rainfall is brought by Westerlies.",
-      "Oak, pine, fir and shrubs are found.",
-      "Fruits, vegetables, citrus fruits and grapes are cultivated.",
-    ],
-  },
-  {
-    title: "7. Temperate Grasslands",
-    content:
-      "Temperate grasslands are generally found between 40° and 50° latitudes. They experience short summers and long winters. Rainfall is moderate and supports extensive grasslands. These regions are suitable for commercial grain cultivation and animal husbandry.",
-    points: [
-      "Prairies – North America.",
-      "Pampas – South America.",
-      "Veld – South Africa.",
-      "Steppes – Eurasia.",
-      "Downs – Australia.",
-      "Commercial grain farming and animal husbandry are important.",
-    ],
-  },
-  {
-    title: "8. Taiga Region",
-    content:
-      "The Taiga Region is mainly found between 55° and 70° North latitudes. It experiences long, cold winters and short summers. Summer temperatures may range from 15°C to 20°C, while winter temperatures may fall between -13°C and -25°C. Coniferous forests dominate the region.",
-    points: [
-      "Long and cold winters.",
-      "Short summers.",
-      "Coniferous forests are dominant.",
-      "Lumbering is an important economic activity.",
-    ],
-  },
-  {
-    title: "9. Tundra Region",
-    content:
-      "The Tundra Region is mainly found north of the Arctic Circle. It experiences extremely cold winters and very short summers. Winter temperatures may fall between -25°C and -40°C. Snowfall is common. Mosses, lichens and short shrubs are the main vegetation. Indigenous communities traditionally follow semi-nomadic lifestyles in some areas.",
-    points: [
-      "Located mainly north of the Arctic Circle.",
-      "Extremely cold winters.",
-      "Very short summers.",
-      "Mosses, lichens and short shrubs are common.",
-      "Traditional semi-nomadic communities are found.",
-    ],
-  },
-  {
-    title: "10. Climate Change",
-    content:
-      "Climate change refers to long-term changes in temperature, rainfall, wind patterns and other climatic conditions. Climate change may occur due to natural processes and human activities. The rapid changes taking place today are strongly influenced by human activities that increase greenhouse gas emissions.",
-    points: [
-      "Long-term changes in climatic conditions.",
-      "Can be caused by natural and human-made factors.",
-      "Human activities have accelerated recent climate change.",
-    ],
-  },
-  {
-    title: "11. Causes of Climate Change",
-    content:
-      "Climate change may be caused by natural factors such as volcanic eruptions and variations in solar radiation. Human activities such as burning fossil fuels, deforestation, industrialisation, transportation and certain agricultural practices increase greenhouse gas emissions and contribute to climate change.",
-    points: [
-      "Natural causes: volcanic eruptions and variations in solar radiation.",
-      "Human causes: burning fossil fuels and deforestation.",
-      "Industrialisation and transportation increase greenhouse gas emissions.",
-      "Agricultural activities also contribute to greenhouse gas emissions.",
-    ],
-  },
-  {
-    title: "12. Effects of Climate Change",
-    content:
-      "Climate change affects natural systems and human life. Rising temperatures cause glaciers and ice sheets to melt, contributing to sea-level rise. Changes in rainfall patterns lead to droughts and floods. Extreme weather events, biodiversity loss and threats to agriculture and water resources are also important effects.",
-    points: [
-      "Increase in global temperature.",
-      "Melting of glaciers and polar ice.",
-      "Rise in sea level.",
-      "Changes in rainfall patterns.",
-      "Droughts, floods and extreme weather events.",
-      "Threats to biodiversity and agriculture.",
-    ],
-  },
-  {
-    title: "13. Greenhouse Effect and Global Warming",
-    content:
-      "The greenhouse effect is a natural process in which greenhouse gases absorb and re-emit heat radiated from the Earth's surface. It helps maintain a temperature suitable for life. However, increased concentrations of greenhouse gases due to human activities strengthen the greenhouse effect and lead to global warming.",
-    points: [
-      "Carbon dioxide, methane and nitrous oxide are greenhouse gases.",
-      "Greenhouse gases trap heat in the atmosphere.",
-      "The natural greenhouse effect maintains Earth's temperature.",
-      "Enhanced greenhouse effect contributes to global warming.",
-    ],
-  },
-  {
-    title: "14. International Initiatives",
-    content:
-      "International cooperation is essential to address environmental problems and climate change. Several international conferences and agreements have been organised to promote environmental protection and reduce harmful emissions.",
-    points: [
-      "1950 – World Meteorological Organization (WMO) established in Geneva.",
-      "1972 – United Nations Conference on the Human Environment, Stockholm.",
-      "1987 – Montreal Protocol.",
-      "1992 – Earth Summit.",
-      "1997 – Kyoto Protocol.",
-      "2015 – Paris Agreement.",
-      "2023 – G20 Summit, New Delhi.",
-    ],
-  },
-  {
-    title: "15. Climate Refugees",
-    content:
-      "Climate change and environmental disasters can force people to leave their homes. People displaced due to climate-related events such as sea-level rise, floods, droughts and other environmental changes are commonly described as climate refugees. Climate migration creates social, economic and humanitarian challenges.",
-    points: [
-      "Climate-related disasters can displace people.",
-      "Sea-level rise threatens coastal communities.",
-      "Droughts and floods can affect livelihoods.",
-      "Climate migration creates humanitarian challenges.",
-    ],
-  },
-  {
-    title: "16. Sustainable Development",
-    content:
-      "Sustainable development aims to meet the needs of the present without compromising the ability of future generations to meet their own needs. Protecting natural resources, reducing pollution, conserving forests and adopting renewable energy are important steps towards sustainable development.",
-    points: [
-      "Promote renewable energy.",
-      "Protect forests and biodiversity.",
-      "Use water and energy efficiently.",
-      "Reduce, reuse and recycle waste.",
-      "Encourage environment-friendly transportation.",
-      "Promote public awareness and international cooperation.",
-    ],
+    name: "Chapter 4 – Consumer: Rights and Protection",
+    href: "/sslc/geography/chapter-4",
   },
 ];
 
-function SectionTitle({
-  children,
-  id,
-}: {
-  children: React.ReactNode;
-  id?: string;
-}) {
-  return (
-    <h2
-      id={id}
-      className="mb-4 scroll-mt-24 text-xl font-bold text-slate-900 dark:text-white sm:text-2xl"
-    >
-      {children}
-    </h2>
-  );
-}
+const topics = [
+  "Climatic Regions",
+  "Equatorial Region",
+  "Monsoon Region",
+  "Savanna Region",
+  "Hot Desert Region",
+  "Mediterranean Region",
+  "Temperate Grasslands",
+  "Taiga Region",
+  "Tundra Region",
+  "Climate Change",
+  "Natural Causes",
+  "Human-made Causes",
+  "Greenhouse Effect",
+  "Global Warming",
+  "Climate Refugees",
+  "Sustainable Development",
+  "International Initiatives",
+];
 
-function ContentCard({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function GeographyChapterTwoPage() {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
-      {children}
-    </div>
-  );
-}
-
-function SidebarCard({
-  title,
-  children,
-}: {
-  title: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-      <h3 className="mb-3 font-bold text-slate-900 dark:text-white">
-        {title}
-      </h3>
-      {children}
-    </div>
-  );
-}
-
-export default function GeographyChapter2Page() {
-  const totalQuestions = questionGroups.reduce(
-    (total, group) => total + group.questions.length,
-    0
-  );
-
-  return (
-    <main className="min-h-screen bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-200">
-      <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
-        <nav className="mb-5 flex flex-wrap items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
-          <Link href="/" className="hover:text-blue-600">
+    <main className="min-h-screen bg-slate-50 px-3 py-5 text-slate-800 dark:bg-gray-950 dark:text-gray-100 sm:px-6 sm:py-7">
+      <div className="mx-auto max-w-6xl">
+        {/* Breadcrumb */}
+        <nav className="mb-4 flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500 sm:text-sm">
+          <Link href="/" className="text-blue-700 hover:underline dark:text-blue-400">
             Home
           </Link>
           <span>/</span>
-          <Link href="/sslc" className="hover:text-blue-600">
+          <Link href="/sslc" className="text-blue-700 hover:underline dark:text-blue-400">
             SSLC
           </Link>
           <span>/</span>
-          <Link href="/sslc/geography" className="hover:text-blue-600">
+          <Link
+            href="/sslc/geography"
+            className="text-blue-700 hover:underline dark:text-blue-400"
+          >
             Geography
           </Link>
           <span>/</span>
-          <span className="font-medium text-blue-700 dark:text-blue-400">
+          <span className="font-semibold text-slate-800 dark:text-gray-200">
             Chapter 2
           </span>
         </nav>
 
-        <div className="mb-7 overflow-hidden rounded-3xl bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 p-6 text-white shadow-lg sm:p-8">
-          <div className="max-w-3xl">
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-blue-200">
-              Kerala State Syllabus · SSLC Geography
-            </p>
-            <h1 className="mb-4 text-2xl font-extrabold leading-tight sm:text-4xl">
-              Chapter 2 – {chapterTitle}
-            </h1>
-            <p className="max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
-              Complete chapter notes, important concepts and exam-oriented
-              questions and answers for Class 10 SSLC Geography.
-            </p>
-            <div className="mt-6 flex flex-wrap gap-2">
-              <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold">
-                Study Notes
-              </span>
-              <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold">
-                {totalQuestions}+ Questions
-              </span>
-              <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold">
-                Exam Preparation
-              </span>
-            </div>
-          </div>
-        </div>
-
         <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
           <div className="space-y-6 lg:col-span-8">
-            <ContentCard>
-              <SectionTitle>Textbook PDF</SectionTitle>
-              <p className="mb-4 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                Access the official SCERT textbook through the Samagra
-                education portal.
-              </p>
-              <div className="grid gap-3 sm:grid-cols-2">
-                <a
-                  href={textbookUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-blue-200 bg-blue-50 p-4 transition hover:border-blue-400 dark:border-blue-900 dark:bg-blue-950/40"
-                >
-                  <div>
-                    <p className="font-bold text-blue-900 dark:text-blue-200">
-                      English Medium
-                    </p>
-                    <p className="mt-1 text-xs text-blue-700 dark:text-blue-300">
-                      View textbook
-                    </p>
-                  </div>
-                  <span className="text-xl">📘</span>
-                </a>
-                <a
-                  href={textbookUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-indigo-200 bg-indigo-50 p-4 transition hover:border-indigo-400 dark:border-indigo-900 dark:bg-indigo-950/40"
-                >
-                  <div>
-                    <p className="font-bold text-indigo-900 dark:text-indigo-200">
-                      Malayalam Medium
-                    </p>
-                    <p className="mt-1 text-xs text-indigo-700 dark:text-indigo-300">
-                      View textbook
-                    </p>
-                  </div>
-                  <span className="text-xl">📗</span>
-                </a>
+            {/* Hero */}
+            <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-950 via-blue-800 to-indigo-700 px-5 py-8 text-white shadow-lg sm:px-9 sm:py-10">
+              <div className="absolute -right-3 -top-5 text-8xl opacity-10 sm:text-9xl">
+                🌍
               </div>
-            </ContentCard>
+              <div className="relative">
+                <p className="mb-2 inline-block rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold tracking-widest text-blue-100">
+                  SSLC GEOGRAPHY · CLASS 10
+                </p>
+                <h1 className="max-w-2xl text-3xl font-extrabold leading-tight sm:text-4xl">
+                  Chapter 2 – Climatic Regions and Climate Change
+                </h1>
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-blue-100 sm:text-base">
+                  Study materials for Kerala SSLC Class 10 Geography Chapter 2.
+                  Explore the eight major climatic regions of the world, their
+                  climate and vegetation, climate change, global warming,
+                  greenhouse effect and international initiatives.
+                </p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    Important Questions & Answers
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    English Medium
+                  </span>
+                  <span className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold">
+                    Kerala State Syllabus
+                  </span>
+                </div>
+              </div>
+            </section>
 
-            <ContentCard>
-              <SectionTitle>Chapter Overview</SectionTitle>
-              <p className="text-sm leading-7 text-slate-700 dark:text-slate-300">
-                Climate varies from one region to another. Temperature,
-                rainfall and other atmospheric conditions determine the
-                characteristics of different climatic regions. This chapter
-                discusses the major climatic regions of the world, climate
-                change, its causes and effects, international initiatives and
-                the importance of sustainable development.
-              </p>
-              <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                {topics.map((topic, index) => (
-                  <a
-                    key={topic}
-                    href={"#topic-" + (index + 1)}
-                    className="flex items-center gap-3 rounded-xl bg-slate-50 p-3 text-sm font-medium text-slate-700 transition hover:bg-blue-50 hover:text-blue-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+            {/* Textbook PDFs */}
+            <section
+              id="textbook"
+              className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <div className="mb-5">
+                <p className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                  SCERT Class 10 Textbook
+                </p>
+                <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                  Climatic Regions and Climate Change – Geography Textbook PDF
+                </h2>
+                <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-gray-400">
+                  Access the Kerala Class 10 Geography textbook through the
+                  official Samagra educational portal.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {textbookLinks.map((book) => (
+                  <div
+                    key={book.medium}
+                    className="rounded-xl border border-blue-100 bg-blue-50 p-4 dark:border-gray-700 dark:bg-gray-800"
                   >
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-xs font-bold text-blue-700 dark:bg-blue-900 dark:text-blue-200">
-                      {index + 1}
-                    </span>
-                    {topic}
-                  </a>
+                    <div className="flex items-center gap-3">
+                      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-2xl shadow-sm dark:bg-gray-700">
+                        {book.icon}
+                      </span>
+                      <div>
+                        <h3 className="font-bold text-slate-900 dark:text-white">
+                          {book.medium}
+                        </h3>
+                        <p className="text-xs text-slate-500 dark:text-gray-400">
+                          Geography · Standard X
+                        </p>
+                      </div>
+                    </div>
+                    <div className="mt-4 grid grid-cols-2 gap-2">
+                      <a
+                        href={book.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-center gap-1 rounded-lg border border-blue-700 bg-white px-3 py-2.5 text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:border-blue-500 dark:bg-gray-900 dark:text-blue-300 dark:hover:bg-gray-700"
+                      >
+                        <span>👁️</span> View PDF
+                      </a>
+                      <a
+                        href={book.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-center gap-1 rounded-lg bg-blue-700 px-3 py-2.5 text-sm font-bold text-white transition hover:bg-blue-800"
+                      >
+                        <span>⬇️</span> Open Portal
+                      </a>
+                    </div>
+                  </div>
                 ))}
               </div>
-            </ContentCard>
-
-            {chapterSections.map((section, index) => (
-              <ContentCard key={section.title}>
-                <SectionTitle id={"topic-" + (index + 1)}>
-                  {section.title}
-                </SectionTitle>
-                <p className="text-sm leading-7 text-slate-700 dark:text-slate-300">
-                  {section.content}
-                </p>
-                <div className="mt-4 rounded-xl bg-blue-50 p-4 dark:bg-blue-950/30">
-                  <h3 className="mb-3 text-sm font-bold text-blue-900 dark:text-blue-200">
-                    Key Points
-                  </h3>
-                  <ul className="space-y-2">
-                    {section.points.map((point) => (
-                      <li
-                        key={point}
-                        className="flex gap-2 text-sm leading-6 text-slate-700 dark:text-slate-300"
-                      >
-                        <span className="mt-1 text-blue-600">●</span>
-                        <span>{point}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </ContentCard>
-            ))}
-
-            <ContentCard>
-              <SectionTitle>Important Questions and Answers</SectionTitle>
-              <p className="mb-5 text-sm leading-6 text-slate-600 dark:text-slate-400">
-                Important questions arranged according to marks for SSLC
-                examination preparation.
+              <p className="mt-3 text-xs leading-5 text-slate-500 dark:text-gray-500">
+                Textbook resources are available through the Samagra portal
+                maintained by KITE, Kerala.
               </p>
-              <div className="space-y-5">
-                {questionGroups.map((group) => (
+            </section>
+
+            {/* Important Questions and Answers */}
+            <section
+              id="important-questions"
+              className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6"
+            >
+              <div className="mb-5">
+                <p className="text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-400">
+                  Chapter-wise Study Material
+                </p>
+                <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
+                  Climatic Regions and Climate Change – Important Questions and Answers
+                </h2>
+                <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-gray-400">
+                  Practise important SSLC Geography questions based on the
+                  climatic regions of the world, climate change, global warming
+                  and environmental protection.
+                </p>
+              </div>
+
+              <div className="mb-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {[
+                  ["25", "1 Mark"],
+                  ["15", "2 Marks"],
+                  ["12", "3 Marks"],
+                  ["5", "4 / 5 Marks"],
+                ].map(([number, label]) => (
                   <div
-                    key={group.mark}
-                    className="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800"
+                    key={label}
+                    className="rounded-xl bg-blue-50 p-3 text-center dark:bg-gray-800"
                   >
-                    <div className="flex items-center justify-between gap-3 bg-gradient-to-r from-indigo-950 to-indigo-800 px-4 py-3 text-white">
-                      <h3 className="font-bold">{group.mark} Questions</h3>
-                      <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">
-                        {group.questions.length} Questions
-                      </span>
-                    </div>
-                    <div className="divide-y divide-slate-100 dark:divide-slate-800">
-                      {group.questions.map((item, index) => (
+                    <p className="text-2xl font-extrabold text-blue-800 dark:text-blue-300">
+                      {number}
+                    </p>
+                    <p className="mt-1 text-xs font-semibold text-slate-600 dark:text-gray-400">
+                      {label}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="space-y-4">
+                {questions.map((group) => (
+                  <div key={group.mark}>
+                    <h3 className="mb-2 rounded-lg bg-slate-100 px-3 py-2 text-sm font-extrabold text-slate-800 dark:bg-gray-800 dark:text-gray-100">
+                      {group.mark}
+                    </h3>
+                    <div className="space-y-2">
+                      {group.items.map((item, index) => (
                         <details
                           key={item.q}
-                          className="group bg-white dark:bg-slate-900"
+                          className="group rounded-xl border border-slate-200 bg-white dark:border-gray-700 dark:bg-gray-900"
                         >
-                          <summary className="flex cursor-pointer list-none items-start gap-3 p-4">
-                            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-indigo-50 text-xs font-bold text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
+                          <summary className="flex cursor-pointer list-none items-start gap-3 p-3.5 text-sm font-semibold text-slate-800 marker:hidden dark:text-gray-100">
+                            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-blue-100 text-xs font-extrabold text-blue-800 dark:bg-blue-950 dark:text-blue-300">
                               {index + 1}
                             </span>
-                            <span className="flex-1 text-sm font-semibold leading-6 text-slate-800 dark:text-slate-200">
-                              {item.q}
-                            </span>
-                            <span className="text-lg text-indigo-600 transition group-open:rotate-180">
-                             ⌄
+                            <span className="flex-1 leading-6">{item.q}</span>
+                            <span className="ml-2 text-blue-700 transition group-open:rotate-180 dark:text-blue-400">
+                              ▼
                             </span>
                           </summary>
-                          <div className="border-t border-slate-100 bg-slate-50 px-4 py-4 pl-14 dark:border-slate-800 dark:bg-slate-950/50">
-                            <p className="text-sm leading-7 text-slate-700 dark:text-slate-300">
-                              <strong className="text-indigo-700 dark:text-indigo-300">
-                                Answer:{" "}
-                              </strong>
-                              {item.a}
-                            </p>
+                          <div className="border-t border-slate-100 px-4 py-3 text-sm leading-7 text-slate-700 dark:border-gray-800 dark:text-gray-300">
+                            <span className="font-bold text-blue-800 dark:text-blue-300">
+                              Answer:{" "}
+                            </span>
+                            {item.a}
                           </div>
                         </details>
                       ))}
@@ -751,198 +536,242 @@ export default function GeographyChapter2Page() {
                   </div>
                 ))}
               </div>
-            </ContentCard>
+            </section>
 
-            <ContentCard>
-              <SectionTitle>Chapter Navigation</SectionTitle>
-              <div className="grid gap-3 sm:grid-cols-2">
-                <Link
-                  href="/sslc/geography/chapter-1"
-                  className="rounded-xl border border-slate-200 p-4 transition hover:border-blue-400 hover:bg-blue-50 dark:border-slate-700 dark:hover:bg-slate-800"
-                >
-                  <p className="mb-1 text-xs font-semibold text-slate-500">
-                    Previous Chapter
-                  </p>
-                  <p className="font-bold text-slate-900 dark:text-white">
-                    Chapter 1 – Weather and Climate
-                  </p>
-                </Link>
-                <Link
-                  href="/sslc/geography"
-                  className="rounded-xl border border-slate-200 p-4 transition hover:border-blue-400 hover:bg-blue-50 dark:border-slate-700 dark:hover:bg-slate-800"
-                >
-                  <p className="mb-1 text-xs font-semibold text-slate-500">
-                    Subject
-                  </p>
-                  <p className="font-bold text-slate-900 dark:text-white">
-                    All Geography Chapters
-                  </p>
-                </Link>
-              </div>
-            </ContentCard>
-
-            <div className="rounded-2xl border-2 border-red-200 bg-white p-5 text-center dark:border-red-900 dark:bg-slate-900">
-              <div className="mb-2 text-2xl">▶️</div>
-              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-                Exam Focus Plus – Video Classes
+            {/* Chapter Notes */}
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900 sm:p-6">
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                About SSLC Geography Chapter 2 – Climatic Regions and Climate Change
               </h2>
-              <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-slate-600 dark:text-slate-400">
-                Watch exam-oriented lessons, important questions and study
-                materials on our YouTube channel.
+              <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-gray-400">
+                This chapter introduces the major climatic regions of the
+                world and explains how temperature, rainfall, winds and
+                vegetation differ from one region to another. It discusses
+                eight major climatic regions: Equatorial, Monsoon, Savanna,
+                Hot Desert, Mediterranean, Temperate Grasslands, Taiga and
+                Tundra. Each region has distinctive climatic conditions,
+                natural vegetation and human activities.
               </p>
-              <a
-                href="https://www.youtube.com/@examfocusplus-hg7hb"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-flex rounded-full bg-red-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-red-700"
-              >
-                Subscribe on YouTube
-              </a>
-            </div>
-          </div>
+              <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-gray-400">
+                The chapter also examines climate change, its natural and
+                human-made causes, and its effects on the environment and
+                human life. The greenhouse effect and global warming are
+                important concepts. International initiatives such as the
+                Stockholm Conference, Montreal Protocol, Earth Summit, Kyoto
+                Protocol and Paris Agreement highlight the importance of
+                global cooperation.
+              </p>
 
-          <aside className="space-y-5 lg:col-span-4">
-            <SidebarCard title="Chapter at a Glance">
-              <div className="space-y-3 text-sm">
-                <div className="flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800">
-                  <span className="text-slate-500">Subject</span>
-                  <strong>Geography</strong>
-                </div>
-                <div className="flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800">
-                  <span className="text-slate-500">Class</span>
-                  <strong>SSLC – Class 10</strong>
-                </div>
-                <div className="flex items-center justify-between border-b border-slate-100 pb-3 dark:border-slate-800">
-                  <span className="text-slate-500">Chapter</span>
-                  <strong>02</strong>
-                </div>
-                <div className="flex items-center justify-between">
-                  <span className="text-slate-500">Questions</span>
-                  <strong>{totalQuestions}</strong>
-                </div>
-              </div>
-            </SidebarCard>
-
-            <SidebarCard title="Chapter Contents">
-              <ul className="space-y-2">
-                {topics.map((topic, index) => (
-                  <li key={topic}>
-                    <a
-                      href={"#topic-" + (index + 1)}
-                      className="flex gap-2 text-sm leading-6 text-slate-600 transition hover:text-blue-700 dark:text-slate-400 dark:hover:text-blue-300"
-                    >
-                      <span className="font-semibold text-blue-600">
-                        {index + 1}.
-                      </span>
-                      {topic}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </SidebarCard>
-
-            <SidebarCard title="Key Concepts">
-              <div className="flex flex-wrap gap-2">
-                {concepts.map((concept) => (
-                  <span
-                    key={concept}
-                    className="rounded-full bg-blue-50 px-3 py-2 text-xs font-medium text-blue-800 dark:bg-blue-950 dark:text-blue-200"
+              <h3 className="mt-5 font-bold text-slate-900 dark:text-white">
+                Major Climatic Regions
+              </h3>
+              <div className="mt-3 space-y-3">
+                {[
+                  {
+                    name: "1. Equatorial Region",
+                    detail:
+                      "Found near the Equator. High temperature, heavy convectional rainfall and dense evergreen forests are its main features.",
+                  },
+                  {
+                    name: "2. Monsoon Region",
+                    detail:
+                      "Characterised by seasonal reversal of winds, humid summers, relatively dry winters and tropical deciduous forests.",
+                  },
+                  {
+                    name: "3. Savanna Region",
+                    detail:
+                      "Tropical grassland region with distinct wet and dry seasons, tall grasses and scattered deciduous trees.",
+                  },
+                  {
+                    name: "4. Hot Desert Region",
+                    detail:
+                      "Receives very little rainfall. Sparse drought-resistant vegetation and oases are important features.",
+                  },
+                  {
+                    name: "5. Mediterranean Region",
+                    detail:
+                      "Has hot, dry summers and mild, wet winters. Fruit cultivation and other Mediterranean agriculture are important.",
+                  },
+                  {
+                    name: "6. Temperate Grasslands",
+                    detail:
+                      "Extensive grasslands with seasonal temperature variations. Grain cultivation and animal husbandry are common.",
+                  },
+                  {
+                    name: "7. Taiga Region",
+                    detail:
+                      "A cold climatic region with long winters, short summers and extensive coniferous forests.",
+                  },
+                  {
+                    name: "8. Tundra Region",
+                    detail:
+                      "Extremely cold region north of the Arctic Circle, with permafrost, mosses, lichens and small shrubs.",
+                  },
+                ].map((region) => (
+                  <div
+                    key={region.name}
+                    className="rounded-xl border border-slate-200 p-3 dark:border-gray-700"
                   >
-                    {concept}
+                    <h4 className="text-sm font-bold text-slate-900 dark:text-white">
+                      {region.name}
+                    </h4>
+                    <p className="mt-1 text-sm leading-6 text-slate-600 dark:text-gray-400">
+                      {region.detail}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <h3 className="mt-5 font-bold text-slate-900 dark:text-white">
+                Climate Change
+              </h3>
+              <p className="mt-2 text-sm leading-7 text-slate-600 dark:text-gray-400">
+                Climate change refers to long-term changes in the Earth's
+                temperature and weather patterns. Natural factors and human
+                activities can influence the climate. The increased use of
+                fossil fuels, deforestation, industrialisation and transport
+                release greenhouse gases into the atmosphere. These gases
+                intensify the greenhouse effect and contribute to global
+                warming.
+              </p>
+
+              <h3 className="mt-5 font-bold text-slate-900 dark:text-white">
+                Greenhouse Effect and Global Warming
+              </h3>
+              <p className="mt-2 text-sm leading-7 text-slate-600 dark:text-gray-400">
+                Greenhouse gases absorb and re-emit heat radiated by the
+                Earth's surface. The natural greenhouse effect helps maintain
+                a temperature suitable for life. However, the increased
+                concentration of greenhouse gases strengthens this effect and
+                raises the average global temperature.
+              </p>
+
+              <h3 className="mt-5 font-bold text-slate-900 dark:text-white">
+                International Initiatives
+              </h3>
+              <div className="mt-3 space-y-2">
+                {[
+                  ["1950", "Establishment of the World Meteorological Organization (WMO), Geneva."],
+                  ["1972", "United Nations Conference on the Human Environment, Stockholm."],
+                  ["1987", "Montreal Protocol to protect the ozone layer."],
+                  ["1992", "Earth Summit held in Rio de Janeiro."],
+                  ["1997", "Kyoto Protocol adopted to address greenhouse gas emissions."],
+                  ["2015", "Paris Agreement adopted to strengthen global climate action."],
+                  ["2023", "G20 Summit held in New Delhi, with discussions on sustainable development and climate action."],
+                ].map(([year, event]) => (
+                  <div
+                    key={year}
+                    className="flex gap-3 rounded-lg bg-blue-50 p-3 dark:bg-gray-800"
+                  >
+                    <span className="shrink-0 font-extrabold text-blue-800 dark:text-blue-300">
+                      {year}
+                    </span>
+                    <p className="text-sm leading-6 text-slate-700 dark:text-gray-300">
+                      {event}
+                    </p>
+                  </div>
+                ))}
+              </div>
+
+              <h3 className="mt-5 font-bold text-slate-900 dark:text-white">
+                Important Topics
+              </h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {topics.map((topic) => (
+                  <span
+                    key={topic}
+                    className="rounded-full border border-blue-100 bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-800 dark:border-gray-700 dark:bg-gray-800 dark:text-blue-300"
+                  >
+                    {topic}
                   </span>
                 ))}
               </div>
-            </SidebarCard>
+            </section>
 
-            <SidebarCard title="Important Climate Facts">
-              <ul className="space-y-3 text-sm leading-6 text-slate-700 dark:text-slate-300">
-                <li>
-                  <strong>Equatorial:</strong> 0°–10° North and South.
-                </li>
-                <li>
-                  <strong>Savanna:</strong> 10°–30° North and South.
-                </li>
-                <li>
-                  <strong>Temperate Grasslands:</strong> 40°–50° latitudes.
-                </li>
-                <li>
-                  <strong>Taiga:</strong> 55°–70° North.
-                </li>
-                <li>
-                  <strong>Tundra:</strong> Mainly north of the Arctic Circle.
-                </li>
-                <li>
-                  <strong>Hot Deserts:</strong> Annual rainfall generally below
-                  25 cm.
-                </li>
-              </ul>
-            </SidebarCard>
+            {/* Navigation */}
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <Link
+                href="/sslc/geography/chapter-1"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-bold text-slate-700 transition hover:bg-slate-100 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:bg-gray-800"
+              >
+                ← Previous Chapter
+              </Link>
+              <Link
+                href="/sslc/geography/chapter-3"
+                className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-4 py-3 text-sm font-bold text-white transition hover:bg-blue-800"
+              >
+                Next Chapter →
+              </Link>
+            </div>
+          </div>
 
-            <SidebarCard title="International Initiatives">
-              <ul className="space-y-3 text-sm">
-                {[
-                  ["1950", "WMO"],
-                  ["1972", "Stockholm Conference"],
-                  ["1987", "Montreal Protocol"],
-                  ["1992", "Earth Summit"],
-                  ["1997", "Kyoto Protocol"],
-                  ["2015", "Paris Agreement"],
-                  ["2023", "G20 Summit – New Delhi"],
-                ].map(([year, event]) => (
-                  <li
-                    key={year}
-                    className="flex items-start gap-3 border-b border-slate-100 pb-2 last:border-0 dark:border-slate-800"
-                  >
-                    <span className="rounded-md bg-indigo-50 px-2 py-1 text-xs font-bold text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
-                      {year}
-                    </span>
-                    <span className="pt-1 text-slate-700 dark:text-slate-300">
-                      {event}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </SidebarCard>
-
-            <SidebarCard title="All Geography Chapters">
-              <div className="space-y-2">
-                <Link
-                  href="/sslc/geography/chapter-1"
-                  className="block rounded-lg bg-slate-50 p-3 text-sm font-medium transition hover:bg-blue-50 hover:text-blue-700 dark:bg-slate-800 dark:hover:bg-slate-700"
+          {/* Sidebar */}
+          <aside className="space-y-5 lg:col-span-4">
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                Chapter Resources
+              </h2>
+              <p className="mt-1 text-xs leading-5 text-slate-500 dark:text-gray-400">
+                Quick access to Climatic Regions and Climate Change study materials.
+              </p>
+              <div className="mt-4 space-y-2">
+                <a
+                  href="#important-questions"
+                  className="flex items-center justify-between rounded-lg bg-blue-50 px-3 py-3 text-sm font-bold text-blue-800 transition hover:bg-blue-100 dark:bg-gray-800 dark:text-blue-300 dark:hover:bg-gray-700"
                 >
-                  Chapter 1 – Weather and Climate
-                </Link>
-                <Link
-                  href="/sslc/geography/chapter-2"
-                  className="block rounded-lg bg-blue-50 p-3 text-sm font-bold text-blue-800 dark:bg-blue-950 dark:text-blue-200"
+                  Important Questions & Answers <span>→</span>
+                </a>
+                <a
+                  href="#textbook"
+                  className="flex items-center justify-between rounded-lg bg-slate-50 px-3 py-3 text-sm font-bold text-slate-700 transition hover:bg-slate-100 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
                 >
-                  Chapter 2 – Climatic Regions and Climate Change
-                </Link>
+                  Textbook PDF <span>→</span>
+                </a>
               </div>
-            </SidebarCard>
+            </section>
 
-            <SidebarCard title="Quick Revision">
-              <ul className="space-y-2 text-sm leading-6 text-slate-700 dark:text-slate-300">
-                <li>• Learn the latitudinal extent of climatic regions.</li>
-                <li>• Study the rainfall and temperature characteristics.</li>
-                <li>• Remember the names of major grasslands.</li>
-                <li>• Understand natural and human-made causes of climate change.</li>
-                <li>• Study the greenhouse effect and global warming.</li>
-                <li>• Remember important international initiatives and years.</li>
-              </ul>
-            </SidebarCard>
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+                Geography Chapters
+              </h2>
+              <p className="mt-1 text-xs leading-5 text-slate-500 dark:text-gray-400">
+                Explore all SSLC Geography chapters.
+              </p>
+              <div className="mt-3 space-y-1">
+                {chapters.map((chapter) => (
+                  <Link
+                    key={chapter.name}
+                    href={chapter.href}
+                    className="flex items-start justify-between gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-800 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-blue-300"
+                  >
+                    <span>{chapter.name}</span>
+                    <span className="shrink-0">→</span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            <section className="rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-700 p-5 text-white shadow-sm">
+              <p className="text-xs font-bold uppercase tracking-widest text-blue-200">
+                Exam Focus Plus
+              </p>
+              <h2 className="mt-2 text-lg font-extrabold">
+                Learn. Practise. Succeed.
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-blue-100">
+                Find Kerala syllabus study materials, SSLC question papers,
+                answer keys and educational resources in one place.
+              </p>
+              <Link
+                href="/"
+                className="mt-4 inline-flex rounded-lg bg-white px-4 py-2.5 text-sm font-bold text-blue-900 transition hover:bg-blue-50"
+              >
+                Explore Website →
+              </Link>
+            </section>
           </aside>
         </div>
       </div>
-
-      <footer className="mt-12 border-t border-slate-200 bg-white px-4 py-7 text-center dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-sm font-semibold text-slate-700 dark:text-slate-300">
-          © {new Date().getFullYear()} Exam Focus Plus. All rights reserved.
-        </p>
-        <p className="mt-1 text-xs text-slate-500">
-          SSLC Geography Study Materials - Kerala State Syllabus
-        </p>
-      </footer>
     </main>
   );
 }
