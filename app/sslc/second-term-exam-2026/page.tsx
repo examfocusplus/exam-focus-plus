@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     "SSLC Second Term Exam Question Papers & Answer Keys 2026 | Kerala Syllabus",
   description:
     "Download Kerala SSLC Second Term Christmas Exam 2026 question papers and answer keys for Classes 10, 9, 8, 7, 6 and 5. Subject-wise PDF question papers, answer keys, exam timetable, portions and previous year question papers.",
-      keywords: [
+  keywords: [
     "SSLC Second Term Exam 2026",
     "sslc christmas exam question paper 2026",
     "sslc christmas exam answer key 2026",
@@ -499,7 +499,7 @@ function ClassPaperSection({
       className="mb-10 scroll-mt-24"
     >
       <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-        <div className="flex w-full flex-col justify-between gap-4 rounded-2xl bg-gradient-to-r from-indigo-950 via-blue-800 to-blue-700 p-5 text-white sm:flex-row sm:items-center sm:p-6 lg:max-w-2xl">
+        <div className="flex w-full flex-col justify-between gap-3 rounded-2xl bg-gradient-to-r from-blue-950 via-blue-800 to-blue-700 p-4 text-white sm:flex-row sm:items-center sm:p-5 lg:max-w-2xl">
           <div>
             <div className="mb-2 flex flex-wrap items-center gap-2">
               <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1 text-xs font-bold">
@@ -510,22 +510,22 @@ function ClassPaperSection({
               </span>
             </div>
 
-            <h2 className="text-2xl font-extrabold sm:text-3xl">
+            <h2 className="text-xl font-extrabold leading-tight sm:text-2xl">
               {label} Question Papers & Answer Keys
             </h2>
 
-            <p className="mt-1 text-sm font-medium text-blue-100">
+            <p className="mt-1 text-xs font-medium text-blue-100 sm:text-sm">
               {malayalam}
             </p>
 
-            <p className="mt-2 max-w-2xl text-sm leading-6 text-blue-100">
+            <p className="mt-2 max-w-2xl text-xs leading-5 text-blue-100 sm:text-sm sm:leading-6">
               {description}
             </p>
           </div>
 
           <Link
             href={buttonLink}
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-white/40 bg-white px-4 py-3 text-sm font-bold text-blue-800 shadow-sm transition hover:bg-blue-50"
+            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-white/40 bg-white px-3 py-2.5 text-xs font-bold text-blue-800 shadow-sm transition hover:bg-blue-50 sm:px-4 sm:text-sm"
           >
             {buttonText}
             <span>→</span>
@@ -783,71 +783,71 @@ export default function SecondTermExamPage() {
           </span>
         </nav>
 
-        <div className="mb-8 w-full max-w-2xl overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-950 via-blue-800 to-blue-700 px-5 py-9 text-white shadow-lg sm:px-9 sm:py-12">
+        <div className="mb-7 w-full max-w-2xl overflow-hidden rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-blue-700 px-5 py-5 text-white shadow-lg sm:px-7 sm:py-7">
           <div className="max-w-4xl">
-            <div className="mb-4 flex flex-wrap gap-2">
-              <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1.5 text-xs font-bold tracking-wide text-white">
+            <div className="mb-3 flex flex-wrap gap-2">
+              <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1 text-xs font-bold tracking-wide text-white">
                 KERALA STATE SYLLABUS
               </span>
-              <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1.5 text-xs font-bold text-white">
+              <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1 text-xs font-bold text-white">
                 CHRISTMAS EXAM 2026
               </span>
             </div>
 
-            <h1 className="text-3xl font-black leading-tight tracking-tight sm:text-4xl lg:text-5xl">
+            <h1 className="text-2xl font-black leading-tight tracking-tight sm:text-3xl lg:text-4xl">
               SSLC SECOND TERM EXAM QUESTION PAPERS & ANSWER KEYS 2026
             </h1>
 
-            <p className="mt-4 max-w-3xl text-base font-medium leading-7 text-blue-100 sm:text-lg">
+            <p className="mt-3 max-w-3xl text-sm font-medium leading-6 text-blue-100 sm:text-base sm:leading-7">
               Download subject-wise Christmas examination question
               papers and answer keys for Kerala State Syllabus
               Classes 10, 9, 8, 7, 6 and 5.
             </p>
 
-            <p className="mt-3 text-sm leading-6 text-blue-100">
+            <p className="mt-2 text-xs leading-5 text-blue-100 sm:text-sm sm:leading-6">
               എസ്എസ്എൽസി ഉൾപ്പെടെയുള്ള 5 മുതൽ 10 വരെയുള്ള ക്ലാസുകളിലെ
               രണ്ടാം പാദവാർഷിക പരീക്ഷാ ചോദ്യപേപ്പറുകളും ഉത്തരസൂചികകളും
               ഇവിടെ ലഭ്യമാണ്.
             </p>
 
-            <div className="mt-6 flex flex-wrap gap-3">
+            <div className="mt-4 flex flex-wrap gap-2">
               <a
                 href="#class-10"
-                className="rounded-xl bg-white px-5 py-3 text-sm font-bold text-indigo-800 shadow transition hover:bg-blue-50"
+                className="rounded-lg bg-white px-4 py-2.5 text-sm font-bold text-blue-950 shadow transition hover:bg-blue-50"
               >
                 SSLC Question Papers
               </a>
 
               <a
                 href="#all-classes"
-                className="rounded-xl border border-white/40 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:bg-white/20"
+                className="rounded-lg border border-white/40 bg-white/10 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-white/20"
               >
                 All Classes
               </a>
             </div>
 
-            <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
-              <div className="rounded-xl border border-white/20 bg-white/10 p-3">
-                <p className="text-2xl font-extrabold">6</p>
-                <p className="mt-1 text-xs text-blue-100">
+            <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+              <div className="rounded-lg border border-white/20 bg-white/10 p-2.5 sm:p-3">
+                <p className="text-xl font-extrabold sm:text-2xl">6</p>
+                <p className="mt-1 text-[11px] text-blue-100 sm:text-xs">
                   Classes
                 </p>
               </div>
-              <div className="rounded-xl border border-white/20 bg-white/10 p-3">
-                <p className="text-2xl font-extrabold">8</p>
-                <p className="mt-1 text-xs text-blue-100">
+              <div className="rounded-lg border border-white/20 bg-white/10 p-2.5 sm:p-3">
+                <p className="text-xl font-extrabold sm:text-2xl">8</p>
+                <p className="mt-1 text-[11px] text-blue-100 sm:text-xs">
                   Subjects
                 </p>
               </div>
-              <div className="rounded-xl border border-white/20 bg-white/10 p-3">
-                <p className="text-2xl font-extrabold">PDF</p>
-                <p className="mt-1 text-xs text-blue-100">
+              <div className="rounded-lg border border-white/20 bg-white/10 p-2.5 sm:p-3">
+                <p className="text-xl font-extrabold sm:text-2xl">PDF</p>
+                <p className="mt-1 text-[11px] text-blue-100 sm:text-xs">
                   Question Papers
                 </p>
               </div>
-              <div className="rounded-xl border border-white/20 bg-white/10 p-3">
-                <p className="text-2xl font-extrabold">PDF</p>
-                <p className="mt-1 text-xs text-blue-100">
+              <div className="rounded-lg border border-white/20 bg-white/10 p-2.5 sm:p-3">
+                <p className="text-xl font-extrabold sm:text-2xl">PDF</p>
+                <p className="mt-1 text-[11px] text-blue-100 sm:text-xs">
                   Answer Keys
                 </p>
               </div>
