@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -499,7 +500,7 @@ function ClassPaperSection({
       className="mb-10 scroll-mt-24"
     >
       <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-        <div className="flex w-full flex-col justify-between gap-3 rounded-2xl bg-gradient-to-r from-blue-950 via-blue-800 to-blue-700 p-4 text-white sm:flex-row sm:items-center sm:p-5 lg:max-w-2xl">
+        <div className="flex w-full flex-col justify-between gap-3 rounded-2xl bg-gradient-to-r from-blue-950 via-blue-800 to-blue-700 p-4 text-white sm:flex-row sm:items-center sm:p-5">
           <div>
             <div className="mb-2 flex flex-wrap items-center gap-2">
               <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1 text-xs font-bold">
@@ -783,7 +784,7 @@ export default function SecondTermExamPage() {
           </span>
         </nav>
 
-        <div className="mb-7 w-full max-w-2xl overflow-hidden rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-blue-700 px-5 py-5 text-white shadow-lg sm:px-7 sm:py-7">
+        <div className="mb-7 w-full overflow-hidden rounded-2xl bg-gradient-to-br from-blue-950 via-blue-800 to-blue-700 px-5 py-5 text-white shadow-lg sm:px-7 sm:py-7">
           <div className="max-w-4xl">
             <div className="mb-3 flex flex-wrap gap-2">
               <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1 text-xs font-bold tracking-wide text-white">
