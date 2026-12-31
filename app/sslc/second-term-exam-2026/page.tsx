@@ -499,7 +499,7 @@ function ClassPaperSection({
       className="mb-10 scroll-mt-24"
     >
       <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-        <div className="flex flex-col justify-between gap-4 bg-gradient-to-r from-indigo-700 via-blue-700 to-blue-600 p-5 text-white sm:flex-row sm:items-center sm:p-6">
+        <div className="flex w-full flex-col justify-between gap-4 rounded-2xl bg-gradient-to-r from-indigo-950 via-blue-800 to-blue-700 p-5 text-white sm:flex-row sm:items-center sm:p-6 lg:max-w-2xl">
           <div>
             <div className="mb-2 flex flex-wrap items-center gap-2">
               <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1 text-xs font-bold">
@@ -783,7 +783,7 @@ export default function SecondTermExamPage() {
           </span>
         </nav>
 
-        <div className="mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-800 via-blue-700 to-blue-600 px-5 py-9 text-white shadow-lg sm:px-9 sm:py-12">
+        <div className="mb-8 w-full max-w-2xl overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-950 via-blue-800 to-blue-700 px-5 py-9 text-white shadow-lg sm:px-9 sm:py-12">
           <div className="max-w-4xl">
             <div className="mb-4 flex flex-wrap gap-2">
               <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1.5 text-xs font-bold tracking-wide text-white">
